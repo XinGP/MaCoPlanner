@@ -1,0 +1,22 @@
+{
+  "engine": {
+    "manual_sha256": "6770c4ed9070b9fce11850a8883cd24f18b71ad64197d23fde8415882d33bf5e",
+    "panel_sha256": "195138f70157d1e14838f074f5e084b4e2f78e412cc4f5422ca0082d76021b2c"
+  },
+  "generator": {
+    "manual_sha256": "e32b4e7d8e032c1c8d2582e8f446642d3dbe8cba384aceb06d5ff7ddc099aad7",
+    "panel_sha256": "1e68fe78d234f20e977977535ba91a70bdd68e8f4602f367b3fb0bb2d20a0138"
+  },
+  "laser": {
+    "manual_sha256": "4863b7a8cd4c890cf1705e159e1faa2f66ac9223e1efc6c86887af294ee85f7c",
+    "panel_sha256": "6160cb3285d04c0ae351a1fb87ad00380bd42bf3f46bbfed98454e1d95303362"
+  },
+  "vfd": {
+    "manual_sha256": "2cc35c2ea1bd1ac90abbdd33c0afcad2d293838a6445652178d895ec8572da7a",
+    "panel_sha256": "0db1f155bc112332f770fdb931ffb345352f088e92da75503eab8076f147e94d"
+  },
+  "fronius": {
+    "manual_sha256": "35293e644a83d1b8847b29df79adc3b41959b4986aa8a726f637576f0979667a",
+    "panel_sha256": "afecc1f60dbfbe524847224e1ddd5132ea389163a1ca3e25f4ce5569d836b760"
+  }
+}

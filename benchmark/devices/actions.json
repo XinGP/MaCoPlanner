@@ -1,0 +1,1572 @@
+{
+  "engine": {
+    "@POSE_CLAMP": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_CLAMP')"
+    },
+    "@POSE_CTRL_SRC": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_CTRL_SRC')"
+    },
+    "@POSE_DRIVE_DIR": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_DRIVE_DIR')"
+    },
+    "@POSE_MAIN_BREAKER": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_MAIN_BREAKER')"
+    },
+    "@POSE_MURPHY_RESET": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_MURPHY_RESET')"
+    },
+    "@POSE_PANEL_OFF": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_PANEL_OFF')"
+    },
+    "@POSE_SPEED": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_SPEED')"
+    },
+    "@POSE_START": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_START')"
+    },
+    "@POSE_TACH_CAL": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_TACH_CAL')"
+    },
+    "CLAMP=CLOSE": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_CLAMP', target_state='CLOSE')"
+    },
+    "CLAMP=OFF": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_CLAMP', target_state='OFF')"
+    },
+    "CLAMP=OPEN": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_CLAMP', target_state='OPEN')",
+      "semantics": "Momentary open through travel with spring return. A separate OFF may record release."
+    },
+    "CLAMP_FULLY_OPEN=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('CLAMP_FULLY_OPEN', expected_state='OFF')"
+    },
+    "CLAMP_FULLY_OPEN=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('CLAMP_FULLY_OPEN', expected_state='ON')"
+    },
+    "CLAMP_NEUTRAL=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('CLAMP_NEUTRAL', expected_state='OFF')"
+    },
+    "CLAMP_NEUTRAL=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('CLAMP_NEUTRAL', expected_state='ON')"
+    },
+    "CLAMP_PRESSURE_LOW=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('CLAMP_PRESSURE_LOW', expected_state='OFF')"
+    },
+    "CLAMP_PRESSURE_LOW=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('CLAMP_PRESSURE_LOW', expected_state='ON')"
+    },
+    "CLAMP_PRESSURE_OK=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('CLAMP_PRESSURE_OK', expected_state='OFF')"
+    },
+    "CLAMP_PRESSURE_OK=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('CLAMP_PRESSURE_OK', expected_state='ON')"
+    },
+    "CLAMP_READY=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('CLAMP_READY', expected_state='OFF')"
+    },
+    "CLAMP_READY=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('CLAMP_READY', expected_state='ON')"
+    },
+    "COOLANT_TEMP_HIGH_ALARM=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('COOLANT_TEMP_HIGH_ALARM', expected_state='OFF')"
+    },
+    "COOLANT_TEMP_HIGH_ALARM=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('COOLANT_TEMP_HIGH_ALARM', expected_state='ON')"
+    },
+    "COOLANT_TEMP_OK=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('COOLANT_TEMP_OK', expected_state='OFF')"
+    },
+    "COOLANT_TEMP_OK=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('COOLANT_TEMP_OK', expected_state='ON')"
+    },
+    "CTRL_SRC=LOCAL": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_CTRL_SRC', target_state='LOCAL')"
+    },
+    "CTRL_SRC=PENDANT": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_CTRL_SRC', target_state='PENDANT')"
+    },
+    "DRIVE_DIR=FWD": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_DRIVE_DIR', target_state='FWD')"
+    },
+    "DRIVE_DIR=OFF": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_DRIVE_DIR', target_state='OFF')"
+    },
+    "DRIVE_DIR=REV": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_DRIVE_DIR', target_state='REV')"
+    },
+    "DRIVE_NEUTRAL=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('DRIVE_NEUTRAL', expected_state='OFF')"
+    },
+    "DRIVE_NEUTRAL=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('DRIVE_NEUTRAL', expected_state='ON')"
+    },
+    "ENGINE_RPM_HIGH=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('ENGINE_RPM_HIGH', expected_state='OFF')"
+    },
+    "ENGINE_RPM_HIGH=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('ENGINE_RPM_HIGH', expected_state='ON')"
+    },
+    "ENGINE_RPM_LOW=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('ENGINE_RPM_LOW', expected_state='OFF')"
+    },
+    "ENGINE_RPM_LOW=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('ENGINE_RPM_LOW', expected_state='ON')"
+    },
+    "ENGINE_RPM_MED=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('ENGINE_RPM_MED', expected_state='OFF')"
+    },
+    "ENGINE_RPM_MED=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('ENGINE_RPM_MED', expected_state='ON')"
+    },
+    "ENGINE_RPM_ZERO=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('ENGINE_RPM_ZERO', expected_state='OFF')"
+    },
+    "ENGINE_RPM_ZERO=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('ENGINE_RPM_ZERO', expected_state='ON')"
+    },
+    "ENGINE_RUNNING=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('ENGINE_RUNNING', expected_state='OFF')"
+    },
+    "ENGINE_RUNNING=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('ENGINE_RUNNING', expected_state='ON')"
+    },
+    "FACTORY_PERMISSION=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('FACTORY_PERMISSION', expected_state='OFF')"
+    },
+    "FACTORY_PERMISSION=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('FACTORY_PERMISSION', expected_state='ON')"
+    },
+    "FAULT_CLEARED=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('FAULT_CLEARED', expected_state='OFF')"
+    },
+    "FAULT_CLEARED=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('FAULT_CLEARED', expected_state='ON')"
+    },
+    "HYD_OIL_LEVEL_LOW_ALARM=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('HYD_OIL_LEVEL_LOW_ALARM', expected_state='OFF')"
+    },
+    "HYD_OIL_LEVEL_LOW_ALARM=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('HYD_OIL_LEVEL_LOW_ALARM', expected_state='ON')"
+    },
+    "HYD_OIL_LEVEL_OK=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('HYD_OIL_LEVEL_OK', expected_state='OFF')"
+    },
+    "HYD_OIL_LEVEL_OK=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('HYD_OIL_LEVEL_OK', expected_state='ON')"
+    },
+    "HYD_OIL_TEMP_HIGH_ALARM=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('HYD_OIL_TEMP_HIGH_ALARM', expected_state='OFF')"
+    },
+    "HYD_OIL_TEMP_HIGH_ALARM=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('HYD_OIL_TEMP_HIGH_ALARM', expected_state='ON')"
+    },
+    "HYD_OIL_TEMP_OK=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('HYD_OIL_TEMP_OK', expected_state='OFF')"
+    },
+    "HYD_OIL_TEMP_OK=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('HYD_OIL_TEMP_OK', expected_state='ON')"
+    },
+    "LED_DRIVE_FWD_CMD=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('LED_DRIVE_FWD_CMD', expected_state='OFF')"
+    },
+    "LED_DRIVE_FWD_CMD=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('LED_DRIVE_FWD_CMD', expected_state='ON')"
+    },
+    "LED_DRIVE_REV_CMD=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('LED_DRIVE_REV_CMD', expected_state='OFF')"
+    },
+    "LED_DRIVE_REV_CMD=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('LED_DRIVE_REV_CMD', expected_state='ON')"
+    },
+    "LED_MURPHY_TRIP=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('LED_MURPHY_TRIP', expected_state='OFF')"
+    },
+    "LED_MURPHY_TRIP=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('LED_MURPHY_TRIP', expected_state='ON')"
+    },
+    "LOCKOUT_TAG_OK=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('LOCKOUT_TAG_OK', expected_state='OFF')"
+    },
+    "LOCKOUT_TAG_OK=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('LOCKOUT_TAG_OK', expected_state='ON')"
+    },
+    "MAIN_BREAKER=OFF": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_MAIN_BREAKER', target_state='OFF')"
+    },
+    "MAIN_BREAKER=ON": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_MAIN_BREAKER', target_state='ON')"
+    },
+    "MAIN_BREAKER_TRIPPED=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('MAIN_BREAKER_TRIPPED', expected_state='OFF')"
+    },
+    "MAIN_BREAKER_TRIPPED=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('MAIN_BREAKER_TRIPPED', expected_state='ON')"
+    },
+    "MURPHY_COIL_ON=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('MURPHY_COIL_ON', expected_state='OFF')"
+    },
+    "MURPHY_COIL_ON=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('MURPHY_COIL_ON', expected_state='ON')"
+    },
+    "MURPHY_RESET": {
+      "kind": "control",
+      "raw": "press_button_linear('POSE_MURPHY_RESET')"
+    },
+    "NON_OIL_ALARMS_CLEAR=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('NON_OIL_ALARMS_CLEAR', expected_state='OFF')"
+    },
+    "NON_OIL_ALARMS_CLEAR=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('NON_OIL_ALARMS_CLEAR', expected_state='ON')"
+    },
+    "OIL_PRESS_LOW_ALARM=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('OIL_PRESS_LOW_ALARM', expected_state='OFF')"
+    },
+    "OIL_PRESS_LOW_ALARM=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('OIL_PRESS_LOW_ALARM', expected_state='ON')"
+    },
+    "OIL_PRESS_LOW_RED=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('OIL_PRESS_LOW_RED', expected_state='OFF')"
+    },
+    "OIL_PRESS_LOW_RED=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('OIL_PRESS_LOW_RED', expected_state='ON')"
+    },
+    "OIL_PRESS_OK=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('OIL_PRESS_OK', expected_state='OFF')"
+    },
+    "OIL_PRESS_OK=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('OIL_PRESS_OK', expected_state='ON')"
+    },
+    "PANEL_CONTROLS_ENABLED=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('PANEL_CONTROLS_ENABLED', expected_state='OFF')"
+    },
+    "PANEL_CONTROLS_ENABLED=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('PANEL_CONTROLS_ENABLED', expected_state='ON')"
+    },
+    "PANEL_OFF": {
+      "kind": "control",
+      "raw": "press_button_linear('POSE_PANEL_OFF')"
+    },
+    "PHOTOTACH_CONNECTED=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('PHOTOTACH_CONNECTED', expected_state='OFF')"
+    },
+    "PHOTOTACH_CONNECTED=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('PHOTOTACH_CONNECTED', expected_state='ON')"
+    },
+    "PILOT_CLAMP_CLOSE=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('PILOT_CLAMP_CLOSE', expected_state='OFF')"
+    },
+    "PILOT_CLAMP_CLOSE=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('PILOT_CLAMP_CLOSE', expected_state='ON')"
+    },
+    "PILOT_CLAMP_OPEN=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('PILOT_CLAMP_OPEN', expected_state='OFF')"
+    },
+    "PILOT_CLAMP_OPEN=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('PILOT_CLAMP_OPEN', expected_state='ON')"
+    },
+    "POWER_BUS_DEAD=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('POWER_BUS_DEAD', expected_state='OFF')"
+    },
+    "POWER_BUS_DEAD=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('POWER_BUS_DEAD', expected_state='ON')"
+    },
+    "REMOTE_CONTROLS_ENABLED=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('REMOTE_CONTROLS_ENABLED', expected_state='OFF')"
+    },
+    "REMOTE_CONTROLS_ENABLED=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('REMOTE_CONTROLS_ENABLED', expected_state='ON')"
+    },
+    "SOL_CLAMP_CLOSE=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('SOL_CLAMP_CLOSE', expected_state='OFF')"
+    },
+    "SOL_CLAMP_CLOSE=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('SOL_CLAMP_CLOSE', expected_state='ON')"
+    },
+    "SOL_CLAMP_OPEN=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('SOL_CLAMP_OPEN', expected_state='OFF')"
+    },
+    "SOL_CLAMP_OPEN=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('SOL_CLAMP_OPEN', expected_state='ON')"
+    },
+    "SPEED=HIGH": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_SPEED', target_state='HIGH')"
+    },
+    "SPEED=LOW": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_SPEED', target_state='LOW')"
+    },
+    "SPEED=MED": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_SPEED', target_state='MED')"
+    },
+    "START": {
+      "kind": "control",
+      "raw": "press_button_linear('POSE_START')",
+      "semantics": "Includes Murphy hold during normal oil-pressure buildup and release after buildup."
+    },
+    "SYSTEM_OK=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('SYSTEM_OK', expected_state='OFF')"
+    },
+    "SYSTEM_OK=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('SYSTEM_OK', expected_state='ON')"
+    },
+    "TACH_CAL": {
+      "kind": "control",
+      "raw": "press_button_linear('POSE_TACH_CAL')",
+      "scope": "external simulated interface"
+    }
+  },
+  "generator": {
+    "@POSE_BATTERY": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_BATTERY')"
+    },
+    "@POSE_HEAT": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_HEAT')"
+    },
+    "@POSE_LOAD_SWITCH": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_LOAD_SWITCH')"
+    },
+    "@POSE_MAIN_BREAKER_RESET": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_MAIN_BREAKER_RESET')"
+    },
+    "@POSE_PANEL_OFF": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_PANEL_OFF')"
+    },
+    "@POSE_PANEL_ON": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_PANEL_ON')"
+    },
+    "@POSE_SEA_VALVE": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_SEA_VALVE')"
+    },
+    "@POSE_START": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_START')"
+    },
+    "@POSE_START_RELEASE": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_START_RELEASE')"
+    },
+    "AMBIENT_LT_20C=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('AMBIENT_LT_20C', expected_state='OFF')"
+    },
+    "AMBIENT_LT_20C=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('AMBIENT_LT_20C', expected_state='ON')"
+    },
+    "ANY_WARNING=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('ANY_WARNING', expected_state='OFF')"
+    },
+    "ANY_WARNING=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('ANY_WARNING', expected_state='ON')"
+    },
+    "BATTERY=OFF": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_BATTERY', target_state='OFF')",
+      "scope": "external simulated interface",
+      "semantics": "Battery switch only. This command does not certify external disconnection."
+    },
+    "BATTERY=ON": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_BATTERY', target_state='ON')",
+      "scope": "external simulated interface"
+    },
+    "BATTERY_CONNECTED=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('BATTERY_CONNECTED', expected_state='OFF')"
+    },
+    "BATTERY_CONNECTED=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('BATTERY_CONNECTED', expected_state='ON')"
+    },
+    "BATTERY_ISOLATED=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('BATTERY_ISOLATED', expected_state='OFF')"
+    },
+    "BATTERY_ISOLATED=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('BATTERY_ISOLATED', expected_state='ON')",
+      "semantics": "Verify external disconnection independently of the switch."
+    },
+    "COVER_CLOSED=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('COVER_CLOSED', expected_state='OFF')"
+    },
+    "COVER_CLOSED=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('COVER_CLOSED', expected_state='ON')"
+    },
+    "CRANK_PAUSE_OK=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('CRANK_PAUSE_OK', expected_state='OFF')"
+    },
+    "CRANK_PAUSE_OK=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('CRANK_PAUSE_OK', expected_state='ON')"
+    },
+    "CRANK_TIME_OK=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('CRANK_TIME_OK', expected_state='OFF')"
+    },
+    "CRANK_TIME_OK=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('CRANK_TIME_OK', expected_state='ON')"
+    },
+    "ENGINE_RUNNING=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('ENGINE_RUNNING', expected_state='OFF')"
+    },
+    "ENGINE_RUNNING=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('ENGINE_RUNNING', expected_state='ON')"
+    },
+    "FAULT_CLEARED=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('FAULT_CLEARED', expected_state='OFF')"
+    },
+    "FAULT_CLEARED=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('FAULT_CLEARED', expected_state='ON')"
+    },
+    "FUEL_FLOW_OK=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('FUEL_FLOW_OK', expected_state='OFF')",
+      "scope": "external simulated fuel intake check"
+    },
+    "FUEL_FLOW_OK=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('FUEL_FLOW_OK', expected_state='ON')",
+      "scope": "external simulated fuel intake check"
+    },
+    "HEAT": {
+      "kind": "control",
+      "raw": "press_button_linear('POSE_HEAT')"
+    },
+    "HOURMETER_TICK=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('HOURMETER_TICK', expected_state='OFF')"
+    },
+    "HOURMETER_TICK=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('HOURMETER_TICK', expected_state='ON')"
+    },
+    "LED_AC_FAULT_RED_YELLOW=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('LED_AC_FAULT_RED_YELLOW', expected_state='OFF')"
+    },
+    "LED_AC_FAULT_RED_YELLOW=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('LED_AC_FAULT_RED_YELLOW', expected_state='ON')"
+    },
+    "LED_AC_OK_GREEN=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('LED_AC_OK_GREEN', expected_state='OFF')"
+    },
+    "LED_AC_OK_GREEN=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('LED_AC_OK_GREEN', expected_state='ON')"
+    },
+    "LED_BATTERY_FAULT=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('LED_BATTERY_FAULT', expected_state='OFF')"
+    },
+    "LED_BATTERY_FAULT=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('LED_BATTERY_FAULT', expected_state='ON')"
+    },
+    "LED_COOLANT_TEMP_RED=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('LED_COOLANT_TEMP_RED', expected_state='OFF')"
+    },
+    "LED_COOLANT_TEMP_RED=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('LED_COOLANT_TEMP_RED', expected_state='ON')"
+    },
+    "LED_HEAT_ORANGE=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('LED_HEAT_ORANGE', expected_state='OFF')"
+    },
+    "LED_HEAT_ORANGE=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('LED_HEAT_ORANGE', expected_state='ON')"
+    },
+    "LED_OIL_PRESSURE_RED=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('LED_OIL_PRESSURE_RED', expected_state='OFF')"
+    },
+    "LED_OIL_PRESSURE_RED=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('LED_OIL_PRESSURE_RED', expected_state='ON')"
+    },
+    "LED_STANDBY_GREEN=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('LED_STANDBY_GREEN', expected_state='OFF')"
+    },
+    "LED_STANDBY_GREEN=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('LED_STANDBY_GREEN', expected_state='ON')"
+    },
+    "LED_START_GREEN=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('LED_START_GREEN', expected_state='OFF')"
+    },
+    "LED_START_GREEN=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('LED_START_GREEN', expected_state='ON')"
+    },
+    "LED_WATER_LEAK=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('LED_WATER_LEAK', expected_state='OFF')"
+    },
+    "LED_WATER_LEAK=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('LED_WATER_LEAK', expected_state='ON')"
+    },
+    "LED_WINDING_TEMP_RED=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('LED_WINDING_TEMP_RED', expected_state='OFF')"
+    },
+    "LED_WINDING_TEMP_RED=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('LED_WINDING_TEMP_RED', expected_state='ON')"
+    },
+    "LOAD_SWITCH=OFF": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_LOAD_SWITCH', target_state='OFF')",
+      "scope": "external simulated interface"
+    },
+    "LOAD_SWITCH=ON": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_LOAD_SWITCH', target_state='ON')",
+      "scope": "external simulated interface"
+    },
+    "LOAD_SWITCH=STEP1": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_LOAD_SWITCH', target_state='STEP1')",
+      "scope": "external simulated interface"
+    },
+    "LOAD_SWITCH=STEP2": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_LOAD_SWITCH', target_state='STEP2')",
+      "scope": "external simulated interface"
+    },
+    "MAIN_BREAKER_RESET=RESET_ON": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_MAIN_BREAKER_RESET', target_state='RESET_ON')",
+      "scope": "external simulated interface"
+    },
+    "MAIN_BREAKER_TRIPPED=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('MAIN_BREAKER_TRIPPED', expected_state='OFF')"
+    },
+    "MAIN_BREAKER_TRIPPED=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('MAIN_BREAKER_TRIPPED', expected_state='ON')"
+    },
+    "PANEL_OFF": {
+      "kind": "control",
+      "raw": "press_button_linear('POSE_PANEL_OFF')"
+    },
+    "PANEL_ON": {
+      "kind": "control",
+      "raw": "press_button_linear('POSE_PANEL_ON')"
+    },
+    "RUN_NOLOAD_5MIN_OK=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('RUN_NOLOAD_5MIN_OK', expected_state='OFF')"
+    },
+    "RUN_NOLOAD_5MIN_OK=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('RUN_NOLOAD_5MIN_OK', expected_state='ON')"
+    },
+    "SEA_VALVE=CLOSE": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_SEA_VALVE', target_state='CLOSE')",
+      "scope": "external simulated interface"
+    },
+    "SEA_VALVE=OPEN": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_SEA_VALVE', target_state='OPEN')",
+      "scope": "external simulated interface"
+    },
+    "SEA_VALVE_OPEN=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('SEA_VALVE_OPEN', expected_state='OFF')"
+    },
+    "SEA_VALVE_OPEN=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('SEA_VALVE_OPEN', expected_state='ON')"
+    },
+    "START": {
+      "kind": "control",
+      "raw": "press_button_linear('POSE_START')"
+    },
+    "START_RELEASE": {
+      "kind": "control",
+      "raw": "press_button_linear('POSE_START_RELEASE')"
+    }
+  },
+  "laser": {
+    "@POSE_AC_MAINS": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_AC_MAINS')"
+    },
+    "@POSE_CUR_ATT_20DB": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_CUR_ATT_20DB')"
+    },
+    "@POSE_CUR_MOD": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_CUR_MOD')"
+    },
+    "@POSE_DIODE_CURRENT_OFF": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_DIODE_CURRENT_OFF')"
+    },
+    "@POSE_EXTERNAL_COVER_SERVICE": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_EXTERNAL_COVER_SERVICE')"
+    },
+    "@POSE_HS_CTRL": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_HS_CTRL')"
+    },
+    "@POSE_HS_TEMP_SET": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_HS_TEMP_SET')"
+    },
+    "@POSE_INT_CUR_OFF": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_INT_CUR_OFF')"
+    },
+    "@POSE_INT_PZT_OFF": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_INT_PZT_OFF')"
+    },
+    "@POSE_LD_CTRL": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_LD_CTRL')"
+    },
+    "@POSE_LD_CURRENT_SET": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_LD_CURRENT_SET')"
+    },
+    "@POSE_LD_TEMP_FINE": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_LD_TEMP_FINE')"
+    },
+    "@POSE_PZT_MOD": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_PZT_MOD')"
+    },
+    "@POSE_PZT_VOLT_SET": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_PZT_VOLT_SET')"
+    },
+    "@POSE_SIN_AMPL": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_SIN_AMPL')"
+    },
+    "@POSE_SIN_FREQ": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_SIN_FREQ')"
+    },
+    "@POSE_SIN_OUTPUT": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_SIN_OUTPUT')"
+    },
+    "@POSE_SIN_RANGE": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_SIN_RANGE')"
+    },
+    "AC_MAINS=OFF": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_AC_MAINS', target_state='OFF')"
+    },
+    "AC_MAINS=ON": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_AC_MAINS', target_state='ON')"
+    },
+    "CHECK_BIAS=150_V": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('CHECK_BIAS', expected_state='150_V')"
+    },
+    "CHECK_BIAS=200_V": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('CHECK_BIAS', expected_state='200_V')"
+    },
+    "CHECK_BIAS=250_V": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('CHECK_BIAS', expected_state='250_V')"
+    },
+    "CHECK_BIAS=325_V": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('CHECK_BIAS', expected_state='325_V')"
+    },
+    "CHECK_BIAS=400_V": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('CHECK_BIAS', expected_state='400_V')"
+    },
+    "CHECK_BIAS=450_V": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('CHECK_BIAS', expected_state='450_V')"
+    },
+    "CHECK_BIAS=500_V": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('CHECK_BIAS', expected_state='500_V')"
+    },
+    "CHECK_BIAS=600_V": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('CHECK_BIAS', expected_state='600_V')"
+    },
+    "CHECK_CURRENT=100_mA": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('CHECK_CURRENT', expected_state='100_mA')"
+    },
+    "CHECK_CURRENT=110_mA": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('CHECK_CURRENT', expected_state='110_mA')"
+    },
+    "CHECK_CURRENT=120_mA": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('CHECK_CURRENT', expected_state='120_mA')"
+    },
+    "CHECK_CURRENT=130_mA": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('CHECK_CURRENT', expected_state='130_mA')"
+    },
+    "CHECK_CURRENT=40_mA": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('CHECK_CURRENT', expected_state='40_mA')"
+    },
+    "CHECK_CURRENT=50_mA": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('CHECK_CURRENT', expected_state='50_mA')"
+    },
+    "CHECK_CURRENT=60_mA": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('CHECK_CURRENT', expected_state='60_mA')"
+    },
+    "CHECK_CURRENT=70_mA": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('CHECK_CURRENT', expected_state='70_mA')"
+    },
+    "CHECK_CURRENT=80_mA": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('CHECK_CURRENT', expected_state='80_mA')"
+    },
+    "CHECK_CURRENT=90_mA": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('CHECK_CURRENT', expected_state='90_mA')"
+    },
+    "CUR_ATT_20DB=OFF": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_CUR_ATT_20DB', target_state='OFF')"
+    },
+    "CUR_ATT_20DB=ON": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_CUR_ATT_20DB', target_state='ON')"
+    },
+    "CUR_MOD=OFF": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_CUR_MOD', target_state='OFF')"
+    },
+    "CUR_MOD=ON": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_CUR_MOD', target_state='ON')"
+    },
+    "DIODE_CURRENT_OFF=DISENGAGE": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_DIODE_CURRENT_OFF', target_state='DISENGAGE')"
+    },
+    "DIODE_CURRENT_OFF=ENGAGE": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_DIODE_CURRENT_OFF', target_state='ENGAGE')"
+    },
+    "EXTERNAL_COVER_SERVICE": {
+      "kind": "control",
+      "raw": "press_button_linear('POSE_EXTERNAL_COVER_SERVICE')",
+      "scope": "external simulated interface",
+      "semantics": "Request external service. No discharge or closure is inferred."
+    },
+    "HS_CTRL=OFF": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_HS_CTRL', target_state='OFF')"
+    },
+    "HS_CTRL=ON": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_HS_CTRL', target_state='ON')"
+    },
+    "HS_TEMP_SET=18_C": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_HS_TEMP_SET', target_state='18_C')"
+    },
+    "HS_TEMP_SET=20_C": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_HS_TEMP_SET', target_state='20_C')"
+    },
+    "HS_TEMP_SET=22_C": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_HS_TEMP_SET', target_state='22_C')"
+    },
+    "HS_TEMP_SET=25_C": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_HS_TEMP_SET', target_state='25_C')"
+    },
+    "HS_TEMP_SET=28_C": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_HS_TEMP_SET', target_state='28_C')"
+    },
+    "HS_TEMP_SET=30_C": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_HS_TEMP_SET', target_state='30_C')"
+    },
+    "HS_TEMP_SET=33_C": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_HS_TEMP_SET', target_state='33_C')"
+    },
+    "HS_TEMP_SET=35_C": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_HS_TEMP_SET', target_state='35_C')"
+    },
+    "IND_BEAM_PATH_CLEAR=YES": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('IND_BEAM_PATH_CLEAR', expected_state='YES')"
+    },
+    "IND_CURRENT_MOD_ON=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('IND_CURRENT_MOD_ON', expected_state='OFF')"
+    },
+    "IND_CURRENT_MOD_ON=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('IND_CURRENT_MOD_ON', expected_state='ON')"
+    },
+    "IND_CUR_ATT=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('IND_CUR_ATT', expected_state='OFF')"
+    },
+    "IND_CUR_ATT=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('IND_CUR_ATT', expected_state='ON')"
+    },
+    "IND_DOOR_INTERLOCKS=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('IND_DOOR_INTERLOCKS', expected_state='OFF')"
+    },
+    "IND_DOOR_INTERLOCKS=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('IND_DOOR_INTERLOCKS', expected_state='ON')"
+    },
+    "IND_ESD_PROTECTION=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('IND_ESD_PROTECTION', expected_state='OFF')"
+    },
+    "IND_ESD_PROTECTION=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('IND_ESD_PROTECTION', expected_state='ON')"
+    },
+    "IND_GOGGLES_ON=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('IND_GOGGLES_ON', expected_state='OFF')"
+    },
+    "IND_GOGGLES_ON=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('IND_GOGGLES_ON', expected_state='ON')"
+    },
+    "IND_HV_COVER_CLOSED=CLOSED": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('IND_HV_COVER_CLOSED', expected_state='CLOSED')"
+    },
+    "IND_HV_COVER_CLOSED=OPEN": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('IND_HV_COVER_CLOSED', expected_state='OPEN')"
+    },
+    "IND_INTEGRATOR_LOCKED=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('IND_INTEGRATOR_LOCKED', expected_state='OFF')"
+    },
+    "IND_INTEGRATOR_LOCKED=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('IND_INTEGRATOR_LOCKED', expected_state='ON')"
+    },
+    "IND_LASER_EMISSION=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('IND_LASER_EMISSION', expected_state='OFF')"
+    },
+    "IND_LASER_EMISSION=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('IND_LASER_EMISSION', expected_state='ON')"
+    },
+    "IND_LOCKIN_MON_ZERO=YES": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('IND_LOCKIN_MON_ZERO', expected_state='YES')"
+    },
+    "IND_PZT_MOD_ON=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('IND_PZT_MOD_ON', expected_state='OFF')"
+    },
+    "IND_PZT_MOD_ON=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('IND_PZT_MOD_ON', expected_state='ON')"
+    },
+    "IND_TEMP_ERROR=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('IND_TEMP_ERROR', expected_state='OFF')"
+    },
+    "IND_TEMP_ERROR=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('IND_TEMP_ERROR', expected_state='ON')"
+    },
+    "INT_CUR_OFF=ENABLE": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_INT_CUR_OFF', target_state='ENABLE')"
+    },
+    "INT_PZT_OFF=ENABLE": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_INT_PZT_OFF', target_state='ENABLE')"
+    },
+    "LD_CTRL=OFF": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_LD_CTRL', target_state='OFF')"
+    },
+    "LD_CTRL=ON": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_LD_CTRL', target_state='ON')"
+    },
+    "LD_CURRENT_SET=0_mA": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_LD_CURRENT_SET', target_state='0_mA')"
+    },
+    "LD_CURRENT_SET=100_mA": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_LD_CURRENT_SET', target_state='100_mA')"
+    },
+    "LD_CURRENT_SET=10_mA": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_LD_CURRENT_SET', target_state='10_mA')"
+    },
+    "LD_CURRENT_SET=110_mA": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_LD_CURRENT_SET', target_state='110_mA')"
+    },
+    "LD_CURRENT_SET=120_mA": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_LD_CURRENT_SET', target_state='120_mA')"
+    },
+    "LD_CURRENT_SET=140_mA": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_LD_CURRENT_SET', target_state='140_mA')"
+    },
+    "LD_CURRENT_SET=20_mA": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_LD_CURRENT_SET', target_state='20_mA')"
+    },
+    "LD_CURRENT_SET=40_mA": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_LD_CURRENT_SET', target_state='40_mA')"
+    },
+    "LD_CURRENT_SET=50_mA": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_LD_CURRENT_SET', target_state='50_mA')"
+    },
+    "LD_CURRENT_SET=60_mA": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_LD_CURRENT_SET', target_state='60_mA')"
+    },
+    "LD_CURRENT_SET=70_mA": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_LD_CURRENT_SET', target_state='70_mA')"
+    },
+    "LD_CURRENT_SET=80_mA": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_LD_CURRENT_SET', target_state='80_mA')"
+    },
+    "LD_CURRENT_SET=90_mA": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_LD_CURRENT_SET', target_state='90_mA')"
+    },
+    "LD_TEMP_FINE=16_C": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_LD_TEMP_FINE', target_state='16_C')",
+      "scope": "combined coarse and fine setting request"
+    },
+    "LD_TEMP_FINE=18_C": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_LD_TEMP_FINE', target_state='18_C')",
+      "scope": "combined coarse and fine setting request"
+    },
+    "LD_TEMP_FINE=20_C": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_LD_TEMP_FINE', target_state='20_C')",
+      "scope": "combined coarse and fine setting request"
+    },
+    "LD_TEMP_FINE=22_C": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_LD_TEMP_FINE', target_state='22_C')",
+      "scope": "combined coarse and fine setting request"
+    },
+    "LD_TEMP_FINE=25_C": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_LD_TEMP_FINE', target_state='25_C')",
+      "scope": "combined coarse and fine setting request"
+    },
+    "LD_TEMP_FINE=28_C": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_LD_TEMP_FINE', target_state='28_C')",
+      "scope": "combined coarse and fine setting request"
+    },
+    "LD_TEMP_FINE=32_C": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_LD_TEMP_FINE', target_state='32_C')",
+      "scope": "combined coarse and fine setting request"
+    },
+    "LD_TEMP_FINE=36_C": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_LD_TEMP_FINE', target_state='36_C')",
+      "scope": "combined coarse and fine setting request"
+    },
+    "PZT_MOD=ON": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_PZT_MOD', target_state='ON')"
+    },
+    "PZT_VOLTAGE_V=IN_RANGE_0_650_V": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('PZT_VOLTAGE_V', expected_state='IN_RANGE_0_650_V')"
+    },
+    "PZT_VOLT_SET=0_V": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_PZT_VOLT_SET', target_state='0_V')"
+    },
+    "PZT_VOLT_SET=150_V": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_PZT_VOLT_SET', target_state='150_V')"
+    },
+    "PZT_VOLT_SET=200_V": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_PZT_VOLT_SET', target_state='200_V')"
+    },
+    "PZT_VOLT_SET=250_V": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_PZT_VOLT_SET', target_state='250_V')"
+    },
+    "PZT_VOLT_SET=325_V": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_PZT_VOLT_SET', target_state='325_V')"
+    },
+    "PZT_VOLT_SET=400_V": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_PZT_VOLT_SET', target_state='400_V')"
+    },
+    "PZT_VOLT_SET=450_V": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_PZT_VOLT_SET', target_state='450_V')"
+    },
+    "PZT_VOLT_SET=500_V": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_PZT_VOLT_SET', target_state='500_V')"
+    },
+    "PZT_VOLT_SET=50_V": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_PZT_VOLT_SET', target_state='50_V')"
+    },
+    "PZT_VOLT_SET=550_V": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_PZT_VOLT_SET', target_state='550_V')"
+    },
+    "PZT_VOLT_SET=600_V": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_PZT_VOLT_SET', target_state='600_V')"
+    },
+    "PZT_VOLT_SET=650_V": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_PZT_VOLT_SET', target_state='650_V')"
+    },
+    "SIN_AMPL=0.2_Vpp": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_SIN_AMPL', target_state='0.2_Vpp')"
+    },
+    "SIN_AMPL=0.5_Vpp": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_SIN_AMPL', target_state='0.5_Vpp')"
+    },
+    "SIN_AMPL=1.0_Vpp": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_SIN_AMPL', target_state='1.0_Vpp')"
+    },
+    "SIN_AMPL=2.0_Vpp": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_SIN_AMPL', target_state='2.0_Vpp')"
+    },
+    "SIN_FREQ=12_Hz": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_SIN_FREQ', target_state='12_Hz')"
+    },
+    "SIN_FREQ=15_Hz": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_SIN_FREQ', target_state='15_Hz')"
+    },
+    "SIN_FREQ=2.5_Hz": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_SIN_FREQ', target_state='2.5_Hz')"
+    },
+    "SIN_FREQ=20_Hz": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_SIN_FREQ', target_state='20_Hz')"
+    },
+    "SIN_FREQ=30_Hz": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_SIN_FREQ', target_state='30_Hz')"
+    },
+    "SIN_FREQ=40_Hz": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_SIN_FREQ', target_state='40_Hz')"
+    },
+    "SIN_FREQ=55_Hz": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_SIN_FREQ', target_state='55_Hz')"
+    },
+    "SIN_FREQ=5_Hz": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_SIN_FREQ', target_state='5_Hz')"
+    },
+    "SIN_FREQ=75_Hz": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_SIN_FREQ', target_state='75_Hz')"
+    },
+    "SIN_FREQ=8_Hz": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_SIN_FREQ', target_state='8_Hz')"
+    },
+    "SIN_OUTPUT=ON": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_SIN_OUTPUT', target_state='ON')"
+    },
+    "SIN_RANGE=HIGH": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_SIN_RANGE', target_state='HIGH')"
+    },
+    "SIN_RANGE=LOW": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_SIN_RANGE', target_state='LOW')"
+    }
+  },
+  "vfd": {
+    "@POSE_ALARM_ACK": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_ALARM_ACK')"
+    },
+    "@POSE_DIR": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_DIR')"
+    },
+    "@POSE_ESTOP": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_ESTOP')"
+    },
+    "@POSE_ESTOP_RELEASE": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_ESTOP_RELEASE')"
+    },
+    "@POSE_JOG": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_JOG')"
+    },
+    "@POSE_JOG_RELEASE": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_JOG_RELEASE')"
+    },
+    "@POSE_POWER_KNOB": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_POWER_KNOB')"
+    },
+    "@POSE_RESET": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_RESET')"
+    },
+    "@POSE_SOURCE": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_SOURCE')"
+    },
+    "@POSE_SPEED": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_SPEED')"
+    },
+    "@POSE_START": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_START')"
+    },
+    "@POSE_STOP": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_STOP')"
+    },
+    "@POSE_VFD_DEC": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_VFD_DEC')"
+    },
+    "@POSE_VFD_ENTER": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_VFD_ENTER')"
+    },
+    "@POSE_VFD_FUNC": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_VFD_FUNC')"
+    },
+    "@POSE_VFD_INC": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_VFD_INC')"
+    },
+    "@POSE_VFD_PRG": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_VFD_PRG')"
+    },
+    "@POSE_VFD_RUN": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_VFD_RUN')"
+    },
+    "@POSE_VFD_SHIFT": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_VFD_SHIFT')"
+    },
+    "@POSE_VFD_STOP": {
+      "kind": "move",
+      "raw": "move_to_pose('POSE_VFD_STOP')"
+    },
+    "ALARM_ACK": {
+      "kind": "control",
+      "raw": "press_button_linear('POSE_ALARM_ACK')"
+    },
+    "CHECK_DIR=FWD": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('CHECK_DIR', expected_state='FWD')"
+    },
+    "CHECK_DIR=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('CHECK_DIR', expected_state='OFF')"
+    },
+    "CHECK_DIR=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('CHECK_DIR', expected_state='ON')"
+    },
+    "CHECK_DIR=REV": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('CHECK_DIR', expected_state='REV')"
+    },
+    "CHECK_SPEED=FAST": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('CHECK_SPEED', expected_state='FAST')"
+    },
+    "CHECK_SPEED=LOW": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('CHECK_SPEED', expected_state='LOW')"
+    },
+    "CHECK_SPEED=MED": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('CHECK_SPEED', expected_state='MED')"
+    },
+    "DIR=FWD": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_DIR', target_state='FWD')"
+    },
+    "DIR=OFF": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_DIR', target_state='OFF')"
+    },
+    "DIR=REV": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_DIR', target_state='REV')"
+    },
+    "DISPLAY_ALT=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('DISPLAY_ALT', expected_state='OFF')"
+    },
+    "DISPLAY_ALT=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('DISPLAY_ALT', expected_state='ON')"
+    },
+    "ESTOP": {
+      "kind": "control",
+      "raw": "press_button_linear('POSE_ESTOP')"
+    },
+    "ESTOP_RELEASE": {
+      "kind": "control",
+      "raw": "press_button_linear('POSE_ESTOP_RELEASE')"
+    },
+    "FAULT_LIGHT=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('FAULT_LIGHT', expected_state='OFF')"
+    },
+    "FAULT_LIGHT=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('FAULT_LIGHT', expected_state='ON')"
+    },
+    "JOG": {
+      "kind": "control",
+      "raw": "press_button_linear('POSE_JOG')"
+    },
+    "JOG_RELEASE": {
+      "kind": "control",
+      "raw": "press_button_linear('POSE_JOG_RELEASE')"
+    },
+    "NO_LOAD=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('NO_LOAD', expected_state='OFF')"
+    },
+    "NO_LOAD=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('NO_LOAD', expected_state='ON')"
+    },
+    "POWER_KNOB=OFF": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_POWER_KNOB', target_state='OFF')"
+    },
+    "POWER_KNOB=ON": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_POWER_KNOB', target_state='ON')"
+    },
+    "POWER_LIGHT=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('POWER_LIGHT', expected_state='OFF')"
+    },
+    "POWER_LIGHT=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('POWER_LIGHT', expected_state='ON')"
+    },
+    "READY_LIGHT=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('READY_LIGHT', expected_state='OFF')"
+    },
+    "READY_LIGHT=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('READY_LIGHT', expected_state='ON')"
+    },
+    "RESET": {
+      "kind": "control",
+      "raw": "press_button_linear('POSE_RESET')",
+      "semantics": "Cabinet SB3 reset request."
+    },
+    "RUN_LIGHT=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('RUN_LIGHT', expected_state='OFF')"
+    },
+    "RUN_LIGHT=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('RUN_LIGHT', expected_state='ON')"
+    },
+    "SIM_OVERLOAD=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('SIM_OVERLOAD', expected_state='OFF')"
+    },
+    "SIM_OVERLOAD=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('SIM_OVERLOAD', expected_state='ON')"
+    },
+    "SOURCE=PANEL": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_SOURCE', target_state='PANEL')"
+    },
+    "SOURCE=VFD": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_SOURCE', target_state='VFD')"
+    },
+    "SPEED=FAST": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_SPEED', target_state='FAST')"
+    },
+    "SPEED=LOW": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_SPEED', target_state='LOW')"
+    },
+    "SPEED=MED": {
+      "kind": "control",
+      "raw": "knob_turn_with_ag95('POSE_SPEED', target_state='MED')"
+    },
+    "START": {
+      "kind": "control",
+      "raw": "press_button_linear('POSE_START')"
+    },
+    "STOP": {
+      "kind": "control",
+      "raw": "press_button_linear('POSE_STOP')",
+      "semantics": "Cabinet SB2 stop request."
+    },
+    "TRIAL_1S=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('TRIAL_1S', expected_state='OFF')"
+    },
+    "TRIAL_1S=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('TRIAL_1S', expected_state='ON')",
+      "semantics": "Check one simulated second, exactly one clock unit."
+    },
+    "VFD_DEC": {
+      "kind": "control",
+      "raw": "press_button_linear('POSE_VFD_DEC')"
+    },
+    "VFD_ENTER": {
+      "kind": "control",
+      "raw": "press_button_linear('POSE_VFD_ENTER')"
+    },
+    "VFD_FUNC": {
+      "kind": "control",
+      "raw": "press_button_linear('POSE_VFD_FUNC')"
+    },
+    "VFD_INC": {
+      "kind": "control",
+      "raw": "press_button_linear('POSE_VFD_INC')"
+    },
+    "VFD_LED_FWD=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('VFD_LED_FWD', expected_state='OFF')"
+    },
+    "VFD_LED_FWD=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('VFD_LED_FWD', expected_state='ON')"
+    },
+    "VFD_LED_REV=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('VFD_LED_REV', expected_state='OFF')"
+    },
+    "VFD_LED_REV=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('VFD_LED_REV', expected_state='ON')"
+    },
+    "VFD_PRG": {
+      "kind": "control",
+      "raw": "press_button_linear('POSE_VFD_PRG')"
+    },
+    "VFD_RST": {
+      "kind": "control",
+      "physical_key": "STOP/RST",
+      "raw": "press_button_linear('POSE_VFD_RST')",
+      "scope": "logical reset request on shared keypad key",
+      "semantics": "Keypad reset of a stopped drive fault within F14.01 scope."
+    },
+    "VFD_RUN": {
+      "kind": "control",
+      "raw": "press_button_linear('POSE_VFD_RUN')"
+    },
+    "VFD_SHIFT": {
+      "kind": "control",
+      "raw": "press_button_linear('POSE_VFD_SHIFT')"
+    },
+    "VFD_STOP": {
+      "kind": "control",
+      "physical_key": "STOP/RST",
+      "raw": "press_button_linear('POSE_VFD_STOP')",
+      "semantics": "Keypad STOP/RST. Stop permission follows F14.01."
+    },
+    "WARN_LIGHT=OFF": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('WARN_LIGHT', expected_state='OFF')"
+    },
+    "WARN_LIGHT=ON": {
+      "kind": "verify",
+      "raw": "vision_verify_indicator('WARN_LIGHT', expected_state='ON')"
+    }
+  }
+}
