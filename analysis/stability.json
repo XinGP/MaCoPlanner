@@ -1,0 +1,216 @@
+{
+  "fixed_276": {
+    "initial_goals": 255,
+    "initial_joint": 230,
+    "initial_no_plan": 21,
+    "recovered_no_plan": 11
+  },
+  "comparison_joint_480": {
+    "Unified IR": 362,
+    "Manual context": 385,
+    "LLM³": 332
+  },
+  "histories": [
+    {
+      "history": "MaCoPlanner",
+      "joint_204": 153,
+      "joint_480": 394,
+      "comparisons": {
+        "Unified IR": {
+          "wins": 58,
+          "losses": 26,
+          "exact_p": 0.0006279472715818218,
+          "holm_p": 0.0050235781726545746
+        },
+        "Manual context": {
+          "wins": 48,
+          "losses": 39,
+          "exact_p": 0.3911909653007528,
+          "holm_p": 1.0
+        },
+        "LLM³": {
+          "wins": 96,
+          "losses": 34,
+          "exact_p": 4.9442756005441277e-08,
+          "holm_p": 5.933130720652953e-07
+        }
+      }
+    },
+    {
+      "history": "r1_diag",
+      "joint_204": 139,
+      "joint_480": 380,
+      "comparisons": {
+        "Unified IR": {
+          "wins": 55,
+          "losses": 37,
+          "exact_p": 0.07576023576406506,
+          "holm_p": 0.45456141458439037
+        },
+        "Manual context": {
+          "wins": 43,
+          "losses": 48,
+          "exact_p": 0.6752224599160567,
+          "holm_p": 1.0
+        },
+        "LLM³": {
+          "wins": 89,
+          "losses": 41,
+          "exact_p": 3.092192388382927e-05,
+          "holm_p": 0.00034014116272212193
+        }
+      }
+    },
+    {
+      "history": "r2_diag",
+      "joint_204": 136,
+      "joint_480": 377,
+      "comparisons": {
+        "Unified IR": {
+          "wins": 47,
+          "losses": 32,
+          "exact_p": 0.11466035574580126,
+          "holm_p": 0.5733017787290063
+        },
+        "Manual context": {
+          "wins": 41,
+          "losses": 49,
+          "exact_p": 0.46079247271897156,
+          "holm_p": 1.0
+        },
+        "LLM³": {
+          "wins": 86,
+          "losses": 41,
+          "exact_p": 8.06219814539768e-05,
+          "holm_p": 0.0007255978330857912
+        }
+      }
+    },
+    {
+      "history": "r3_diag",
+      "joint_204": 139,
+      "joint_480": 380,
+      "comparisons": {
+        "Unified IR": {
+          "wins": 51,
+          "losses": 33,
+          "exact_p": 0.06297225703616971,
+          "holm_p": 0.44080579925318797
+        },
+        "Manual context": {
+          "wins": 42,
+          "losses": 47,
+          "exact_p": 0.6718086491746106,
+          "holm_p": 1.0
+        },
+        "LLM³": {
+          "wins": 89,
+          "losses": 41,
+          "exact_p": 3.092192388382927e-05,
+          "holm_p": 0.00034014116272212193
+        }
+      }
+    }
+  ],
+  "original_vs_fresh_204": {
+    "r1_diag": {
+      "wins": 27,
+      "losses": 13,
+      "exact_p": 0.03847730828420026,
+      "holm_p": 0.07695461656840052
+    },
+    "r2_diag": {
+      "wins": 25,
+      "losses": 8,
+      "exact_p": 0.004551384132355452,
+      "holm_p": 0.013654152397066355
+    },
+    "r3_diag": {
+      "wins": 28,
+      "losses": 14,
+      "exact_p": 0.04355852192384191,
+      "holm_p": 0.07695461656840052
+    }
+  },
+  "original_minus_three_run_mean_204": {
+    "n_tasks": 204,
+    "effect_pp": 7.352941,
+    "task_bootstrap_95_pp": [
+      2.614379,
+      12.091503
+    ]
+  },
+  "by_device": {
+    "engine": {
+      "n": 63,
+      "joint": [
+        41,
+        36,
+        36,
+        36
+      ]
+    },
+    "generator": {
+      "n": 63,
+      "joint": [
+        51,
+        46,
+        47,
+        49
+      ]
+    },
+    "laser": {
+      "n": 44,
+      "joint": [
+        35,
+        35,
+        30,
+        32
+      ]
+    },
+    "vfd": {
+      "n": 34,
+      "joint": [
+        26,
+        22,
+        23,
+        22
+      ]
+    }
+  },
+  "dual_minus_warning_by_specification": {
+    "fully_ordered": {
+      "benchmark_n": 282,
+      "dual": 210,
+      "warning": 183,
+      "draws": 312,
+      "n_tasks": 104,
+      "effect_pp": 8.653846,
+      "task_bootstrap_95_pp": [
+        3.205128,
+        14.423077
+      ]
+    },
+    "other": {
+      "benchmark_n": 198,
+      "dual": 204,
+      "warning": 169,
+      "draws": 300,
+      "n_tasks": 100,
+      "effect_pp": 11.666667,
+      "task_bootstrap_95_pp": [
+        4.666667,
+        19.0
+      ]
+    },
+    "interaction": {
+      "contrast": "other minus fully ordered",
+      "effect_pp": 3.012821,
+      "task_bootstrap_95_pp": [
+        -6.051282,
+        12.141026
+      ],
+      "exact_label_permutation_p": 0.5267488716696758
+    }
+  }
+}
