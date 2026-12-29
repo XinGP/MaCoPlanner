@@ -6,6 +6,39 @@ MaCoPlanner retrieves technical manual passages, proposes a sequence of panel op
 
 The four-device benchmark covers 480 engine, generator, laser and variable-frequency drive tasks. MaCoPlanner met the joint criterion on 394. On the Fronius welding panel, it passed 89 of 95 feasible requests and explicitly declined 16 of 25 restricted requests. [Main results](benchmark/tables.md) · [Supplementary comparisons](studies/results.md)
 
+## Reviewer workflow
+
+The [five original manuals and panel images](manuals/) are included. From the extracted archive or checkout, use Python 3.13 and Poppler with `pdftotext` on PATH (tested with Poppler 22.02.0). Run:
+
+```sh
+python -m pip install -r requirements-stats.txt
+python -B verify.py --sources --stats
+```
+
+This extracts 423 passages from the PDFs, reconstructs the original image-and-text planning requests for 480 main tasks and 120 Fronius tasks, verifies all 1,796 request hashes, matches the recorded answers to the scored trajectories, and recomputes the archived results. It runs offline after installation. Round 0 is the first proposal. To inspect the exact input for the first repair on a task:
+
+```sh
+python -B review_sources.py --task engine/L1-02 --round 1 --output request.json
+```
+
+### Generate new proposals
+
+With `OPENAI_API_KEY` set for an account with access to the recorded model (`gpt-6-luna`, Flex), the following commands run individual simulations with the archived subqueries and E5 rankings. The planner builds prompts from the PDFs, attaches the panel image, scores each new answer and issues up to nine repairs. Hosted calls use the reviewer's account.
+
+```sh
+python -m pip install tiktoken==0.12.0
+python -B generate_task.py --task engine/L1-02
+python -B generate_task.py --task heldout/slot-L1-01
+```
+
+To regenerate the subqueries and E5 ranking as well, prepare the [pinned E5 snapshot](manuals/README.md) and pass its directory:
+
+```sh
+python -B generate_task.py --task engine/L1-02 --e5 ./e5-base-v2
+```
+
+Fresh proposals can produce different trajectories. The archived replay covers the published comparisons. ISR-LLM has final proposals only.
+
 ## Reproduce the paper
 
 From the checkout, run the core replay with Python 3.10 or later. The core checks use the standard library and bundled records.

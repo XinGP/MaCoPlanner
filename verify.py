@@ -43,6 +43,10 @@ def main():
         action="store_true",
         help="also reproduce interval, conflict and transfer tables with NumPy and SciPy",
     )
+    parser.add_argument(
+        "--sources", action="store_true",
+        help="use Poppler to rebuild the archived model requests from the PDFs and panel images",
+    )
     args = parser.parse_args()
     with TemporaryDirectory(prefix="macoplanner-audit-") as folder:
         out = Path(folder)
@@ -50,6 +54,8 @@ def main():
         def audit(script, *argv, compare=None):
             run(script, *argv, compare=compare, workdir=out)
 
+        if args.sources:
+            audit(HERE / "review_sources.py")
         audit(BENCHMARK / "regression.py")
         audit(BENCHMARK / "test_planner.py")
         audit(BENCHMARK / "report.py", compare=BENCHMARK / "tables.md")

@@ -2,3 +2,6 @@
 *.json -text
 *.jsonl -text
 *.csv -text
+*.pdf binary
+*.png binary
+*.gz binary

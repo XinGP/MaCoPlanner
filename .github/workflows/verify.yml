@@ -12,5 +12,6 @@ jobs:
         with:
           python-version: "3.13"
       - run: python -m pip install . -r requirements-stats.txt
-      - run: python -B verify.py --stats
+      - run: sudo apt-get update && sudo apt-get install -y poppler-utils
+      - run: python -B verify.py --sources --stats
       - run: macoplanner-report > "$RUNNER_TEMP/results.md" && diff -u benchmark/tables.md "$RUNNER_TEMP/results.md"
