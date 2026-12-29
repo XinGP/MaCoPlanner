@@ -6,7 +6,7 @@ MaCoPlanner retrieves technical manual passages, proposes a sequence of panel op
 
 The four-device benchmark covers 480 engine, generator, laser and variable-frequency drive tasks. MaCoPlanner met the joint criterion on 394. On the Fronius welding panel, it passed 89 of 95 feasible requests and explicitly declined 16 of 25 restricted requests. [Main results](benchmark/tables.md) · [Supplementary comparisons](studies/results.md)
 
-## Reviewer workflow
+## Workflow
 
 The [five original manuals and panel images](manuals/) are included. From the extracted archive or checkout, use Python 3.13 and Poppler with `pdftotext` on PATH (tested with Poppler 22.02.0). Run:
 
