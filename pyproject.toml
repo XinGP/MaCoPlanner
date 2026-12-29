@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "macoplanner"
+version = "0+source"
+description = "Manual-grounded planning and offline evaluation for industrial control panels"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+
+[project.scripts]
+macoplanner-report = "macoplanner.report:main"
+
+[tool.setuptools]
+packages = ["macoplanner", "macoplanner.devices", "macoplanner.passages"]
+
+[tool.setuptools.package-dir]
+macoplanner = "benchmark"
+
+[tool.setuptools.package-data]
+macoplanner = ["*.json", "*.jsonl", "*.md"]
+"macoplanner.devices" = ["*.json"]
