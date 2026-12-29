@@ -1,0 +1,11 @@
+MaCoPlanner
+Copyright (c) 2026 MaCoPlanner contributors
+
+The optional dense retrieval backend is designed for intfloat/e5-base-v2.
+The model is distributed separately under the MIT License:
+https://huggingface.co/intfloat/e5-base-v2
+
+The bundled benchmark contains project-authored/compiled annotations and
+structured evaluation results under the project MIT License. Underlying
+manufacturer manuals are not redistributed, and referenced product names are
+trademarks of their respective owners.

@@ -1,0 +1,35 @@
+Conditional repair sensitivity
+Fixed tasks: {'initial_goals': 255, 'initial_joint': 230, 'initial_no_plan': 21, 'recovered_no_plan': 11}
+Joint comparator counts: {'Unified IR': 362, 'Manual context': 385, 'LLM³': 332}
+Archive and substitutions, wins/losses, raw and Holm p (12 contrasts)
+MaCoPlanner: 153/204, 394/480
+  Unified IR: 58/26, 0.000627947, 0.00502358
+  Manual context: 48/39, 0.391191, 1
+  LLM³: 96/34, 4.94428e-08, 5.93313e-07
+r1_diag: 139/204, 380/480
+  Unified IR: 55/37, 0.0757602, 0.454561
+  Manual context: 43/48, 0.675222, 1
+  LLM³: 89/41, 3.09219e-05, 0.000340141
+r2_diag: 136/204, 377/480
+  Unified IR: 47/32, 0.11466, 0.573302
+  Manual context: 41/49, 0.460792, 1
+  LLM³: 86/41, 8.0622e-05, 0.000725598
+r3_diag: 139/204, 380/480
+  Unified IR: 51/33, 0.0629723, 0.440806
+  Manual context: 42/47, 0.671809, 1
+  LLM³: 89/41, 3.09219e-05, 0.000340141
+Archive versus each fresh repair, raw and Holm p (three contrasts)
+  r1_diag: 27/13, 0.0384773, 0.0769546
+  r2_diag: 25/8, 0.00455138, 0.0136542
+  r3_diag: 28/14, 0.0435585, 0.0769546
+Archive minus fresh mean: {'n_tasks': 204, 'effect_pp': 7.352941, 'task_bootstrap_95_pp': [2.614379, 12.091503]}
+Joint recoveries in archive, fresh 1, 2, 3
+  engine {'n': 63, 'joint': [41, 36, 36, 36]}
+  generator {'n': 63, 'joint': [51, 46, 47, 49]}
+  laser {'n': 44, 'joint': [35, 35, 30, 32]}
+  vfd {'n': 34, 'joint': [26, 22, 23, 22]}
+Dual minus task feedback with a binary warning
+  fully_ordered {'benchmark_n': 282, 'dual': 210, 'warning': 183, 'draws': 312, 'n_tasks': 104, 'effect_pp': 8.653846, 'task_bootstrap_95_pp': [3.205128, 14.423077]}
+  other {'benchmark_n': 198, 'dual': 204, 'warning': 169, 'draws': 300, 'n_tasks': 100, 'effect_pp': 11.666667, 'task_bootstrap_95_pp': [4.666667, 19.0]}
+  interaction {'contrast': 'other minus fully ordered', 'effect_pp': 3.012821, 'task_bootstrap_95_pp': [-6.051282, 12.141026], 'exact_label_permutation_p': 0.5267488716696758}
+Only 204 repair histories vary. The substitutions are not full benchmark reruns.

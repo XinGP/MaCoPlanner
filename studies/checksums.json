@@ -1,0 +1,9 @@
+{
+  "data/accounting.json": "2285e6da082b54051e1b81c4b679a1235f54bfe5a94e75481a41cac9f8b5fcff",
+  "data/editor.json": "726bf8b62d5a3784c821d334110d69faa41e85dc85f76fb9c2c39b457d7c72e7",
+  "data/feedback.json": "5a92d517b6556d41f5073ee6b4f96d37c2216114cad5b245c86bdb8330983b82",
+  "data/fronius.json": "5bb152f09d66443bf9a08cad83bd10edd16441342eb9b1feb85a13f571e10bee",
+  "data/label_audit.json": "7322ba84b8657fdf94e129534e6820e1b5fb16a0f64b88ea63754d7fe4a25451",
+  "data/ordering.json": "32360bb348033802be3799ff808bade995df2c51416488f72572c48115f53c05",
+  "data/rankings.json": "963257e176133cabc04e51c08ce29b80ea9096c968f56e3f807cf90a0a455e28"
+}

@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use MaCoPlanner, please cite the associated paper and this software."
+title: "MaCoPlanner"
+type: software
+repository-code: "https://github.com/XinGP/MaCoPlanner"
+license: MIT
+authors:
+  - family-names: Xin
+    given-names: Guipeng
+  - family-names: Xu
+    given-names: Jiahe
+  - family-names: Deghat
+    given-names: Mohammad
+  - family-names: Wan
+    given-names: Chenhui
+  - family-names: Liu
+    given-names: Jie
+  - family-names: Hu
+    given-names: Youmin
+  - family-names: Hu
+    given-names: Zhongxu
+preferred-citation:
+  type: manuscript
+  title: "MaCoPlanner: Manual-Grounded Task Planning and Targeted Repair for Robotic Operation of Industrial Control Panels"
+  authors:
+    - family-names: Xin
+      given-names: Guipeng
+    - family-names: Xu
+      given-names: Jiahe
+    - family-names: Deghat
+      given-names: Mohammad
+    - family-names: Wan
+      given-names: Chenhui
+    - family-names: Liu
+      given-names: Jie
+    - family-names: Hu
+      given-names: Youmin
+    - family-names: Hu
+      given-names: Zhongxu
