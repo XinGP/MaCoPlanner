@@ -1,0 +1,2 @@
+﻿timestamp,round,trial,button,group,stroke_mm,pre_x,pre_y,pre_z,press_x,press_y,press_z,rx,ry,rz,speed_percent,hold_s,position_tol_mm,angle_tol_deg,motion_status,activation_result,stage,actual_press_x,actual_press_y,actual_press_z,actual_press_rx,actual_press_ry,actual_press_rz,press_position_error_mm,cycle_time_s,note
+2026-12-29T19:25:41.788,1,1,RUN,small,6.0,562.553,-51.58,427.56,568.553,-51.58,427.56,-80.0,45.0,-90.0,40,0.5,1.0,2.0,completed,success,complete,568.552979,-51.580002,427.559998,-80.0,45.0,-90.0,0.0,4.532,

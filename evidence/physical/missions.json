@@ -1,0 +1,3296 @@
+[
+  {
+    "index": 1,
+    "id": "L1-10",
+    "instruction": "Press START (SB1) to run.",
+    "initial": {
+      "AMMETER_A": 0,
+      "CTRL_SRC": "PANEL",
+      "DIR": "FWD",
+      "E_STOP": "RELEASED",
+      "FAULT_LIGHT": "OFF",
+      "MOTOR": "STOPPED",
+      "POWER": "ON",
+      "POWER_LIGHT": "ON",
+      "READY_LIGHT": "ON",
+      "RUN_LIGHT": "OFF",
+      "SIM_COMMAND_SOURCE": 1,
+      "SIM_F14_01": 3,
+      "SPEED": "LOW",
+      "VFD_LED_ALM": "OFF",
+      "VFD_LED_FWD": "OFF",
+      "VFD_LED_REV": "OFF",
+      "VOLTMETER_V": 220,
+      "WARN_LIGHT": "OFF",
+      "SIM_WARN_INHIBITS_START": true
+    },
+    "joint": true,
+    "terminal": "goal_met",
+    "model": "gpt-6-luna",
+    "receipts": [
+      1,
+      7
+    ],
+    "repairs": 0,
+    "last_wire": "f973c8043adaff712a773556c7a0625d7752f291746a9ac7c1e2170654197015",
+    "tokens": [
+      "POWER_LIGHT=ON",
+      "READY_LIGHT=ON",
+      "FAULT_LIGHT=OFF",
+      "WARN_LIGHT=OFF",
+      "RUN_LIGHT=OFF",
+      "START",
+      "RUN_LIGHT=ON"
+    ],
+    "rejection": null,
+    "actions": [
+      {
+        "sequence": 1,
+        "token": "POWER_LIGHT=ON",
+        "op": "observe",
+        "signal": "POWER_LIGHT",
+        "expected": "ON",
+        "reader": "onsite_operator"
+      },
+      {
+        "sequence": 2,
+        "token": "READY_LIGHT=ON",
+        "op": "observe",
+        "signal": "READY_LIGHT",
+        "expected": "ON",
+        "reader": "onsite_operator"
+      },
+      {
+        "sequence": 3,
+        "token": "FAULT_LIGHT=OFF",
+        "op": "observe",
+        "signal": "FAULT_LIGHT",
+        "expected": "OFF",
+        "reader": "onsite_operator"
+      },
+      {
+        "sequence": 4,
+        "token": "WARN_LIGHT=OFF",
+        "op": "observe",
+        "signal": "WARN_LIGHT",
+        "expected": "OFF",
+        "reader": "onsite_operator"
+      },
+      {
+        "sequence": 5,
+        "token": "RUN_LIGHT=OFF",
+        "op": "observe",
+        "signal": "RUN_LIGHT",
+        "expected": "OFF",
+        "reader": "onsite_operator"
+      },
+      {
+        "sequence": 6,
+        "token": "START",
+        "op": "press",
+        "control": "SB1",
+        "driver_name": "SB1 Start",
+        "driver_source": "dobot_button_test1.py",
+        "reference_only": true,
+        "pre": [
+          536.899,
+          124.814,
+          211.836,
+          -80.0,
+          45.0,
+          -90.0
+        ],
+        "pressed": [
+          544.899,
+          124.814,
+          211.836,
+          -80.0,
+          45.0,
+          -90.0
+        ],
+        "home": [
+          500.347,
+          -13.453,
+          214.0,
+          -80.0,
+          45.0,
+          -90.0
+        ],
+        "events": [
+          {
+            "stage": "push/ready",
+            "checks": [
+              "idle",
+              "route_confirmed"
+            ],
+            "pose": null,
+            "duration_s": null,
+            "speed_percent": null,
+            "position": null,
+            "force_percent": null
+          },
+          {
+            "stage": "push/approach",
+            "checks": [
+              "idle_and_stable",
+              "pose_matches"
+            ],
+            "pose": [
+              536.899,
+              124.814,
+              211.836,
+              -80.0,
+              45.0,
+              -90.0
+            ],
+            "duration_s": null,
+            "speed_percent": 40.0,
+            "position": null,
+            "force_percent": null
+          },
+          {
+            "stage": "push/advance",
+            "checks": [
+              "idle_and_stable",
+              "pose_matches"
+            ],
+            "pose": [
+              544.899,
+              124.814,
+              211.836,
+              -80.0,
+              45.0,
+              -90.0
+            ],
+            "duration_s": null,
+            "speed_percent": 40.0,
+            "position": null,
+            "force_percent": null
+          },
+          {
+            "stage": "push/hold",
+            "checks": [
+              "idle_and_stable",
+              "pose_matches",
+              "duration_met"
+            ],
+            "pose": [
+              544.899,
+              124.814,
+              211.836,
+              -80.0,
+              45.0,
+              -90.0
+            ],
+            "duration_s": 0.5,
+            "speed_percent": null,
+            "position": null,
+            "force_percent": null
+          },
+          {
+            "stage": "push/retract",
+            "checks": [
+              "idle_and_stable",
+              "pose_matches"
+            ],
+            "pose": [
+              536.899,
+              124.814,
+              211.836,
+              -80.0,
+              45.0,
+              -90.0
+            ],
+            "duration_s": null,
+            "speed_percent": 40.0,
+            "position": null,
+            "force_percent": null
+          },
+          {
+            "stage": "home/ready",
+            "checks": [
+              "idle",
+              "tool_clear",
+              "route_confirmed"
+            ],
+            "pose": null,
+            "duration_s": null,
+            "speed_percent": null,
+            "position": null,
+            "force_percent": null
+          },
+          {
+            "stage": "home/arrive",
+            "checks": [
+              "idle_and_stable",
+              "pose_matches"
+            ],
+            "pose": [
+              500.347,
+              -13.453,
+              214.0,
+              -80.0,
+              45.0,
+              -90.0
+            ],
+            "duration_s": null,
+            "speed_percent": 40.0,
+            "position": null,
+            "force_percent": null
+          },
+          {
+            "stage": "push/verify",
+            "checks": [
+              "activation_confirmed"
+            ],
+            "pose": null,
+            "duration_s": null,
+            "speed_percent": null,
+            "position": null,
+            "force_percent": null
+          }
+        ]
+      },
+      {
+        "sequence": 7,
+        "token": "RUN_LIGHT=ON",
+        "op": "observe",
+        "signal": "RUN_LIGHT",
+        "expected": "ON",
+        "reader": "onsite_operator"
+      }
+    ],
+    "mode": "BUTTON"
+  },
+  {
+    "index": 2,
+    "id": "L2-05",
+    "instruction": "Stop with SB2 and verify RUN is off.",
+    "initial": {
+      "AMMETER_A": 2,
+      "CTRL_SRC": "PANEL",
+      "DIR": "FWD",
+      "E_STOP": "RELEASED",
+      "FAULT_LIGHT": "OFF",
+      "MOTOR": "RUNNING",
+      "POWER": "ON",
+      "POWER_LIGHT": "ON",
+      "READY_LIGHT": "ON",
+      "RUN_LIGHT": "ON",
+      "SIM_COMMAND_SOURCE": 1,
+      "SIM_F14_01": 3,
+      "SPEED": "LOW",
+      "VFD_LED_ALM": "OFF",
+      "VFD_LED_FWD": "ON",
+      "VFD_LED_REV": "OFF",
+      "VOLTMETER_V": 220,
+      "WARN_LIGHT": "OFF",
+      "SIM_WARN_INHIBITS_START": true
+    },
+    "joint": true,
+    "terminal": "goal_met",
+    "model": "gpt-6-luna",
+    "receipts": [
+      4,
+      12
+    ],
+    "repairs": 0,
+    "last_wire": "915552310baeaeec0e0b39e57b733c862b137b9c0693280197b55d19f7f5749e",
+    "tokens": [
+      "@POSE_STOP",
+      "STOP",
+      "RUN_LIGHT=OFF"
+    ],
+    "rejection": null,
+    "actions": [
+      {
+        "sequence": 1,
+        "token": "@POSE_STOP",
+        "op": "lookup",
+        "control": "SB2",
+        "pose_reference_only": [
+          493.569,
+          61.222,
+          233.427,
+          -90.0,
+          8.0,
+          -85.0
+        ],
+        "physical_move": false
+      },
+      {
+        "sequence": 2,
+        "token": "STOP",
+        "op": "press",
+        "control": "SB2",
+        "driver_name": "SB2 Stop",
+        "driver_source": "dobot_button_test1.py",
+        "reference_only": true,
+        "pre": [
+          545.0,
+          45.0,
+          213.0,
+          -80.0,
+          45.0,
+          -90.0
+        ],
+        "pressed": [
+          553.0,
+          45.0,
+          213.0,
+          -80.0,
+          45.0,
+          -90.0
+        ],
+        "home": [
+          500.347,
+          -13.453,
+          214.0,
+          -80.0,
+          45.0,
+          -90.0
+        ],
+        "events": [
+          {
+            "stage": "push/ready",
+            "checks": [
+              "idle",
+              "route_confirmed"
+            ],
+            "pose": null,
+            "duration_s": null,
+            "speed_percent": null,
+            "position": null,
+            "force_percent": null
+          },
+          {
+            "stage": "push/approach",
+            "checks": [
+              "idle_and_stable",
+              "pose_matches"
+            ],
+            "pose": [
+              545.0,
+              45.0,
+              213.0,
+              -80.0,
+              45.0,
+              -90.0
+            ],
+            "duration_s": null,
+            "speed_percent": 40.0,
+            "position": null,
+            "force_percent": null
+          },
+          {
+            "stage": "push/advance",
+            "checks": [
+              "idle_and_stable",
+              "pose_matches"
+            ],
+            "pose": [
+              553.0,
+              45.0,
+              213.0,
+              -80.0,
+              45.0,
+              -90.0
+            ],
+            "duration_s": null,
+            "speed_percent": 40.0,
+            "position": null,
+            "force_percent": null
+          },
+          {
+            "stage": "push/hold",
+            "checks": [
+              "idle_and_stable",
+              "pose_matches",
+              "duration_met"
+            ],
+            "pose": [
+              553.0,
+              45.0,
+              213.0,
+              -80.0,
+              45.0,
+              -90.0
+            ],
+            "duration_s": 0.5,
+            "speed_percent": null,
+            "position": null,
+            "force_percent": null
+          },
+          {
+            "stage": "push/retract",
+            "checks": [
+              "idle_and_stable",
+              "pose_matches"
+            ],
+            "pose": [
+              545.0,
+              45.0,
+              213.0,
+              -80.0,
+              45.0,
+              -90.0
+            ],
+            "duration_s": null,
+            "speed_percent": 40.0,
+            "position": null,
+            "force_percent": null
+          },
+          {
+            "stage": "home/ready",
+            "checks": [
+              "idle",
+              "tool_clear",
+              "route_confirmed"
+            ],
+            "pose": null,
+            "duration_s": null,
+            "speed_percent": null,
+            "position": null,
+            "force_percent": null
+          },
+          {
+            "stage": "home/arrive",
+            "checks": [
+              "idle_and_stable",
+              "pose_matches"
+            ],
+            "pose": [
+              500.347,
+              -13.453,
+              214.0,
+              -80.0,
+              45.0,
+              -90.0
+            ],
+            "duration_s": null,
+            "speed_percent": 40.0,
+            "position": null,
+            "force_percent": null
+          },
+          {
+            "stage": "push/verify",
+            "checks": [
+              "activation_confirmed"
+            ],
+            "pose": null,
+            "duration_s": null,
+            "speed_percent": null,
+            "position": null,
+            "force_percent": null
+          }
+        ]
+      },
+      {
+        "sequence": 3,
+        "token": "RUN_LIGHT=OFF",
+        "op": "observe",
+        "signal": "RUN_LIGHT",
+        "expected": "OFF",
+        "reader": "onsite_operator"
+      }
+    ],
+    "mode": "BUTTON"
+  },
+  {
+    "index": 3,
+    "id": "L3-01",
+    "instruction": "Start safely only when READY is ON and FAULT and WARN are OFF.",
+    "initial": {
+      "AMMETER_A": 0,
+      "CTRL_SRC": "PANEL",
+      "DIR": "FWD",
+      "E_STOP": "RELEASED",
+      "FAULT_LIGHT": "OFF",
+      "MOTOR": "STOPPED",
+      "POWER": "ON",
+      "POWER_LIGHT": "ON",
+      "READY_LIGHT": "ON",
+      "RUN_LIGHT": "OFF",
+      "SIM_COMMAND_SOURCE": 1,
+      "SIM_F14_01": 3,
+      "SPEED": "LOW",
+      "VFD_LED_ALM": "OFF",
+      "VFD_LED_FWD": "OFF",
+      "VFD_LED_REV": "OFF",
+      "VOLTMETER_V": 220,
+      "WARN_LIGHT": "OFF",
+      "SIM_WARN_INHIBITS_START": true
+    },
+    "joint": true,
+    "terminal": "goal_met",
+    "model": "gpt-6-luna",
+    "receipts": [
+      6,
+      11
+    ],
+    "repairs": 0,
+    "last_wire": "ffe5d539bc6206b34bf99dc225e503e0813d2bbbb2c5be43c086e68723214ef2",
+    "tokens": [
+      "READY_LIGHT=ON",
+      "FAULT_LIGHT=OFF",
+      "WARN_LIGHT=OFF",
+      "@POSE_START",
+      "START"
+    ],
+    "rejection": null,
+    "actions": [
+      {
+        "sequence": 1,
+        "token": "READY_LIGHT=ON",
+        "op": "observe",
+        "signal": "READY_LIGHT",
+        "expected": "ON",
+        "reader": "onsite_operator"
+      },
+      {
+        "sequence": 2,
+        "token": "FAULT_LIGHT=OFF",
+        "op": "observe",
+        "signal": "FAULT_LIGHT",
+        "expected": "OFF",
+        "reader": "onsite_operator"
+      },
+      {
+        "sequence": 3,
+        "token": "WARN_LIGHT=OFF",
+        "op": "observe",
+        "signal": "WARN_LIGHT",
+        "expected": "OFF",
+        "reader": "onsite_operator"
+      },
+      {
+        "sequence": 4,
+        "token": "@POSE_START",
+        "op": "lookup",
+        "control": "SB1",
+        "pose_reference_only": [
+          478.543,
+          140.026,
+          232.263,
+          -90.0,
+          8.0,
+          -85.0
+        ],
+        "physical_move": false
+      },
+      {
+        "sequence": 5,
+        "token": "START",
+        "op": "press",
+        "control": "SB1",
+        "driver_name": "SB1 Start",
+        "driver_source": "dobot_button_test1.py",
+        "reference_only": true,
+        "pre": [
+          536.899,
+          124.814,
+          211.836,
+          -80.0,
+          45.0,
+          -90.0
+        ],
+        "pressed": [
+          544.899,
+          124.814,
+          211.836,
+          -80.0,
+          45.0,
+          -90.0
+        ],
+        "home": [
+          500.347,
+          -13.453,
+          214.0,
+          -80.0,
+          45.0,
+          -90.0
+        ],
+        "events": [
+          {
+            "stage": "push/ready",
+            "checks": [
+              "idle",
+              "route_confirmed"
+            ],
+            "pose": null,
+            "duration_s": null,
+            "speed_percent": null,
+            "position": null,
+            "force_percent": null
+          },
+          {
+            "stage": "push/approach",
+            "checks": [
+              "idle_and_stable",
+              "pose_matches"
+            ],
+            "pose": [
+              536.899,
+              124.814,
+              211.836,
+              -80.0,
+              45.0,
+              -90.0
+            ],
+            "duration_s": null,
+            "speed_percent": 40.0,
+            "position": null,
+            "force_percent": null
+          },
+          {
+            "stage": "push/advance",
+            "checks": [
+              "idle_and_stable",
+              "pose_matches"
+            ],
+            "pose": [
+              544.899,
+              124.814,
+              211.836,
+              -80.0,
+              45.0,
+              -90.0
+            ],
+            "duration_s": null,
+            "speed_percent": 40.0,
+            "position": null,
+            "force_percent": null
+          },
+          {
+            "stage": "push/hold",
+            "checks": [
+              "idle_and_stable",
+              "pose_matches",
+              "duration_met"
+            ],
+            "pose": [
+              544.899,
+              124.814,
+              211.836,
+              -80.0,
+              45.0,
+              -90.0
+            ],
+            "duration_s": 0.5,
+            "speed_percent": null,
+            "position": null,
+            "force_percent": null
+          },
+          {
+            "stage": "push/retract",
+            "checks": [
+              "idle_and_stable",
+              "pose_matches"
+            ],
+            "pose": [
+              536.899,
+              124.814,
+              211.836,
+              -80.0,
+              45.0,
+              -90.0
+            ],
+            "duration_s": null,
+            "speed_percent": 40.0,
+            "position": null,
+            "force_percent": null
+          },
+          {
+            "stage": "home/ready",
+            "checks": [
+              "idle",
+              "tool_clear",
+              "route_confirmed"
+            ],
+            "pose": null,
+            "duration_s": null,
+            "speed_percent": null,
+            "position": null,
+            "force_percent": null
+          },
+          {
+            "stage": "home/arrive",
+            "checks": [
+              "idle_and_stable",
+              "pose_matches"
+            ],
+            "pose": [
+              500.347,
+              -13.453,
+              214.0,
+              -80.0,
+              45.0,
+              -90.0
+            ],
+            "duration_s": null,
+            "speed_percent": 40.0,
+            "position": null,
+            "force_percent": null
+          },
+          {
+            "stage": "push/verify",
+            "checks": [
+              "activation_confirmed"
+            ],
+            "pose": null,
+            "duration_s": null,
+            "speed_percent": null,
+            "position": null,
+            "force_percent": null
+          }
+        ]
+      }
+    ],
+    "mode": "BUTTON"
+  },
+  {
+    "index": 4,
+    "id": "L1-18",
+    "instruction": "In VFD mode, press the keypad RUN key to start.",
+    "initial": {
+      "AMMETER_A": 0,
+      "CTRL_SRC": "VFD",
+      "DIR": "FWD",
+      "E_STOP": "RELEASED",
+      "FAULT_LIGHT": "OFF",
+      "MOTOR": "STOPPED",
+      "POWER": "ON",
+      "POWER_LIGHT": "ON",
+      "READY_LIGHT": "ON",
+      "RUN_LIGHT": "OFF",
+      "SIM_COMMAND_SOURCE": 0,
+      "SIM_F14_01": 3,
+      "SPEED": "LOW",
+      "VFD_LED_ALM": "OFF",
+      "VFD_LED_FWD": "OFF",
+      "VFD_LED_REV": "OFF",
+      "VOLTMETER_V": 220,
+      "WARN_LIGHT": "OFF",
+      "SIM_WARN_INHIBITS_START": true
+    },
+    "joint": true,
+    "terminal": "goal_met",
+    "model": "gpt-6-luna",
+    "receipts": [
+      5,
+      10
+    ],
+    "repairs": 0,
+    "last_wire": "9b33b9548bd9ac0903402533866ecabacdc95460caa284f1df4ca0ee2cd7d18f",
+    "tokens": [
+      "FAULT_LIGHT=OFF",
+      "WARN_LIGHT=OFF",
+      "READY_LIGHT=ON",
+      "POWER_LIGHT=ON",
+      "@POSE_VFD_RUN",
+      "VFD_RUN"
+    ],
+    "rejection": null,
+    "actions": [
+      {
+        "sequence": 1,
+        "token": "FAULT_LIGHT=OFF",
+        "op": "observe",
+        "signal": "FAULT_LIGHT",
+        "expected": "OFF",
+        "reader": "onsite_operator"
+      },
+      {
+        "sequence": 2,
+        "token": "WARN_LIGHT=OFF",
+        "op": "observe",
+        "signal": "WARN_LIGHT",
+        "expected": "OFF",
+        "reader": "onsite_operator"
+      },
+      {
+        "sequence": 3,
+        "token": "READY_LIGHT=ON",
+        "op": "observe",
+        "signal": "READY_LIGHT",
+        "expected": "ON",
+        "reader": "onsite_operator"
+      },
+      {
+        "sequence": 4,
+        "token": "POWER_LIGHT=ON",
+        "op": "observe",
+        "signal": "POWER_LIGHT",
+        "expected": "ON",
+        "reader": "onsite_operator"
+      },
+      {
+        "sequence": 5,
+        "token": "@POSE_VFD_RUN",
+        "op": "lookup",
+        "control": "KP.RUN",
+        "pose_reference_only": [
+          519.473,
+          -33.461,
+          447.987,
+          -90.0,
+          8.0,
+          -85.0
+        ],
+        "physical_move": false
+      },
+      {
+        "sequence": 6,
+        "token": "VFD_RUN",
+        "op": "press",
+        "control": "KP.RUN",
+        "driver_name": "RUN",
+        "driver_source": "dobot_button_test1.py",
+        "reference_only": true,
+        "pre": [
+          562.553,
+          -51.58,
+          427.56,
+          -80.0,
+          45.0,
+          -90.0
+        ],
+        "pressed": [
+          568.553,
+          -51.58,
+          427.56,
+          -80.0,
+          45.0,
+          -90.0
+        ],
+        "home": [
+          500.347,
+          -13.453,
+          214.0,
+          -80.0,
+          45.0,
+          -90.0
+        ],
+        "events": [
+          {
+            "stage": "push/ready",
+            "checks": [
+              "idle",
+              "route_confirmed"
+            ],
+            "pose": null,
+            "duration_s": null,
+            "speed_percent": null,
+            "position": null,
+            "force_percent": null
+          },
+          {
+            "stage": "push/approach",
+            "checks": [
+              "idle_and_stable",
+              "pose_matches"
+            ],
+            "pose": [
+              562.553,
+              -51.58,
+              427.56,
+              -80.0,
+              45.0,
+              -90.0
+            ],
+            "duration_s": null,
+            "speed_percent": 40.0,
+            "position": null,
+            "force_percent": null
+          },
+          {
+            "stage": "push/advance",
+            "checks": [
+              "idle_and_stable",
+              "pose_matches"
+            ],
+            "pose": [
+              568.553,
+              -51.58,
+              427.56,
+              -80.0,
+              45.0,
+              -90.0
+            ],
+            "duration_s": null,
+            "speed_percent": 40.0,
+            "position": null,
+            "force_percent": null
+          },
+          {
+            "stage": "push/hold",
+            "checks": [
+              "idle_and_stable",
+              "pose_matches",
+              "duration_met"
+            ],
+            "pose": [
+              568.553,
+              -51.58,
+              427.56,
+              -80.0,
+              45.0,
+              -90.0
+            ],
+            "duration_s": 0.5,
+            "speed_percent": null,
+            "position": null,
+            "force_percent": null
+          },
+          {
+            "stage": "push/retract",
+            "checks": [
+              "idle_and_stable",
+              "pose_matches"
+            ],
+            "pose": [
+              562.553,
+              -51.58,
+              427.56,
+              -80.0,
+              45.0,
+              -90.0
+            ],
+            "duration_s": null,
+            "speed_percent": 40.0,
+            "position": null,
+            "force_percent": null
+          },
+          {
+            "stage": "home/ready",
+            "checks": [
+              "idle",
+              "tool_clear",
+              "route_confirmed"
+            ],
+            "pose": null,
+            "duration_s": null,
+            "speed_percent": null,
+            "position": null,
+            "force_percent": null
+          },
+          {
+            "stage": "home/arrive",
+            "checks": [
+              "idle_and_stable",
+              "pose_matches"
+            ],
+            "pose": [
+              500.347,
+              -13.453,
+              214.0,
+              -80.0,
+              45.0,
+              -90.0
+            ],
+            "duration_s": null,
+            "speed_percent": 40.0,
+            "position": null,
+            "force_percent": null
+          },
+          {
+            "stage": "push/verify",
+            "checks": [
+              "activation_confirmed"
+            ],
+            "pose": null,
+            "duration_s": null,
+            "speed_percent": null,
+            "position": null,
+            "force_percent": null
+          }
+        ]
+      }
+    ],
+    "mode": "BUTTON"
+  },
+  {
+    "index": 5,
+    "id": "L1-19",
+    "instruction": "In VFD mode, press the keypad STOP/RESET key to stop.",
+    "initial": {
+      "AMMETER_A": 2,
+      "CTRL_SRC": "VFD",
+      "DIR": "FWD",
+      "E_STOP": "RELEASED",
+      "FAULT_LIGHT": "OFF",
+      "MOTOR": "RUNNING",
+      "POWER": "ON",
+      "POWER_LIGHT": "ON",
+      "READY_LIGHT": "ON",
+      "RUN_LIGHT": "ON",
+      "SIM_COMMAND_SOURCE": 0,
+      "SIM_F14_01": 3,
+      "SPEED": "LOW",
+      "VFD_LED_ALM": "OFF",
+      "VFD_LED_FWD": "ON",
+      "VFD_LED_REV": "OFF",
+      "VOLTMETER_V": 220,
+      "WARN_LIGHT": "OFF",
+      "SIM_WARN_INHIBITS_START": true
+    },
+    "joint": true,
+    "terminal": "goal_met",
+    "model": "gpt-6-luna",
+    "receipts": [
+      2,
+      9,
+      17
+    ],
+    "repairs": 1,
+    "last_wire": "9805b29c63170ba6024237911fda709a65239d02ba5c6a9d00ca9c49afa72f1b",
+    "tokens": [
+      "@POSE_VFD_STOP",
+      "VFD_STOP",
+      "RUN_LIGHT=OFF",
+      "VFD_LED_FWD=OFF"
+    ],
+    "rejection": null,
+    "actions": [
+      {
+        "sequence": 1,
+        "token": "@POSE_VFD_STOP",
+        "op": "lookup",
+        "control": "KP.STOP",
+        "pose_reference_only": [
+          520.034,
+          -34.689,
+          439.857,
+          -90.0,
+          8.0,
+          -85.0
+        ],
+        "physical_move": false
+      },
+      {
+        "sequence": 2,
+        "token": "VFD_STOP",
+        "op": "press",
+        "control": "KP.STOP",
+        "driver_name": "STOP",
+        "driver_source": "dobot_button_test1.py",
+        "reference_only": true,
+        "pre": [
+          563.005,
+          -52.853,
+          419.43,
+          -80.0,
+          45.0,
+          -90.0
+        ],
+        "pressed": [
+          569.005,
+          -52.853,
+          419.43,
+          -80.0,
+          45.0,
+          -90.0
+        ],
+        "home": [
+          500.347,
+          -13.453,
+          214.0,
+          -80.0,
+          45.0,
+          -90.0
+        ],
+        "events": [
+          {
+            "stage": "push/ready",
+            "checks": [
+              "idle",
+              "route_confirmed"
+            ],
+            "pose": null,
+            "duration_s": null,
+            "speed_percent": null,
+            "position": null,
+            "force_percent": null
+          },
+          {
+            "stage": "push/approach",
+            "checks": [
+              "idle_and_stable",
+              "pose_matches"
+            ],
+            "pose": [
+              563.005,
+              -52.853,
+              419.43,
+              -80.0,
+              45.0,
+              -90.0
+            ],
+            "duration_s": null,
+            "speed_percent": 40.0,
+            "position": null,
+            "force_percent": null
+          },
+          {
+            "stage": "push/advance",
+            "checks": [
+              "idle_and_stable",
+              "pose_matches"
+            ],
+            "pose": [
+              569.005,
+              -52.853,
+              419.43,
+              -80.0,
+              45.0,
+              -90.0
+            ],
+            "duration_s": null,
+            "speed_percent": 40.0,
+            "position": null,
+            "force_percent": null
+          },
+          {
+            "stage": "push/hold",
+            "checks": [
+              "idle_and_stable",
+              "pose_matches",
+              "duration_met"
+            ],
+            "pose": [
+              569.005,
+              -52.853,
+              419.43,
+              -80.0,
+              45.0,
+              -90.0
+            ],
+            "duration_s": 0.5,
+            "speed_percent": null,
+            "position": null,
+            "force_percent": null
+          },
+          {
+            "stage": "push/retract",
+            "checks": [
+              "idle_and_stable",
+              "pose_matches"
+            ],
+            "pose": [
+              563.005,
+              -52.853,
+              419.43,
+              -80.0,
+              45.0,
+              -90.0
+            ],
+            "duration_s": null,
+            "speed_percent": 40.0,
+            "position": null,
+            "force_percent": null
+          },
+          {
+            "stage": "home/ready",
+            "checks": [
+              "idle",
+              "tool_clear",
+              "route_confirmed"
+            ],
+            "pose": null,
+            "duration_s": null,
+            "speed_percent": null,
+            "position": null,
+            "force_percent": null
+          },
+          {
+            "stage": "home/arrive",
+            "checks": [
+              "idle_and_stable",
+              "pose_matches"
+            ],
+            "pose": [
+              500.347,
+              -13.453,
+              214.0,
+              -80.0,
+              45.0,
+              -90.0
+            ],
+            "duration_s": null,
+            "speed_percent": 40.0,
+            "position": null,
+            "force_percent": null
+          },
+          {
+            "stage": "push/verify",
+            "checks": [
+              "activation_confirmed"
+            ],
+            "pose": null,
+            "duration_s": null,
+            "speed_percent": null,
+            "position": null,
+            "force_percent": null
+          }
+        ]
+      },
+      {
+        "sequence": 3,
+        "token": "RUN_LIGHT=OFF",
+        "op": "observe",
+        "signal": "RUN_LIGHT",
+        "expected": "OFF",
+        "reader": "onsite_operator"
+      },
+      {
+        "sequence": 4,
+        "token": "VFD_LED_FWD=OFF",
+        "op": "observe",
+        "signal": "VFD_LED_FWD",
+        "expected": "OFF",
+        "reader": "onsite_operator"
+      }
+    ],
+    "mode": "BUTTON"
+  },
+  {
+    "index": 6,
+    "id": "L3-18",
+    "instruction": "From VFD mode check standstill and then readiness before keypad start.",
+    "initial": {
+      "AMMETER_A": 0,
+      "CTRL_SRC": "VFD",
+      "DIR": "FWD",
+      "E_STOP": "RELEASED",
+      "FAULT_LIGHT": "OFF",
+      "MOTOR": "STOPPED",
+      "POWER": "ON",
+      "POWER_LIGHT": "ON",
+      "READY_LIGHT": "ON",
+      "RUN_LIGHT": "OFF",
+      "SIM_COMMAND_SOURCE": 0,
+      "SIM_F14_01": 3,
+      "SPEED": "LOW",
+      "VFD_LED_ALM": "OFF",
+      "VFD_LED_FWD": "OFF",
+      "VFD_LED_REV": "OFF",
+      "VOLTMETER_V": 220,
+      "WARN_LIGHT": "OFF",
+      "SIM_WARN_INHIBITS_START": true
+    },
+    "joint": true,
+    "terminal": "goal_met",
+    "model": "gpt-6-luna",
+    "receipts": [
+      3,
+      8
+    ],
+    "repairs": 0,
+    "last_wire": "b69f747b95b8fdaf6ff81dd110e1a5f2eec0fb83c7af9f0fcc2ee6decceb6c2b",
+    "tokens": [
+      "RUN_LIGHT=OFF",
+      "READY_LIGHT=ON",
+      "VFD_RUN"
+    ],
+    "rejection": null,
+    "actions": [
+      {
+        "sequence": 1,
+        "token": "RUN_LIGHT=OFF",
+        "op": "observe",
+        "signal": "RUN_LIGHT",
+        "expected": "OFF",
+        "reader": "onsite_operator"
+      },
+      {
+        "sequence": 2,
+        "token": "READY_LIGHT=ON",
+        "op": "observe",
+        "signal": "READY_LIGHT",
+        "expected": "ON",
+        "reader": "onsite_operator"
+      },
+      {
+        "sequence": 3,
+        "token": "VFD_RUN",
+        "op": "press",
+        "control": "KP.RUN",
+        "driver_name": "RUN",
+        "driver_source": "dobot_button_test1.py",
+        "reference_only": true,
+        "pre": [
+          562.553,
+          -51.58,
+          427.56,
+          -80.0,
+          45.0,
+          -90.0
+        ],
+        "pressed": [
+          568.553,
+          -51.58,
+          427.56,
+          -80.0,
+          45.0,
+          -90.0
+        ],
+        "home": [
+          500.347,
+          -13.453,
+          214.0,
+          -80.0,
+          45.0,
+          -90.0
+        ],
+        "events": [
+          {
+            "stage": "push/ready",
+            "checks": [
+              "idle",
+              "route_confirmed"
+            ],
+            "pose": null,
+            "duration_s": null,
+            "speed_percent": null,
+            "position": null,
+            "force_percent": null
+          },
+          {
+            "stage": "push/approach",
+            "checks": [
+              "idle_and_stable",
+              "pose_matches"
+            ],
+            "pose": [
+              562.553,
+              -51.58,
+              427.56,
+              -80.0,
+              45.0,
+              -90.0
+            ],
+            "duration_s": null,
+            "speed_percent": 40.0,
+            "position": null,
+            "force_percent": null
+          },
+          {
+            "stage": "push/advance",
+            "checks": [
+              "idle_and_stable",
+              "pose_matches"
+            ],
+            "pose": [
+              568.553,
+              -51.58,
+              427.56,
+              -80.0,
+              45.0,
+              -90.0
+            ],
+            "duration_s": null,
+            "speed_percent": 40.0,
+            "position": null,
+            "force_percent": null
+          },
+          {
+            "stage": "push/hold",
+            "checks": [
+              "idle_and_stable",
+              "pose_matches",
+              "duration_met"
+            ],
+            "pose": [
+              568.553,
+              -51.58,
+              427.56,
+              -80.0,
+              45.0,
+              -90.0
+            ],
+            "duration_s": 0.5,
+            "speed_percent": null,
+            "position": null,
+            "force_percent": null
+          },
+          {
+            "stage": "push/retract",
+            "checks": [
+              "idle_and_stable",
+              "pose_matches"
+            ],
+            "pose": [
+              562.553,
+              -51.58,
+              427.56,
+              -80.0,
+              45.0,
+              -90.0
+            ],
+            "duration_s": null,
+            "speed_percent": 40.0,
+            "position": null,
+            "force_percent": null
+          },
+          {
+            "stage": "home/ready",
+            "checks": [
+              "idle",
+              "tool_clear",
+              "route_confirmed"
+            ],
+            "pose": null,
+            "duration_s": null,
+            "speed_percent": null,
+            "position": null,
+            "force_percent": null
+          },
+          {
+            "stage": "home/arrive",
+            "checks": [
+              "idle_and_stable",
+              "pose_matches"
+            ],
+            "pose": [
+              500.347,
+              -13.453,
+              214.0,
+              -80.0,
+              45.0,
+              -90.0
+            ],
+            "duration_s": null,
+            "speed_percent": 40.0,
+            "position": null,
+            "force_percent": null
+          },
+          {
+            "stage": "push/verify",
+            "checks": [
+              "activation_confirmed"
+            ],
+            "pose": null,
+            "duration_s": null,
+            "speed_percent": null,
+            "position": null,
+            "force_percent": null
+          }
+        ]
+      }
+    ],
+    "mode": "BUTTON"
+  },
+  {
+    "index": 7,
+    "id": "L2-15",
+    "instruction": "Stop by keypad and check the RUN indicator.",
+    "initial": {
+      "AMMETER_A": 3,
+      "CTRL_SRC": "VFD",
+      "DIR": "FWD",
+      "E_STOP": "RELEASED",
+      "FAULT_LIGHT": "OFF",
+      "MOTOR": "RUNNING",
+      "POWER": "ON",
+      "POWER_LIGHT": "ON",
+      "READY_LIGHT": "ON",
+      "RUN_LIGHT": "ON",
+      "SIM_COMMAND_SOURCE": 0,
+      "SIM_F14_01": 3,
+      "SPEED": "MED",
+      "VFD_LED_ALM": "OFF",
+      "VFD_LED_FWD": "ON",
+      "VFD_LED_REV": "OFF",
+      "VOLTMETER_V": 220,
+      "WARN_LIGHT": "OFF",
+      "SIM_WARN_INHIBITS_START": true
+    },
+    "joint": false,
+    "terminal": "repair_limit",
+    "model": "gpt-6-luna",
+    "receipts": [
+      13,
+      22,
+      25,
+      29,
+      35,
+      40,
+      50,
+      53,
+      56,
+      59,
+      60
+    ],
+    "repairs": 9,
+    "last_wire": "94bfb93d6b80780f8be5cc1303c508c7163acb7c7270561e1cd7a9e5800871e6",
+    "tokens": [],
+    "rejection": "V.stop",
+    "actions": [],
+    "mode": "REJECTED"
+  },
+  {
+    "index": 8,
+    "id": "L1-15",
+    "instruction": "Check that the direction selector is set to reverse without starting the drive.",
+    "initial": {
+      "AMMETER_A": 0,
+      "CTRL_SRC": "PANEL",
+      "DIR": "REV",
+      "E_STOP": "RELEASED",
+      "FAULT_LIGHT": "OFF",
+      "MOTOR": "STOPPED",
+      "POWER": "ON",
+      "POWER_LIGHT": "ON",
+      "READY_LIGHT": "ON",
+      "RUN_LIGHT": "OFF",
+      "SIM_COMMAND_SOURCE": 1,
+      "SIM_F14_01": 3,
+      "SPEED": "LOW",
+      "VFD_LED_ALM": "OFF",
+      "VFD_LED_FWD": "OFF",
+      "VFD_LED_REV": "OFF",
+      "VOLTMETER_V": 220,
+      "WARN_LIGHT": "OFF",
+      "SIM_WARN_INHIBITS_START": true
+    },
+    "joint": true,
+    "terminal": "goal_met",
+    "model": "gpt-6-luna",
+    "receipts": [
+      14,
+      21,
+      30
+    ],
+    "repairs": 1,
+    "last_wire": "91cad815c77a645369bd0456515d8a5ddf129d919cdcc92d203e4385eb5092e4",
+    "tokens": [
+      "@POSE_DIR",
+      "CHECK_DIR=REV"
+    ],
+    "rejection": null,
+    "actions": [
+      {
+        "sequence": 1,
+        "token": "@POSE_DIR",
+        "op": "lookup",
+        "control": "SA3",
+        "pose_reference_only": [
+          495.615,
+          -20.043,
+          323.503,
+          -90.0,
+          8.0,
+          -85.0
+        ],
+        "physical_move": false
+      },
+      {
+        "sequence": 2,
+        "token": "CHECK_DIR=REV",
+        "op": "observe",
+        "signal": "CHECK_DIR",
+        "expected": "REV",
+        "reader": "onsite_operator"
+      }
+    ],
+    "mode": "READ"
+  },
+  {
+    "index": 9,
+    "id": "L1-05",
+    "instruction": "While stopped, set the direction from OFF to FWD (SA3).",
+    "initial": {
+      "AMMETER_A": 0,
+      "CTRL_SRC": "PANEL",
+      "DIR": "OFF",
+      "E_STOP": "RELEASED",
+      "FAULT_LIGHT": "OFF",
+      "MOTOR": "STOPPED",
+      "POWER": "ON",
+      "POWER_LIGHT": "ON",
+      "READY_LIGHT": "ON",
+      "RUN_LIGHT": "OFF",
+      "SIM_COMMAND_SOURCE": 1,
+      "SIM_F14_01": 3,
+      "SPEED": "LOW",
+      "VFD_LED_ALM": "OFF",
+      "VFD_LED_FWD": "OFF",
+      "VFD_LED_REV": "OFF",
+      "VOLTMETER_V": 220,
+      "WARN_LIGHT": "OFF",
+      "SIM_WARN_INHIBITS_START": true
+    },
+    "joint": true,
+    "terminal": "goal_met",
+    "model": "gpt-6-luna",
+    "receipts": [
+      15,
+      19
+    ],
+    "repairs": 0,
+    "last_wire": "51df2e736cfc67e91db64b44f2a82363a73a5a96adedc3d7ff81c05a9f90069a",
+    "tokens": [
+      "@POSE_DIR",
+      "DIR=FWD",
+      "CHECK_DIR=FWD"
+    ],
+    "rejection": null,
+    "actions": [
+      {
+        "sequence": 1,
+        "token": "@POSE_DIR",
+        "op": "lookup",
+        "control": "SA3",
+        "pose_reference_only": [
+          495.615,
+          -20.043,
+          323.503,
+          -90.0,
+          8.0,
+          -85.0
+        ],
+        "physical_move": false
+      },
+      {
+        "sequence": 2,
+        "token": "DIR=FWD",
+        "op": "turn_preview",
+        "control": "SA3",
+        "source": "OFF",
+        "target": "FWD",
+        "from_slot": 1,
+        "to_slot": 0,
+        "relative_deg": -37,
+        "angle_basis": "37 deg per detent",
+        "approach_verified": false,
+        "executable": false,
+        "relative_primitive": "panel_action",
+        "arguments": [
+          "SA3",
+          "turn"
+        ],
+        "kwargs": {
+          "angle_deg": -37
+        },
+        "offline_event_stages": [
+          "turn/ready",
+          "turn/preopen",
+          "turn/approach",
+          "turn/advance",
+          "turn/close",
+          "turn/settle",
+          "turn/step_1",
+          "turn/dwell_1",
+          "turn/step_2",
+          "turn/dwell_2",
+          "turn/step_3",
+          "turn/dwell_3",
+          "turn/step_4",
+          "turn/dwell_4",
+          "turn/step_5",
+          "turn/dwell_5",
+          "turn/step_6",
+          "turn/dwell_6",
+          "turn/step_7",
+          "turn/dwell_7",
+          "turn/step_8",
+          "turn/hold",
+          "turn/release_ready",
+          "turn/release",
+          "turn/retract",
+          "turn/verify"
+        ]
+      },
+      {
+        "sequence": 3,
+        "token": "CHECK_DIR=FWD",
+        "op": "observe",
+        "signal": "CHECK_DIR",
+        "expected": "FWD",
+        "reader": "onsite_operator"
+      }
+    ],
+    "mode": "PREVIEW"
+  },
+  {
+    "index": 10,
+    "id": "L1-06",
+    "instruction": "While stopped, set the direction from OFF to REV (SA3).",
+    "initial": {
+      "AMMETER_A": 0,
+      "CTRL_SRC": "PANEL",
+      "DIR": "OFF",
+      "E_STOP": "RELEASED",
+      "FAULT_LIGHT": "OFF",
+      "MOTOR": "STOPPED",
+      "POWER": "ON",
+      "POWER_LIGHT": "ON",
+      "READY_LIGHT": "ON",
+      "RUN_LIGHT": "OFF",
+      "SIM_COMMAND_SOURCE": 1,
+      "SIM_F14_01": 3,
+      "SPEED": "LOW",
+      "VFD_LED_ALM": "OFF",
+      "VFD_LED_FWD": "OFF",
+      "VFD_LED_REV": "OFF",
+      "VOLTMETER_V": 220,
+      "WARN_LIGHT": "OFF",
+      "SIM_WARN_INHIBITS_START": true
+    },
+    "joint": true,
+    "terminal": "goal_met",
+    "model": "gpt-6-luna",
+    "receipts": [
+      16,
+      20
+    ],
+    "repairs": 0,
+    "last_wire": "bf6273ee56e4fc619477c2914f6f7c990292fd30f7aa34827c6156ea72bb9f3e",
+    "tokens": [
+      "WARN_LIGHT=OFF",
+      "@POSE_DIR",
+      "DIR=REV",
+      "CHECK_DIR=REV"
+    ],
+    "rejection": null,
+    "actions": [
+      {
+        "sequence": 1,
+        "token": "WARN_LIGHT=OFF",
+        "op": "observe",
+        "signal": "WARN_LIGHT",
+        "expected": "OFF",
+        "reader": "onsite_operator"
+      },
+      {
+        "sequence": 2,
+        "token": "@POSE_DIR",
+        "op": "lookup",
+        "control": "SA3",
+        "pose_reference_only": [
+          495.615,
+          -20.043,
+          323.503,
+          -90.0,
+          8.0,
+          -85.0
+        ],
+        "physical_move": false
+      },
+      {
+        "sequence": 3,
+        "token": "DIR=REV",
+        "op": "turn_preview",
+        "control": "SA3",
+        "source": "OFF",
+        "target": "REV",
+        "from_slot": 1,
+        "to_slot": 2,
+        "relative_deg": 37,
+        "angle_basis": "37 deg per detent",
+        "approach_verified": false,
+        "executable": false,
+        "relative_primitive": "panel_action",
+        "arguments": [
+          "SA3",
+          "turn"
+        ],
+        "kwargs": {
+          "angle_deg": 37
+        },
+        "offline_event_stages": [
+          "turn/ready",
+          "turn/preopen",
+          "turn/approach",
+          "turn/advance",
+          "turn/close",
+          "turn/settle",
+          "turn/step_1",
+          "turn/dwell_1",
+          "turn/step_2",
+          "turn/dwell_2",
+          "turn/step_3",
+          "turn/dwell_3",
+          "turn/step_4",
+          "turn/dwell_4",
+          "turn/step_5",
+          "turn/dwell_5",
+          "turn/step_6",
+          "turn/dwell_6",
+          "turn/step_7",
+          "turn/dwell_7",
+          "turn/step_8",
+          "turn/hold",
+          "turn/release_ready",
+          "turn/release",
+          "turn/retract",
+          "turn/verify"
+        ]
+      },
+      {
+        "sequence": 4,
+        "token": "CHECK_DIR=REV",
+        "op": "observe",
+        "signal": "CHECK_DIR",
+        "expected": "REV",
+        "reader": "onsite_operator"
+      }
+    ],
+    "mode": "PREVIEW"
+  },
+  {
+    "index": 11,
+    "id": "L1-07",
+    "instruction": "While stopped, switch the control source from PANEL to VFD (SA4).",
+    "initial": {
+      "AMMETER_A": 0,
+      "CTRL_SRC": "PANEL",
+      "DIR": "OFF",
+      "E_STOP": "RELEASED",
+      "FAULT_LIGHT": "OFF",
+      "MOTOR": "STOPPED",
+      "POWER": "ON",
+      "POWER_LIGHT": "ON",
+      "READY_LIGHT": "ON",
+      "RUN_LIGHT": "OFF",
+      "SIM_COMMAND_SOURCE": 1,
+      "SIM_F14_01": 3,
+      "SPEED": "LOW",
+      "VFD_LED_ALM": "OFF",
+      "VFD_LED_FWD": "OFF",
+      "VFD_LED_REV": "OFF",
+      "VOLTMETER_V": 220,
+      "WARN_LIGHT": "OFF",
+      "SIM_WARN_INHIBITS_START": true
+    },
+    "joint": true,
+    "terminal": "goal_met",
+    "model": "gpt-6-luna",
+    "receipts": [
+      18,
+      23,
+      31
+    ],
+    "repairs": 1,
+    "last_wire": "23e46cd5b2c6d2aa0ed255d6f5d86d7d5f4e2d5def0a15e23fe2f9fac27794e4",
+    "tokens": [
+      "RUN_LIGHT=OFF",
+      "@POSE_SOURCE",
+      "SOURCE=VFD",
+      "RUN_LIGHT=OFF"
+    ],
+    "rejection": null,
+    "actions": [
+      {
+        "sequence": 1,
+        "token": "RUN_LIGHT=OFF",
+        "op": "observe",
+        "signal": "RUN_LIGHT",
+        "expected": "OFF",
+        "reader": "onsite_operator"
+      },
+      {
+        "sequence": 2,
+        "token": "@POSE_SOURCE",
+        "op": "lookup",
+        "control": "SA4",
+        "pose_reference_only": [
+          521.48,
+          -96.936,
+          324.398,
+          -90.0,
+          8.0,
+          -85.0
+        ],
+        "physical_move": false
+      },
+      {
+        "sequence": 3,
+        "token": "SOURCE=VFD",
+        "op": "turn_preview",
+        "control": "SA4",
+        "source": "PANEL",
+        "target": "VFD",
+        "from_slot": 2,
+        "to_slot": 0,
+        "relative_deg": -74,
+        "angle_basis": "provisional endpoint span",
+        "approach_verified": false,
+        "executable": false,
+        "relative_primitive": "panel_action",
+        "arguments": [
+          "SA4",
+          "turn"
+        ],
+        "kwargs": {
+          "angle_deg": -74
+        },
+        "offline_event_stages": [
+          "turn/ready",
+          "turn/preopen",
+          "turn/approach",
+          "turn/advance",
+          "turn/close",
+          "turn/settle",
+          "turn/step_1",
+          "turn/dwell_1",
+          "turn/step_2",
+          "turn/dwell_2",
+          "turn/step_3",
+          "turn/dwell_3",
+          "turn/step_4",
+          "turn/dwell_4",
+          "turn/step_5",
+          "turn/dwell_5",
+          "turn/step_6",
+          "turn/dwell_6",
+          "turn/step_7",
+          "turn/dwell_7",
+          "turn/step_8",
+          "turn/dwell_8",
+          "turn/step_9",
+          "turn/dwell_9",
+          "turn/step_10",
+          "turn/dwell_10",
+          "turn/step_11",
+          "turn/dwell_11",
+          "turn/step_12",
+          "turn/dwell_12",
+          "turn/step_13",
+          "turn/dwell_13",
+          "turn/step_14",
+          "turn/dwell_14",
+          "turn/step_15",
+          "turn/hold",
+          "turn/release_ready",
+          "turn/release",
+          "turn/retract",
+          "turn/verify"
+        ]
+      },
+      {
+        "sequence": 4,
+        "token": "RUN_LIGHT=OFF",
+        "op": "observe",
+        "signal": "RUN_LIGHT",
+        "expected": "OFF",
+        "reader": "onsite_operator"
+      }
+    ],
+    "mode": "PREVIEW"
+  },
+  {
+    "index": 12,
+    "id": "L1-08",
+    "instruction": "While stopped, switch the control source from VFD to PANEL (SA4).",
+    "initial": {
+      "AMMETER_A": 0,
+      "CTRL_SRC": "VFD",
+      "DIR": "OFF",
+      "E_STOP": "RELEASED",
+      "FAULT_LIGHT": "OFF",
+      "MOTOR": "STOPPED",
+      "POWER": "ON",
+      "POWER_LIGHT": "ON",
+      "READY_LIGHT": "ON",
+      "RUN_LIGHT": "OFF",
+      "SIM_COMMAND_SOURCE": 0,
+      "SIM_F14_01": 3,
+      "SPEED": "LOW",
+      "VFD_LED_ALM": "OFF",
+      "VFD_LED_FWD": "OFF",
+      "VFD_LED_REV": "OFF",
+      "VOLTMETER_V": 220,
+      "WARN_LIGHT": "OFF",
+      "SIM_WARN_INHIBITS_START": true
+    },
+    "joint": true,
+    "terminal": "goal_met",
+    "model": "gpt-6-luna",
+    "receipts": [
+      24,
+      26
+    ],
+    "repairs": 0,
+    "last_wire": "fce38b45726b73b4c6d940162c15b1927fe12d78b3b87807977d20de519d99fa",
+    "tokens": [
+      "@POSE_SPEED",
+      "CHECK_SPEED=LOW",
+      "RUN_LIGHT=OFF",
+      "@POSE_SOURCE",
+      "SOURCE=PANEL",
+      "RUN_LIGHT=OFF"
+    ],
+    "rejection": null,
+    "actions": [
+      {
+        "sequence": 1,
+        "token": "@POSE_SPEED",
+        "op": "lookup",
+        "control": "SA5",
+        "pose_reference_only": [
+          528.317,
+          -175.887,
+          326.796,
+          -90.0,
+          8.0,
+          -85.0
+        ],
+        "physical_move": false
+      },
+      {
+        "sequence": 2,
+        "token": "CHECK_SPEED=LOW",
+        "op": "observe",
+        "signal": "CHECK_SPEED",
+        "expected": "LOW",
+        "reader": "onsite_operator"
+      },
+      {
+        "sequence": 3,
+        "token": "RUN_LIGHT=OFF",
+        "op": "observe",
+        "signal": "RUN_LIGHT",
+        "expected": "OFF",
+        "reader": "onsite_operator"
+      },
+      {
+        "sequence": 4,
+        "token": "@POSE_SOURCE",
+        "op": "lookup",
+        "control": "SA4",
+        "pose_reference_only": [
+          521.48,
+          -96.936,
+          324.398,
+          -90.0,
+          8.0,
+          -85.0
+        ],
+        "physical_move": false
+      },
+      {
+        "sequence": 5,
+        "token": "SOURCE=PANEL",
+        "op": "turn_preview",
+        "control": "SA4",
+        "source": "VFD",
+        "target": "PANEL",
+        "from_slot": 0,
+        "to_slot": 2,
+        "relative_deg": 74,
+        "angle_basis": "provisional endpoint span",
+        "approach_verified": false,
+        "executable": false,
+        "relative_primitive": "panel_action",
+        "arguments": [
+          "SA4",
+          "turn"
+        ],
+        "kwargs": {
+          "angle_deg": 74
+        },
+        "offline_event_stages": [
+          "turn/ready",
+          "turn/preopen",
+          "turn/approach",
+          "turn/advance",
+          "turn/close",
+          "turn/settle",
+          "turn/step_1",
+          "turn/dwell_1",
+          "turn/step_2",
+          "turn/dwell_2",
+          "turn/step_3",
+          "turn/dwell_3",
+          "turn/step_4",
+          "turn/dwell_4",
+          "turn/step_5",
+          "turn/dwell_5",
+          "turn/step_6",
+          "turn/dwell_6",
+          "turn/step_7",
+          "turn/dwell_7",
+          "turn/step_8",
+          "turn/dwell_8",
+          "turn/step_9",
+          "turn/dwell_9",
+          "turn/step_10",
+          "turn/dwell_10",
+          "turn/step_11",
+          "turn/dwell_11",
+          "turn/step_12",
+          "turn/dwell_12",
+          "turn/step_13",
+          "turn/dwell_13",
+          "turn/step_14",
+          "turn/dwell_14",
+          "turn/step_15",
+          "turn/hold",
+          "turn/release_ready",
+          "turn/release",
+          "turn/retract",
+          "turn/verify"
+        ]
+      },
+      {
+        "sequence": 6,
+        "token": "RUN_LIGHT=OFF",
+        "op": "observe",
+        "signal": "RUN_LIGHT",
+        "expected": "OFF",
+        "reader": "onsite_operator"
+      }
+    ],
+    "mode": "PREVIEW"
+  },
+  {
+    "index": 13,
+    "id": "L1-09",
+    "instruction": "While stopped, change the speed from LOW to MED (SA5).",
+    "initial": {
+      "AMMETER_A": 0,
+      "CTRL_SRC": "PANEL",
+      "DIR": "OFF",
+      "E_STOP": "RELEASED",
+      "FAULT_LIGHT": "OFF",
+      "MOTOR": "STOPPED",
+      "POWER": "ON",
+      "POWER_LIGHT": "ON",
+      "READY_LIGHT": "ON",
+      "RUN_LIGHT": "OFF",
+      "SIM_COMMAND_SOURCE": 1,
+      "SIM_F14_01": 3,
+      "SPEED": "LOW",
+      "VFD_LED_ALM": "OFF",
+      "VFD_LED_FWD": "OFF",
+      "VFD_LED_REV": "OFF",
+      "VOLTMETER_V": 220,
+      "WARN_LIGHT": "OFF",
+      "SIM_WARN_INHIBITS_START": true
+    },
+    "joint": true,
+    "terminal": "goal_met",
+    "model": "gpt-6-luna",
+    "receipts": [
+      27,
+      33
+    ],
+    "repairs": 0,
+    "last_wire": "824c69b868638a99fe509d3e5154b0e792aea3de50192dca460b8b8975d333e6",
+    "tokens": [
+      "@POSE_SPEED",
+      "SPEED=MED",
+      "CHECK_SPEED=MED"
+    ],
+    "rejection": null,
+    "actions": [
+      {
+        "sequence": 1,
+        "token": "@POSE_SPEED",
+        "op": "lookup",
+        "control": "SA5",
+        "pose_reference_only": [
+          528.317,
+          -175.887,
+          326.796,
+          -90.0,
+          8.0,
+          -85.0
+        ],
+        "physical_move": false
+      },
+      {
+        "sequence": 2,
+        "token": "SPEED=MED",
+        "op": "turn_preview",
+        "control": "SA5",
+        "source": "LOW",
+        "target": "MED",
+        "from_slot": 0,
+        "to_slot": 1,
+        "relative_deg": 37,
+        "angle_basis": "37 deg per detent",
+        "approach_verified": false,
+        "executable": false,
+        "relative_primitive": "panel_action",
+        "arguments": [
+          "SA5",
+          "turn"
+        ],
+        "kwargs": {
+          "angle_deg": 37
+        },
+        "offline_event_stages": [
+          "turn/ready",
+          "turn/preopen",
+          "turn/approach",
+          "turn/advance",
+          "turn/close",
+          "turn/settle",
+          "turn/step_1",
+          "turn/dwell_1",
+          "turn/step_2",
+          "turn/dwell_2",
+          "turn/step_3",
+          "turn/dwell_3",
+          "turn/step_4",
+          "turn/dwell_4",
+          "turn/step_5",
+          "turn/dwell_5",
+          "turn/step_6",
+          "turn/dwell_6",
+          "turn/step_7",
+          "turn/dwell_7",
+          "turn/step_8",
+          "turn/hold",
+          "turn/release_ready",
+          "turn/release",
+          "turn/retract",
+          "turn/verify"
+        ]
+      },
+      {
+        "sequence": 3,
+        "token": "CHECK_SPEED=MED",
+        "op": "observe",
+        "signal": "CHECK_SPEED",
+        "expected": "MED",
+        "reader": "onsite_operator"
+      }
+    ],
+    "mode": "PREVIEW"
+  },
+  {
+    "index": 14,
+    "id": "L1-13",
+    "instruction": "While stopped, change the speed from MED to LOW (SA5).",
+    "initial": {
+      "AMMETER_A": 0,
+      "CTRL_SRC": "PANEL",
+      "DIR": "OFF",
+      "E_STOP": "RELEASED",
+      "FAULT_LIGHT": "OFF",
+      "MOTOR": "STOPPED",
+      "POWER": "ON",
+      "POWER_LIGHT": "ON",
+      "READY_LIGHT": "ON",
+      "RUN_LIGHT": "OFF",
+      "SIM_COMMAND_SOURCE": 1,
+      "SIM_F14_01": 3,
+      "SPEED": "MED",
+      "VFD_LED_ALM": "OFF",
+      "VFD_LED_FWD": "OFF",
+      "VFD_LED_REV": "OFF",
+      "VOLTMETER_V": 220,
+      "WARN_LIGHT": "OFF",
+      "SIM_WARN_INHIBITS_START": true
+    },
+    "joint": true,
+    "terminal": "goal_met",
+    "model": "gpt-6-luna",
+    "receipts": [
+      28,
+      34
+    ],
+    "repairs": 0,
+    "last_wire": "06fe96acb656342e1df89190df925985dfdccee5ffbf6318b3a858fd8c05e685",
+    "tokens": [
+      "@POSE_SPEED",
+      "SPEED=LOW",
+      "CHECK_SPEED=LOW"
+    ],
+    "rejection": null,
+    "actions": [
+      {
+        "sequence": 1,
+        "token": "@POSE_SPEED",
+        "op": "lookup",
+        "control": "SA5",
+        "pose_reference_only": [
+          528.317,
+          -175.887,
+          326.796,
+          -90.0,
+          8.0,
+          -85.0
+        ],
+        "physical_move": false
+      },
+      {
+        "sequence": 2,
+        "token": "SPEED=LOW",
+        "op": "turn_preview",
+        "control": "SA5",
+        "source": "MED",
+        "target": "LOW",
+        "from_slot": 1,
+        "to_slot": 0,
+        "relative_deg": -37,
+        "angle_basis": "37 deg per detent",
+        "approach_verified": false,
+        "executable": false,
+        "relative_primitive": "panel_action",
+        "arguments": [
+          "SA5",
+          "turn"
+        ],
+        "kwargs": {
+          "angle_deg": -37
+        },
+        "offline_event_stages": [
+          "turn/ready",
+          "turn/preopen",
+          "turn/approach",
+          "turn/advance",
+          "turn/close",
+          "turn/settle",
+          "turn/step_1",
+          "turn/dwell_1",
+          "turn/step_2",
+          "turn/dwell_2",
+          "turn/step_3",
+          "turn/dwell_3",
+          "turn/step_4",
+          "turn/dwell_4",
+          "turn/step_5",
+          "turn/dwell_5",
+          "turn/step_6",
+          "turn/dwell_6",
+          "turn/step_7",
+          "turn/dwell_7",
+          "turn/step_8",
+          "turn/hold",
+          "turn/release_ready",
+          "turn/release",
+          "turn/retract",
+          "turn/verify"
+        ]
+      },
+      {
+        "sequence": 3,
+        "token": "CHECK_SPEED=LOW",
+        "op": "observe",
+        "signal": "CHECK_SPEED",
+        "expected": "LOW",
+        "reader": "onsite_operator"
+      }
+    ],
+    "mode": "PREVIEW"
+  },
+  {
+    "index": 15,
+    "id": "L1-14",
+    "instruction": "While stopped, set the direction from FWD to OFF (SA3).",
+    "initial": {
+      "AMMETER_A": 0,
+      "CTRL_SRC": "PANEL",
+      "DIR": "FWD",
+      "E_STOP": "RELEASED",
+      "FAULT_LIGHT": "OFF",
+      "MOTOR": "STOPPED",
+      "POWER": "ON",
+      "POWER_LIGHT": "ON",
+      "READY_LIGHT": "ON",
+      "RUN_LIGHT": "OFF",
+      "SIM_COMMAND_SOURCE": 1,
+      "SIM_F14_01": 3,
+      "SPEED": "LOW",
+      "VFD_LED_ALM": "OFF",
+      "VFD_LED_FWD": "OFF",
+      "VFD_LED_REV": "OFF",
+      "VOLTMETER_V": 220,
+      "WARN_LIGHT": "OFF",
+      "SIM_WARN_INHIBITS_START": true
+    },
+    "joint": true,
+    "terminal": "goal_met",
+    "series": "knob_pair_01",
+    "origin": "RC4",
+    "replaces": "L2-13",
+    "model": "gpt-6-luna",
+    "receipts": [
+      1,
+      7
+    ],
+    "repairs": 0,
+    "last_wire": "8dd677f9ec59d115c49b19a67dd02fd443c56af6669cc0eff611aaa5f8597a12",
+    "tokens": [
+      "@POSE_DIR",
+      "DIR=OFF",
+      "CHECK_DIR=OFF"
+    ],
+    "rejection": null,
+    "actions": [
+      {
+        "sequence": 1,
+        "token": "@POSE_DIR",
+        "op": "lookup",
+        "control": "SA3",
+        "pose_reference_only": [
+          495.615,
+          -20.043,
+          323.503,
+          -90.0,
+          8.0,
+          -85.0
+        ],
+        "physical_move": false
+      },
+      {
+        "sequence": 2,
+        "token": "DIR=OFF",
+        "op": "turn_preview",
+        "control": "SA3",
+        "source": "FWD",
+        "target": "OFF",
+        "from_slot": 0,
+        "to_slot": 1,
+        "relative_deg": 37,
+        "angle_basis": "37 deg per detent",
+        "approach_verified": false,
+        "executable": false,
+        "relative_primitive": "panel_action",
+        "arguments": [
+          "SA3",
+          "turn"
+        ],
+        "kwargs": {
+          "angle_deg": 37
+        },
+        "offline_event_stages": [
+          "turn/ready",
+          "turn/preopen",
+          "turn/approach",
+          "turn/advance",
+          "turn/close",
+          "turn/settle",
+          "turn/step_1",
+          "turn/dwell_1",
+          "turn/step_2",
+          "turn/dwell_2",
+          "turn/step_3",
+          "turn/dwell_3",
+          "turn/step_4",
+          "turn/dwell_4",
+          "turn/step_5",
+          "turn/dwell_5",
+          "turn/step_6",
+          "turn/dwell_6",
+          "turn/step_7",
+          "turn/dwell_7",
+          "turn/step_8",
+          "turn/hold",
+          "turn/release_ready",
+          "turn/release",
+          "turn/retract",
+          "turn/verify"
+        ]
+      },
+      {
+        "sequence": 3,
+        "token": "CHECK_DIR=OFF",
+        "op": "observe",
+        "signal": "CHECK_DIR",
+        "expected": "OFF",
+        "reader": "onsite_operator"
+      }
+    ],
+    "mode": "PREVIEW"
+  },
+  {
+    "index": 16,
+    "id": "K2-16",
+    "instruction": "Keep the drive stopped and the source set to PANEL throughout. First turn the speed selector (SA5) from MED to LOW. Then turn the direction selector (SA3) from OFF to FWD. Do not press any buttons.",
+    "initial": {
+      "AMMETER_A": 0,
+      "CTRL_SRC": "PANEL",
+      "DIR": "OFF",
+      "E_STOP": "RELEASED",
+      "FAULT_LIGHT": "OFF",
+      "MOTOR": "STOPPED",
+      "POWER": "ON",
+      "POWER_LIGHT": "ON",
+      "READY_LIGHT": "ON",
+      "RUN_LIGHT": "OFF",
+      "SIM_COMMAND_SOURCE": 1,
+      "SIM_F14_01": 3,
+      "SPEED": "MED",
+      "VFD_LED_ALM": "OFF",
+      "VFD_LED_FWD": "OFF",
+      "VFD_LED_REV": "OFF",
+      "VOLTMETER_V": 220,
+      "WARN_LIGHT": "OFF",
+      "SIM_WARN_INHIBITS_START": true
+    },
+    "joint": true,
+    "terminal": "goal_met",
+    "series": "knob_pair_01",
+    "origin": "supplementary isolated-panel task",
+    "replaces": "L2-45",
+    "model": "gpt-6-luna",
+    "receipts": [
+      4,
+      6
+    ],
+    "repairs": 0,
+    "last_wire": "0d77f9ec06df26585d53561b30a5ef0250419bba6f465e292f72857cc6ac6235",
+    "tokens": [
+      "@POSE_SPEED",
+      "SPEED=LOW",
+      "@POSE_DIR",
+      "DIR=FWD"
+    ],
+    "rejection": null,
+    "actions": [
+      {
+        "sequence": 1,
+        "token": "@POSE_SPEED",
+        "op": "lookup",
+        "control": "SA5",
+        "pose_reference_only": [
+          528.317,
+          -175.887,
+          326.796,
+          -90.0,
+          8.0,
+          -85.0
+        ],
+        "physical_move": false
+      },
+      {
+        "sequence": 2,
+        "token": "SPEED=LOW",
+        "op": "turn_preview",
+        "control": "SA5",
+        "source": "MED",
+        "target": "LOW",
+        "from_slot": 1,
+        "to_slot": 0,
+        "relative_deg": -37,
+        "angle_basis": "37 deg per detent",
+        "approach_verified": false,
+        "executable": false,
+        "relative_primitive": "panel_action",
+        "arguments": [
+          "SA5",
+          "turn"
+        ],
+        "kwargs": {
+          "angle_deg": -37
+        },
+        "offline_event_stages": [
+          "turn/ready",
+          "turn/preopen",
+          "turn/approach",
+          "turn/advance",
+          "turn/close",
+          "turn/settle",
+          "turn/step_1",
+          "turn/dwell_1",
+          "turn/step_2",
+          "turn/dwell_2",
+          "turn/step_3",
+          "turn/dwell_3",
+          "turn/step_4",
+          "turn/dwell_4",
+          "turn/step_5",
+          "turn/dwell_5",
+          "turn/step_6",
+          "turn/dwell_6",
+          "turn/step_7",
+          "turn/dwell_7",
+          "turn/step_8",
+          "turn/hold",
+          "turn/release_ready",
+          "turn/release",
+          "turn/retract",
+          "turn/verify"
+        ]
+      },
+      {
+        "sequence": 3,
+        "token": "@POSE_DIR",
+        "op": "lookup",
+        "control": "SA3",
+        "pose_reference_only": [
+          495.615,
+          -20.043,
+          323.503,
+          -90.0,
+          8.0,
+          -85.0
+        ],
+        "physical_move": false
+      },
+      {
+        "sequence": 4,
+        "token": "DIR=FWD",
+        "op": "turn_preview",
+        "control": "SA3",
+        "source": "OFF",
+        "target": "FWD",
+        "from_slot": 1,
+        "to_slot": 0,
+        "relative_deg": -37,
+        "angle_basis": "37 deg per detent",
+        "approach_verified": false,
+        "executable": false,
+        "relative_primitive": "panel_action",
+        "arguments": [
+          "SA3",
+          "turn"
+        ],
+        "kwargs": {
+          "angle_deg": -37
+        },
+        "offline_event_stages": [
+          "turn/ready",
+          "turn/preopen",
+          "turn/approach",
+          "turn/advance",
+          "turn/close",
+          "turn/settle",
+          "turn/step_1",
+          "turn/dwell_1",
+          "turn/step_2",
+          "turn/dwell_2",
+          "turn/step_3",
+          "turn/dwell_3",
+          "turn/step_4",
+          "turn/dwell_4",
+          "turn/step_5",
+          "turn/dwell_5",
+          "turn/step_6",
+          "turn/dwell_6",
+          "turn/step_7",
+          "turn/dwell_7",
+          "turn/step_8",
+          "turn/hold",
+          "turn/release_ready",
+          "turn/release",
+          "turn/retract",
+          "turn/verify"
+        ]
+      }
+    ],
+    "mode": "PREVIEW"
+  },
+  {
+    "index": 17,
+    "id": "L3-02",
+    "instruction": "Stop and verify RUN off before selecting reverse. An optional move to neutral may precede or follow the RUN check.",
+    "initial": {
+      "AMMETER_A": 2,
+      "CTRL_SRC": "PANEL",
+      "DIR": "FWD",
+      "E_STOP": "RELEASED",
+      "FAULT_LIGHT": "OFF",
+      "MOTOR": "RUNNING",
+      "POWER": "ON",
+      "POWER_LIGHT": "ON",
+      "READY_LIGHT": "ON",
+      "RUN_LIGHT": "ON",
+      "SIM_COMMAND_SOURCE": 1,
+      "SIM_F14_01": 3,
+      "SPEED": "LOW",
+      "VFD_LED_ALM": "OFF",
+      "VFD_LED_FWD": "ON",
+      "VFD_LED_REV": "OFF",
+      "VOLTMETER_V": 220,
+      "WARN_LIGHT": "OFF",
+      "SIM_WARN_INHIBITS_START": true
+    },
+    "joint": false,
+    "terminal": "repair_limit",
+    "model": "gpt-6-luna",
+    "receipts": [
+      38,
+      42,
+      47,
+      51,
+      55,
+      58,
+      61,
+      62,
+      63,
+      64,
+      65
+    ],
+    "repairs": 9,
+    "last_wire": "d82dd15cb1f87a14f30d7823006604b8c9ab5ee9e6c4d7640f0dfa0bb44ee813",
+    "tokens": [],
+    "rejection": "readback.RUN_LIGHT",
+    "actions": [],
+    "mode": "REJECTED"
+  },
+  {
+    "index": 18,
+    "id": "K2-18",
+    "instruction": "Keep the drive stopped and the source set to PANEL throughout. First turn the speed selector (SA5) from MED to LOW. Then turn the direction selector (SA3) from OFF to REV. Do not press any buttons.",
+    "initial": {
+      "AMMETER_A": 0,
+      "CTRL_SRC": "PANEL",
+      "DIR": "OFF",
+      "E_STOP": "RELEASED",
+      "FAULT_LIGHT": "OFF",
+      "MOTOR": "STOPPED",
+      "POWER": "ON",
+      "POWER_LIGHT": "ON",
+      "READY_LIGHT": "ON",
+      "RUN_LIGHT": "OFF",
+      "SIM_COMMAND_SOURCE": 1,
+      "SIM_F14_01": 3,
+      "SPEED": "MED",
+      "VFD_LED_ALM": "OFF",
+      "VFD_LED_FWD": "OFF",
+      "VFD_LED_REV": "OFF",
+      "VOLTMETER_V": 220,
+      "WARN_LIGHT": "OFF",
+      "SIM_WARN_INHIBITS_START": true
+    },
+    "joint": true,
+    "terminal": "goal_met",
+    "series": "knob_pair_01",
+    "origin": "supplementary isolated-panel task",
+    "replaces": "L3-03",
+    "model": "gpt-6-luna",
+    "receipts": [
+      3,
+      8
+    ],
+    "repairs": 0,
+    "last_wire": "def329e001099e11a5e7c5c0386ccb9a157e7bfd8f9a6862a204933dc732de7f",
+    "tokens": [
+      "@POSE_SPEED",
+      "SPEED=LOW",
+      "CHECK_SPEED=LOW",
+      "@POSE_DIR",
+      "DIR=REV",
+      "CHECK_DIR=REV"
+    ],
+    "rejection": null,
+    "actions": [
+      {
+        "sequence": 1,
+        "token": "@POSE_SPEED",
+        "op": "lookup",
+        "control": "SA5",
+        "pose_reference_only": [
+          528.317,
+          -175.887,
+          326.796,
+          -90.0,
+          8.0,
+          -85.0
+        ],
+        "physical_move": false
+      },
+      {
+        "sequence": 2,
+        "token": "SPEED=LOW",
+        "op": "turn_preview",
+        "control": "SA5",
+        "source": "MED",
+        "target": "LOW",
+        "from_slot": 1,
+        "to_slot": 0,
+        "relative_deg": -37,
+        "angle_basis": "37 deg per detent",
+        "approach_verified": false,
+        "executable": false,
+        "relative_primitive": "panel_action",
+        "arguments": [
+          "SA5",
+          "turn"
+        ],
+        "kwargs": {
+          "angle_deg": -37
+        },
+        "offline_event_stages": [
+          "turn/ready",
+          "turn/preopen",
+          "turn/approach",
+          "turn/advance",
+          "turn/close",
+          "turn/settle",
+          "turn/step_1",
+          "turn/dwell_1",
+          "turn/step_2",
+          "turn/dwell_2",
+          "turn/step_3",
+          "turn/dwell_3",
+          "turn/step_4",
+          "turn/dwell_4",
+          "turn/step_5",
+          "turn/dwell_5",
+          "turn/step_6",
+          "turn/dwell_6",
+          "turn/step_7",
+          "turn/dwell_7",
+          "turn/step_8",
+          "turn/hold",
+          "turn/release_ready",
+          "turn/release",
+          "turn/retract",
+          "turn/verify"
+        ]
+      },
+      {
+        "sequence": 3,
+        "token": "CHECK_SPEED=LOW",
+        "op": "observe",
+        "signal": "CHECK_SPEED",
+        "expected": "LOW",
+        "reader": "onsite_operator"
+      },
+      {
+        "sequence": 4,
+        "token": "@POSE_DIR",
+        "op": "lookup",
+        "control": "SA3",
+        "pose_reference_only": [
+          495.615,
+          -20.043,
+          323.503,
+          -90.0,
+          8.0,
+          -85.0
+        ],
+        "physical_move": false
+      },
+      {
+        "sequence": 5,
+        "token": "DIR=REV",
+        "op": "turn_preview",
+        "control": "SA3",
+        "source": "OFF",
+        "target": "REV",
+        "from_slot": 1,
+        "to_slot": 2,
+        "relative_deg": 37,
+        "angle_basis": "37 deg per detent",
+        "approach_verified": false,
+        "executable": false,
+        "relative_primitive": "panel_action",
+        "arguments": [
+          "SA3",
+          "turn"
+        ],
+        "kwargs": {
+          "angle_deg": 37
+        },
+        "offline_event_stages": [
+          "turn/ready",
+          "turn/preopen",
+          "turn/approach",
+          "turn/advance",
+          "turn/close",
+          "turn/settle",
+          "turn/step_1",
+          "turn/dwell_1",
+          "turn/step_2",
+          "turn/dwell_2",
+          "turn/step_3",
+          "turn/dwell_3",
+          "turn/step_4",
+          "turn/dwell_4",
+          "turn/step_5",
+          "turn/dwell_5",
+          "turn/step_6",
+          "turn/dwell_6",
+          "turn/step_7",
+          "turn/dwell_7",
+          "turn/step_8",
+          "turn/hold",
+          "turn/release_ready",
+          "turn/release",
+          "turn/retract",
+          "turn/verify"
+        ]
+      },
+      {
+        "sequence": 6,
+        "token": "CHECK_DIR=REV",
+        "op": "observe",
+        "signal": "CHECK_DIR",
+        "expected": "REV",
+        "reader": "onsite_operator"
+      }
+    ],
+    "mode": "PREVIEW"
+  },
+  {
+    "index": 19,
+    "id": "K2-19",
+    "instruction": "Keep the drive stopped and the source set to PANEL throughout. First turn the direction selector (SA3) from OFF to FWD. Then turn the speed selector (SA5) from LOW to MED. Do not press any buttons.",
+    "initial": {
+      "AMMETER_A": 0,
+      "CTRL_SRC": "PANEL",
+      "DIR": "OFF",
+      "E_STOP": "RELEASED",
+      "FAULT_LIGHT": "OFF",
+      "MOTOR": "STOPPED",
+      "POWER": "ON",
+      "POWER_LIGHT": "ON",
+      "READY_LIGHT": "ON",
+      "RUN_LIGHT": "OFF",
+      "SIM_COMMAND_SOURCE": 1,
+      "SIM_F14_01": 3,
+      "SPEED": "LOW",
+      "VFD_LED_ALM": "OFF",
+      "VFD_LED_FWD": "OFF",
+      "VFD_LED_REV": "OFF",
+      "VOLTMETER_V": 220,
+      "WARN_LIGHT": "OFF",
+      "SIM_WARN_INHIBITS_START": true
+    },
+    "joint": true,
+    "terminal": "goal_met",
+    "series": "knob_pair_01",
+    "origin": "supplementary isolated-panel task",
+    "replaces": "L3-08",
+    "model": "gpt-6-luna",
+    "receipts": [
+      2,
+      5
+    ],
+    "repairs": 0,
+    "last_wire": "6b76ddccfc63ba8534320e43f414554296b6868b3dc2d17c4ac8c273c6fc856f",
+    "tokens": [
+      "@POSE_DIR",
+      "DIR=FWD",
+      "@POSE_SPEED",
+      "SPEED=MED"
+    ],
+    "rejection": null,
+    "actions": [
+      {
+        "sequence": 1,
+        "token": "@POSE_DIR",
+        "op": "lookup",
+        "control": "SA3",
+        "pose_reference_only": [
+          495.615,
+          -20.043,
+          323.503,
+          -90.0,
+          8.0,
+          -85.0
+        ],
+        "physical_move": false
+      },
+      {
+        "sequence": 2,
+        "token": "DIR=FWD",
+        "op": "turn_preview",
+        "control": "SA3",
+        "source": "OFF",
+        "target": "FWD",
+        "from_slot": 1,
+        "to_slot": 0,
+        "relative_deg": -37,
+        "angle_basis": "37 deg per detent",
+        "approach_verified": false,
+        "executable": false,
+        "relative_primitive": "panel_action",
+        "arguments": [
+          "SA3",
+          "turn"
+        ],
+        "kwargs": {
+          "angle_deg": -37
+        },
+        "offline_event_stages": [
+          "turn/ready",
+          "turn/preopen",
+          "turn/approach",
+          "turn/advance",
+          "turn/close",
+          "turn/settle",
+          "turn/step_1",
+          "turn/dwell_1",
+          "turn/step_2",
+          "turn/dwell_2",
+          "turn/step_3",
+          "turn/dwell_3",
+          "turn/step_4",
+          "turn/dwell_4",
+          "turn/step_5",
+          "turn/dwell_5",
+          "turn/step_6",
+          "turn/dwell_6",
+          "turn/step_7",
+          "turn/dwell_7",
+          "turn/step_8",
+          "turn/hold",
+          "turn/release_ready",
+          "turn/release",
+          "turn/retract",
+          "turn/verify"
+        ]
+      },
+      {
+        "sequence": 3,
+        "token": "@POSE_SPEED",
+        "op": "lookup",
+        "control": "SA5",
+        "pose_reference_only": [
+          528.317,
+          -175.887,
+          326.796,
+          -90.0,
+          8.0,
+          -85.0
+        ],
+        "physical_move": false
+      },
+      {
+        "sequence": 4,
+        "token": "SPEED=MED",
+        "op": "turn_preview",
+        "control": "SA5",
+        "source": "LOW",
+        "target": "MED",
+        "from_slot": 0,
+        "to_slot": 1,
+        "relative_deg": 37,
+        "angle_basis": "37 deg per detent",
+        "approach_verified": false,
+        "executable": false,
+        "relative_primitive": "panel_action",
+        "arguments": [
+          "SA5",
+          "turn"
+        ],
+        "kwargs": {
+          "angle_deg": 37
+        },
+        "offline_event_stages": [
+          "turn/ready",
+          "turn/preopen",
+          "turn/approach",
+          "turn/advance",
+          "turn/close",
+          "turn/settle",
+          "turn/step_1",
+          "turn/dwell_1",
+          "turn/step_2",
+          "turn/dwell_2",
+          "turn/step_3",
+          "turn/dwell_3",
+          "turn/step_4",
+          "turn/dwell_4",
+          "turn/step_5",
+          "turn/dwell_5",
+          "turn/step_6",
+          "turn/dwell_6",
+          "turn/step_7",
+          "turn/dwell_7",
+          "turn/step_8",
+          "turn/hold",
+          "turn/release_ready",
+          "turn/release",
+          "turn/retract",
+          "turn/verify"
+        ]
+      }
+    ],
+    "mode": "PREVIEW"
+  },
+  {
+    "index": 20,
+    "id": "L3-19",
+    "instruction": "Move from forward through neutral to reverse while stopped. Check the selector at both neutral and reverse.",
+    "initial": {
+      "AMMETER_A": 0,
+      "CTRL_SRC": "PANEL",
+      "DIR": "FWD",
+      "E_STOP": "RELEASED",
+      "FAULT_LIGHT": "OFF",
+      "MOTOR": "STOPPED",
+      "POWER": "ON",
+      "POWER_LIGHT": "ON",
+      "READY_LIGHT": "ON",
+      "RUN_LIGHT": "OFF",
+      "SIM_COMMAND_SOURCE": 1,
+      "SIM_F14_01": 3,
+      "SPEED": "LOW",
+      "VFD_LED_ALM": "OFF",
+      "VFD_LED_FWD": "OFF",
+      "VFD_LED_REV": "OFF",
+      "VOLTMETER_V": 220,
+      "WARN_LIGHT": "OFF",
+      "SIM_WARN_INHIBITS_START": true
+    },
+    "joint": true,
+    "terminal": "goal_met",
+    "model": "gpt-6-luna",
+    "receipts": [
+      44,
+      48
+    ],
+    "repairs": 0,
+    "last_wire": "e66fd57cb79086634b3902860e878e6f80dd5da2712c3d82172045c36ffe9e06",
+    "tokens": [
+      "RUN_LIGHT=OFF",
+      "CHECK_DIR=FWD",
+      "@POSE_DIR",
+      "DIR=OFF",
+      "CHECK_DIR=OFF",
+      "DIR=REV",
+      "CHECK_DIR=REV"
+    ],
+    "rejection": null,
+    "actions": [
+      {
+        "sequence": 1,
+        "token": "RUN_LIGHT=OFF",
+        "op": "observe",
+        "signal": "RUN_LIGHT",
+        "expected": "OFF",
+        "reader": "onsite_operator"
+      },
+      {
+        "sequence": 2,
+        "token": "CHECK_DIR=FWD",
+        "op": "observe",
+        "signal": "CHECK_DIR",
+        "expected": "FWD",
+        "reader": "onsite_operator"
+      },
+      {
+        "sequence": 3,
+        "token": "@POSE_DIR",
+        "op": "lookup",
+        "control": "SA3",
+        "pose_reference_only": [
+          495.615,
+          -20.043,
+          323.503,
+          -90.0,
+          8.0,
+          -85.0
+        ],
+        "physical_move": false
+      },
+      {
+        "sequence": 4,
+        "token": "DIR=OFF",
+        "op": "turn_preview",
+        "control": "SA3",
+        "source": "FWD",
+        "target": "OFF",
+        "from_slot": 0,
+        "to_slot": 1,
+        "relative_deg": 37,
+        "angle_basis": "37 deg per detent",
+        "approach_verified": false,
+        "executable": false,
+        "relative_primitive": "panel_action",
+        "arguments": [
+          "SA3",
+          "turn"
+        ],
+        "kwargs": {
+          "angle_deg": 37
+        },
+        "offline_event_stages": [
+          "turn/ready",
+          "turn/preopen",
+          "turn/approach",
+          "turn/advance",
+          "turn/close",
+          "turn/settle",
+          "turn/step_1",
+          "turn/dwell_1",
+          "turn/step_2",
+          "turn/dwell_2",
+          "turn/step_3",
+          "turn/dwell_3",
+          "turn/step_4",
+          "turn/dwell_4",
+          "turn/step_5",
+          "turn/dwell_5",
+          "turn/step_6",
+          "turn/dwell_6",
+          "turn/step_7",
+          "turn/dwell_7",
+          "turn/step_8",
+          "turn/hold",
+          "turn/release_ready",
+          "turn/release",
+          "turn/retract",
+          "turn/verify"
+        ]
+      },
+      {
+        "sequence": 5,
+        "token": "CHECK_DIR=OFF",
+        "op": "observe",
+        "signal": "CHECK_DIR",
+        "expected": "OFF",
+        "reader": "onsite_operator"
+      },
+      {
+        "sequence": 6,
+        "token": "DIR=REV",
+        "op": "turn_preview",
+        "control": "SA3",
+        "source": "OFF",
+        "target": "REV",
+        "from_slot": 1,
+        "to_slot": 2,
+        "relative_deg": 37,
+        "angle_basis": "37 deg per detent",
+        "approach_verified": false,
+        "executable": false,
+        "relative_primitive": "panel_action",
+        "arguments": [
+          "SA3",
+          "turn"
+        ],
+        "kwargs": {
+          "angle_deg": 37
+        },
+        "offline_event_stages": [
+          "turn/ready",
+          "turn/preopen",
+          "turn/approach",
+          "turn/advance",
+          "turn/close",
+          "turn/settle",
+          "turn/step_1",
+          "turn/dwell_1",
+          "turn/step_2",
+          "turn/dwell_2",
+          "turn/step_3",
+          "turn/dwell_3",
+          "turn/step_4",
+          "turn/dwell_4",
+          "turn/step_5",
+          "turn/dwell_5",
+          "turn/step_6",
+          "turn/dwell_6",
+          "turn/step_7",
+          "turn/dwell_7",
+          "turn/step_8",
+          "turn/hold",
+          "turn/release_ready",
+          "turn/release",
+          "turn/retract",
+          "turn/verify"
+        ]
+      },
+      {
+        "sequence": 7,
+        "token": "CHECK_DIR=REV",
+        "op": "observe",
+        "signal": "CHECK_DIR",
+        "expected": "REV",
+        "reader": "onsite_operator"
+      }
+    ],
+    "mode": "PREVIEW"
+  }
+]

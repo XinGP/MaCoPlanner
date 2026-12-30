@@ -1,0 +1,51 @@
+{
+  "experiments.zip": {
+    "bytes": 390594046,
+    "files": 4353,
+    "sha256": "f734b76af0e1fd1820f8302dccbd53a4429e90df9faccb72bb76a20299ceebf8",
+    "zenodo": {
+      "url": "https://zenodo.org/records/25760817/files/experiments.zip?download=1",
+      "size": 390594046,
+      "checksum": "md5:9fafeeb65d4620a3ac3654ecb6db46ab",
+      "matches_local_archive": true
+    }
+  },
+  "perception.zip": {
+    "bytes": 4129083074,
+    "files": 1532,
+    "sha256": "1d654add05779f154ca35183b02806e370178dafca78a9906046172b5b91e539",
+    "zenodo": {
+      "url": "https://zenodo.org/records/25760817/files/perception.zip?download=1",
+      "size": 4129083074,
+      "checksum": "md5:c1461a7101f09d59d0346c30a5d79824",
+      "matches_local_archive": true
+    }
+  },
+  "raw_records.zip": {
+    "bytes": 6229944236,
+    "files": 2801,
+    "sha256": "60dbabb8fc44c7ee97ede7bc3fc38e73d22bd21a9716c61584c03d283528690b",
+    "zenodo": {
+      "url": "https://zenodo.org/records/25760817/files/raw_records.zip?download=1",
+      "size": 6229944236,
+      "checksum": "md5:a71d579c05dd9c93407a3192effd5dad",
+      "matches_local_archive": true
+    }
+  },
+  "Video.zip": {
+    "bytes": 123129326,
+    "files": 18,
+    "sha256": "2d284bc36a57c5b79aeedf8f305e295246d898aec8717715091fe79b26081ebb",
+    "zenodo": {
+      "url": "https://zenodo.org/records/25760817/files/Video.zip?download=1",
+      "size": 123129326,
+      "checksum": "md5:52d33e8a45ea1d51f48f4d722f541f50",
+      "matches_local_archive": true
+    }
+  },
+  "MacoPlanner_raw_data.zip": {
+    "bytes": 4639176198,
+    "files": 5908,
+    "sha256": "1eafe392d7ba1cac6d07b5ea721c73d63cef056eb647299795f289e452051d55"
+  }
+}

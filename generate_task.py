@@ -1,4 +1,4 @@
-"""Generate and score a fresh MaCoPlanner trajectory for one simulation task."""
+"""Generate and score a panel planning trajectory for a benchmark method."""
 
 import argparse
 import ast
@@ -172,8 +172,50 @@ def main():
         type=Path,
         help="frozen E5 snapshot for fresh decomposition and retrieval",
     )
+    from methods.comparison import METHODS, generate as compare
+
+    parser.add_argument(
+        "--method",
+        type=lambda v: "LLM3" if v == "LLM³" else v,
+        choices=METHODS,
+        default="MaCoPlanner",
+    )
+    parser.add_argument(
+        "--recorded",
+        action="store_true",
+        help="drive the comparison controller with archived responses and check every generated request",
+    )
     args = parser.parse_args()
+    os.environ.setdefault("TIKTOKEN_CACHE_DIR", str(ROOT / "methods/tokenizer"))
     secret = os.environ.get("OPENAI_API_KEY")
+    if args.e5 and args.method != "MaCoPlanner":
+        parser.error("--e5 is available for MaCoPlanner")
+    if args.recorded:
+        if args.method == "MaCoPlanner":
+            parser.error("use review_sources.py for archived MaCoPlanner inputs")
+        from review_methods import get_case
+        from benchmark.passages.evidence import digest
+
+        archive = get_case(args.method, args.task)
+        calls = [c for c in archive["cases"][args.task]["calls"] if "request" in c]
+        index = 0
+
+        def replay(body):
+            nonlocal index
+            if index >= len(calls) or digest(body) != calls[index]["sha256"]:
+                raise ValueError(f"Generated request differs at call {index}")
+            raw = calls[index]["answer"]
+            index += 1
+            try:
+                return json.loads(raw) if raw else None
+            except ValueError:
+                return None
+
+        result = compare(args.task, args.method, replay)
+        if index != len(calls):
+            raise ValueError(f"Used {index} of {len(calls)} calls")
+        print(json.dumps(result, ensure_ascii=False, indent=2))
+        return
     if not secret:
         parser.error("set OPENAI_API_KEY for fresh model generation")
 
@@ -190,7 +232,17 @@ def main():
             result = json.load(response)["choices"][0]["message"]
         return json.loads(result["content"])
 
-    print(json.dumps(generate(args.task, send, args.e5), ensure_ascii=False, indent=2))
+    print(
+        json.dumps(
+            (
+                generate(args.task, send, args.e5)
+                if args.method == "MaCoPlanner"
+                else compare(args.task, args.method, send)
+            ),
+            ensure_ascii=False,
+            indent=2,
+        )
+    )
 
 
 if __name__ == "__main__":

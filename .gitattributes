@@ -5,3 +5,7 @@
 *.pdf binary
 *.png binary
 *.gz binary
+*.npz binary
+*.xlsx binary
+methods/tokenizer/fb374d419588a4632f3f557e76b4b70aebbca790 binary
+evidence/**/*.csv -text whitespace=cr-at-eol

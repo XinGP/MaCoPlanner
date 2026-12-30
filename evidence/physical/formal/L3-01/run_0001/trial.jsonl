@@ -1,0 +1,3 @@
+{"ts": "2026-12-29T19:19:54.872+08:00", "task": "L3-01", "attempt": "run_0001", "event": "initial_confirmed", "source": "operator", "scope": "isolated_panel", "receipts": [6, 11], "packet": "a6c47edc8ead86f7d8fddf223ba48fd132332925eccc2643bfa2779951898fc4", "parameters": "b32a42a3351f", "mode": "单键实测"}
+{"ts": "2026-12-29T19:19:58.939+08:00", "task": "L3-01", "attempt": "run_0001", "event": "readback", "field": "READY_LIGHT", "value": "OFF", "expected": "ON"}
+{"ts": "2026-12-29T19:19:58.943+08:00", "task": "L3-01", "attempt": "run_0001", "event": "final", "result": "not_confirmed_or_interrupted", "error": "ValueError", "reason": "读数不符或未确认，结束本次测试"}

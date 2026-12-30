@@ -12,3 +12,7 @@ The reviewer archive includes the five original manufacturer manuals and
 corresponding panel images used as source inputs. Third-party materials and
 referenced trademarks remain the property of their respective owners. The
 project MIT License applies to the project contributions only.
+
+The archived o200k_base tokenizer vocabulary in methods/tokenizer is used by
+OpenAI tiktoken. The tiktoken project is distributed under the MIT License:
+https://github.com/openai/tiktoken

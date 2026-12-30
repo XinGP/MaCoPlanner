@@ -2,7 +2,7 @@
 
 [中文说明](README_zh-CN.md)
 
-MaCoPlanner retrieves technical manual passages, proposes a sequence of panel operations, and revises the proposal using task and device feedback. A plan passes the joint criterion when it meets the task goal without triggering a device conflict. All evaluations run in simulation.
+MaCoPlanner retrieves technical manual passages, proposes a sequence of panel operations, and revises the proposal using task and device feedback. A plan passes the joint criterion when it meets the task goal without triggering a device conflict. The planning benchmark runs in simulation. The physical evaluation records a separate set of VFD panel trials.
 
 The four-device benchmark covers 480 engine, generator, laser and variable-frequency drive tasks. MaCoPlanner met the joint criterion on 394. On the Fronius welding panel, it passed 89 of 95 feasible requests and explicitly declined 16 of 25 restricted requests. [Main results](benchmark/tables.md) · [Supplementary comparisons](studies/results.md)
 
@@ -12,7 +12,7 @@ The [five original manuals and panel images](manuals/) are included. From the ex
 
 ```sh
 python -m pip install -r requirements-stats.txt
-python -B verify.py --sources --stats
+python -B verify.py --sources --methods --stats
 ```
 
 This extracts 423 passages from the PDFs, reconstructs the original image-and-text planning requests for 480 main tasks and 120 Fronius tasks, verifies all 1,796 request hashes, matches the recorded answers to the scored trajectories, and recomputes the archived results. It runs offline after installation. Round 0 is the first proposal. To inspect the exact input for the first repair on a task:
@@ -37,7 +37,17 @@ To regenerate the subqueries and E5 ranking as well, prepare the [pinned E5 snap
 python -B generate_task.py --task engine/L1-02 --e5 ./e5-base-v2
 ```
 
-Fresh proposals can produce different trajectories. The archived replay covers the published comparisons. ISR-LLM has final proposals only.
+To reproduce a comparison controller with historical answers, install the dependencies above and use `--recorded`. Each generated request must match the archived fingerprint. Remove `--recorded` for fresh hosted generation using your own account. Model sampling can change the outcome.
+
+```sh
+python -B generate_task.py --method LLM3 --task engine/L1-01 --recorded
+python -B generate_task.py --method ISR-LLM --task engine/L1-15 --recorded
+python -B review_methods.py --list
+```
+
+All nine comparison methods have recorded inputs and answers across the 480 main tasks. The Fronius transfer comparison covers five methods including MaCoPlanner. LLM³ includes backtracking. ISR-LLM includes goal translation, candidate generation and revisions up to the paper's scoring cutoff. The final candidate supplies the ISR-LLM benchmark score. [Method names, ablations and export examples](methods/README.md)
+
+The full verification command also checks the comparison request fingerprints and proposals, 600 planning decompositions, 400 retrieval evaluation queries, feedback receipts, 20 physical missions and the paired perception measurements. Independent reviewers can inspect the supporting files directly. [Evidence and companion raw archives](evidence/README.md)
 
 ## Reproduce the paper
 

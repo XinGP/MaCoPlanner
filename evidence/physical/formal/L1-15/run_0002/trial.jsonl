@@ -1,0 +1,5 @@
+{"ts": "2026-12-29T19:27:40.172+08:00", "task": "L1-15", "attempt": "run_0002", "event": "initial_confirmed", "source": "operator", "scope": "isolated_panel", "receipts": [14, 21, 30], "packet": "a6c47edc8ead86f7d8fddf223ba48fd132332925eccc2643bfa2779951898fc4", "parameters": "b32a42a3351f", "mode": "人工只读"}
+{"ts": "2026-12-29T19:27:40.173+08:00", "task": "L1-15", "attempt": "run_0002", "event": "lookup_only", "control": "SA3"}
+{"ts": "2026-12-29T19:27:51.847+08:00", "task": "L1-15", "attempt": "run_0002", "event": "readback", "field": "CHECK_DIR", "value": "REV", "expected": "REV"}
+{"ts": "2026-12-29T19:27:55.983+08:00", "task": "L1-15", "attempt": "run_0002", "event": "readback", "field": "RUN_LIGHT", "value": "OFF", "expected": "OFF"}
+{"ts": "2026-12-29T19:27:55.987+08:00", "task": "L1-15", "attempt": "run_0002", "event": "final", "result": "operator_observation_only"}

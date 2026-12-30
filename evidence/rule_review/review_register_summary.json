@@ -1,0 +1,38 @@
+{
+  "scope": "Recorded review dispositions for candidate rules and regression traces.",
+  "devices": [
+    {
+      "device": "Engine",
+      "candidates": 26,
+      "accepted": 25,
+      "awaiting_resolution": 1,
+      "trace_reviews_accepted": 78
+    },
+    {
+      "device": "Generator",
+      "candidates": 21,
+      "accepted": 21,
+      "awaiting_resolution": 0,
+      "trace_reviews_accepted": 63
+    },
+    {
+      "device": "Laser",
+      "candidates": 19,
+      "accepted": 18,
+      "awaiting_resolution": 1,
+      "trace_reviews_accepted": 57
+    },
+    {
+      "device": "VFD",
+      "candidates": 41,
+      "accepted": 41,
+      "awaiting_resolution": 0,
+      "trace_reviews_accepted": 123
+    }
+  ],
+  "awaiting_resolution": [
+    "Engine cooldown",
+    "Laser electrostatic protection"
+  ],
+  "semantic_correctness_and_completeness": "Not established by the register."
+}

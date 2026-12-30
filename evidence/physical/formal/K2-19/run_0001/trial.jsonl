@@ -1,0 +1,33 @@
+{"ts": "2026-12-29T20:52:03.850+08:00", "task": "K2-19", "attempt": "run_0001", "event": "initial_confirmed", "source": "operator", "scope": "isolated_panel", "receipts": [2, 5], "series": "knob_pair_01", "origin": "supplementary isolated-panel task", "packet": "d4e6b2d43f1f7ac5e65030e9ad54c4ff24b281a8f4673c473d2e101ccf1093ee", "parameters": "b32a42a3351f", "mode": "旋钮 / 组合实测"}
+{"ts": "2026-12-29T20:52:03.851+08:00", "task": "K2-19", "attempt": "run_0001", "event": "lookup_only", "control": "SA3"}
+{"ts": "2026-12-29T20:52:08.306+08:00", "task": "K2-19", "attempt": "run_0001", "event": "readback", "field": "RUN_LIGHT", "value": "OFF", "expected": "OFF"}
+{"ts": "2026-12-29T20:52:10.258+08:00", "task": "K2-19", "attempt": "run_0001", "event": "readback", "field": "VFD_LED_FWD", "value": "OFF", "expected": "OFF"}
+{"ts": "2026-12-29T20:52:12.074+08:00", "task": "K2-19", "attempt": "run_0001", "event": "readback", "field": "VFD_LED_REV", "value": "OFF", "expected": "OFF"}
+{"ts": "2026-12-29T20:52:16.970+08:00", "task": "K2-19", "attempt": "run_0001", "event": "readback", "field": "SA3 当前档位", "value": "OFF", "expected": "OFF"}
+{"ts": "2026-12-29T20:52:18.618+08:00", "task": "K2-19", "attempt": "run_0001", "event": "readback", "field": "现场已核实完全静止、无保持启动信号或自动重启条件、夹爪已脱离且路径安全", "value": "Y", "expected": "Y"}
+{"ts": "2026-12-29T20:52:30.475+08:00", "task": "K2-19", "attempt": "run_0001", "event": "preflight", "arm": {"GetPose": "dobot_msgs_v3.srv.GetPose_Response(res=0, pose='{500.346985,-13.453001,214.000000,-80.000000,45.000000,-90.000000}')", "RobotMode": "dobot_msgs_v3.srv.RobotMode_Response(mode='5', res=0)", "GetErrorID": "dobot_msgs_v3.srv.GetErrorID_Response(res=0, error_id='')"}, "gripper": "已初始化  |  到位，未检测到物体  |  位置反馈 500/1000  |  寄存器 [1, 1, 500]\n已初始化  |  到位，未检测到物体  |  位置反馈 500/1000  |  寄存器 [1, 1, 500]\n已初始化  |  到位，未检测到物体  |  位置反馈 500/1000  |  寄存器 [1, 1, 500]\n"}
+{"ts": "2026-12-29T20:52:30.483+08:00", "task": "K2-19", "attempt": "run_0001", "event": "enter_driver", "control": "SA3", "source": "OFF", "target": "FWD", "angle": -37.0, "approach": [477.615, -20.043, 323.503, -90.0, 45.0, -85.0]}
+{"ts": "2026-12-29T20:52:59.218+08:00", "task": "K2-19", "attempt": "run_0001", "event": "turn_retracted", "control": "SA3", "report_sha": "7d0cf9212bc0138407554fe578f3c373e36f47bfae947c8054571e0a196610e9"}
+{"ts": "2026-12-29T20:53:02.847+08:00", "task": "K2-19", "attempt": "run_0001", "event": "home_confirmed", "control": "SA3"}
+{"ts": "2026-12-29T20:53:07.730+08:00", "task": "K2-19", "attempt": "run_0001", "event": "readback", "field": "SA3 到位后实际档位", "value": "FWD", "expected": "FWD"}
+{"ts": "2026-12-29T20:53:10.306+08:00", "task": "K2-19", "attempt": "run_0001", "event": "readback", "field": "RUN_LIGHT", "value": "OFF", "expected": "OFF"}
+{"ts": "2026-12-29T20:53:11.602+08:00", "task": "K2-19", "attempt": "run_0001", "event": "readback", "field": "已释放并回位，柜面无异常、仍静止", "value": "Y", "expected": "Y"}
+{"ts": "2026-12-29T20:53:11.606+08:00", "task": "K2-19", "attempt": "run_0001", "event": "selector_confirmed", "control": "SA3", "target": "FWD"}
+{"ts": "2026-12-29T20:53:11.607+08:00", "task": "K2-19", "attempt": "run_0001", "event": "lookup_only", "control": "SA5"}
+{"ts": "2026-12-29T20:53:14.354+08:00", "task": "K2-19", "attempt": "run_0001", "event": "readback", "field": "RUN_LIGHT", "value": "OFF", "expected": "OFF"}
+{"ts": "2026-12-29T20:53:16.098+08:00", "task": "K2-19", "attempt": "run_0001", "event": "readback", "field": "VFD_LED_FWD", "value": "OFF", "expected": "OFF"}
+{"ts": "2026-12-29T20:53:18.098+08:00", "task": "K2-19", "attempt": "run_0001", "event": "readback", "field": "VFD_LED_REV", "value": "OFF", "expected": "OFF"}
+{"ts": "2026-12-29T20:53:24.578+08:00", "task": "K2-19", "attempt": "run_0001", "event": "readback", "field": "SA5 当前档位", "value": "LOW", "expected": "LOW"}
+{"ts": "2026-12-29T20:53:27.154+08:00", "task": "K2-19", "attempt": "run_0001", "event": "readback", "field": "现场已核实完全静止、无保持启动信号或自动重启条件、夹爪已脱离且路径安全", "value": "Y", "expected": "Y"}
+{"ts": "2026-12-29T20:53:36.581+08:00", "task": "K2-19", "attempt": "run_0001", "event": "preflight", "arm": {"GetPose": "dobot_msgs_v3.srv.GetPose_Response(res=0, pose='{500.346985,-13.453001,214.000000,-80.000000,45.000000,-90.000000}')", "RobotMode": "dobot_msgs_v3.srv.RobotMode_Response(mode='5', res=0)", "GetErrorID": "dobot_msgs_v3.srv.GetErrorID_Response(res=0, error_id='')"}, "gripper": "已初始化  |  到位，未检测到物体  |  位置反馈 500/1000  |  寄存器 [1, 1, 500]\n已初始化  |  到位，未检测到物体  |  位置反馈 500/1000  |  寄存器 [1, 1, 500]\n已初始化  |  到位，未检测到物体  |  位置反馈 500/1000  |  寄存器 [1, 1, 500]\n"}
+{"ts": "2026-12-29T20:53:36.585+08:00", "task": "K2-19", "attempt": "run_0001", "event": "enter_driver", "control": "SA5", "source": "LOW", "target": "MED", "angle": 37.0, "approach": [493.317, -175.887, 326.796, -90.0, 8.0, -85.0]}
+{"ts": "2026-12-29T20:54:04.555+08:00", "task": "K2-19", "attempt": "run_0001", "event": "turn_retracted", "control": "SA5", "report_sha": "9b64377ccb7d3399e91cfaa8bed6f4f20f34e2ad3ae1d3ea082a34a16e584a86"}
+{"ts": "2026-12-29T20:54:10.866+08:00", "task": "K2-19", "attempt": "run_0001", "event": "home_confirmed", "control": "SA5"}
+{"ts": "2026-12-29T20:54:14.802+08:00", "task": "K2-19", "attempt": "run_0001", "event": "readback", "field": "SA5 到位后实际档位", "value": "MED", "expected": "MED"}
+{"ts": "2026-12-29T20:54:17.498+08:00", "task": "K2-19", "attempt": "run_0001", "event": "readback", "field": "RUN_LIGHT", "value": "OFF", "expected": "OFF"}
+{"ts": "2026-12-29T20:54:19.602+08:00", "task": "K2-19", "attempt": "run_0001", "event": "readback", "field": "已释放并回位，柜面无异常、仍静止", "value": "Y", "expected": "Y"}
+{"ts": "2026-12-29T20:54:19.606+08:00", "task": "K2-19", "attempt": "run_0001", "event": "selector_confirmed", "control": "SA5", "target": "MED"}
+{"ts": "2026-12-29T20:54:21.706+08:00", "task": "K2-19", "attempt": "run_0001", "event": "readback", "field": "RUN_LIGHT", "value": "OFF", "expected": "OFF"}
+{"ts": "2026-12-29T20:54:23.514+08:00", "task": "K2-19", "attempt": "run_0001", "event": "readback", "field": "VFD_LED_FWD", "value": "OFF", "expected": "OFF"}
+{"ts": "2026-12-29T20:54:25.770+08:00", "task": "K2-19", "attempt": "run_0001", "event": "readback", "field": "无报警、无异常，方向、档位及其余状态均符合任务要求", "value": "Y", "expected": "Y"}
+{"ts": "2026-12-29T20:54:25.774+08:00", "task": "K2-19", "attempt": "run_0001", "event": "final", "result": "panel_goal_confirmed"}

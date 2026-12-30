@@ -1,0 +1,36 @@
+{"ts": "2026-12-29T20:11:35.431+08:00", "task": "L3-19", "attempt": "run_0002", "event": "initial_confirmed", "source": "operator", "scope": "isolated_panel", "receipts": [44, 48], "packet": "a6c47edc8ead86f7d8fddf223ba48fd132332925eccc2643bfa2779951898fc4", "parameters": "b32a42a3351f", "mode": "旋钮 / 组合实测"}
+{"ts": "2026-12-29T20:11:59.354+08:00", "task": "L3-19", "attempt": "run_0002", "event": "readback", "field": "RUN_LIGHT", "value": "OFF", "expected": "OFF"}
+{"ts": "2026-12-29T20:12:04.946+08:00", "task": "L3-19", "attempt": "run_0002", "event": "readback", "field": "CHECK_DIR", "value": "FWD", "expected": "FWD"}
+{"ts": "2026-12-29T20:12:04.951+08:00", "task": "L3-19", "attempt": "run_0002", "event": "lookup_only", "control": "SA3"}
+{"ts": "2026-12-29T20:12:13.258+08:00", "task": "L3-19", "attempt": "run_0002", "event": "readback", "field": "RUN_LIGHT", "value": "OFF", "expected": "OFF"}
+{"ts": "2026-12-29T20:12:14.898+08:00", "task": "L3-19", "attempt": "run_0002", "event": "readback", "field": "VFD_LED_FWD", "value": "OFF", "expected": "OFF"}
+{"ts": "2026-12-29T20:12:16.938+08:00", "task": "L3-19", "attempt": "run_0002", "event": "readback", "field": "VFD_LED_REV", "value": "OFF", "expected": "OFF"}
+{"ts": "2026-12-29T20:12:19.178+08:00", "task": "L3-19", "attempt": "run_0002", "event": "readback", "field": "SA3 当前档位", "value": "FWD", "expected": "FWD"}
+{"ts": "2026-12-29T20:12:20.946+08:00", "task": "L3-19", "attempt": "run_0002", "event": "readback", "field": "现场已核实完全静止、无保持启动信号或自动重启条件、夹爪已脱离且路径安全", "value": "Y", "expected": "Y"}
+{"ts": "2026-12-29T20:12:25.022+08:00", "task": "L3-19", "attempt": "run_0002", "event": "preflight", "arm": {"GetPose": "dobot_msgs_v3.srv.GetPose_Response(res=0, pose='{500.346985,-13.453001,214.000000,-80.000000,45.000000,-90.000000}')", "RobotMode": "dobot_msgs_v3.srv.RobotMode_Response(mode='5', res=0)", "GetErrorID": "dobot_msgs_v3.srv.GetErrorID_Response(res=0, error_id='')"}, "gripper": "已初始化  |  到位，未检测到物体  |  位置反馈 500/1000  |  寄存器 [1, 1, 500]\n已初始化  |  到位，未检测到物体  |  位置反馈 500/1000  |  寄存器 [1, 1, 500]\n已初始化  |  到位，未检测到物体  |  位置反馈 500/1000  |  寄存器 [1, 1, 500]\n"}
+{"ts": "2026-12-29T20:12:25.026+08:00", "task": "L3-19", "attempt": "run_0002", "event": "enter_driver", "control": "SA3", "source": "FWD", "target": "OFF", "angle": 37.0, "approach": [477.615, -20.043, 323.503, -90.0, 8.0, -85.0]}
+{"ts": "2026-12-29T20:12:53.390+08:00", "task": "L3-19", "attempt": "run_0002", "event": "turn_retracted", "control": "SA3", "report_sha": "2160224c159a48abf9870c46f908455a90850390e2e16b1018f90a0c35ff865f"}
+{"ts": "2026-12-29T20:12:59.417+08:00", "task": "L3-19", "attempt": "run_0002", "event": "home_confirmed", "control": "SA3"}
+{"ts": "2026-12-29T20:13:05.618+08:00", "task": "L3-19", "attempt": "run_0002", "event": "readback", "field": "SA3 到位后实际档位", "value": "OFF", "expected": "OFF"}
+{"ts": "2026-12-29T20:13:08.811+08:00", "task": "L3-19", "attempt": "run_0002", "event": "readback", "field": "RUN_LIGHT", "value": "OFF", "expected": "OFF"}
+{"ts": "2026-12-29T20:13:11.115+08:00", "task": "L3-19", "attempt": "run_0002", "event": "readback", "field": "已释放并回位，柜面无异常、仍静止", "value": "Y", "expected": "Y"}
+{"ts": "2026-12-29T20:13:11.119+08:00", "task": "L3-19", "attempt": "run_0002", "event": "selector_confirmed", "control": "SA3", "target": "OFF"}
+{"ts": "2026-12-29T20:13:13.979+08:00", "task": "L3-19", "attempt": "run_0002", "event": "readback", "field": "CHECK_DIR", "value": "OFF", "expected": "OFF"}
+{"ts": "2026-12-29T20:13:16.290+08:00", "task": "L3-19", "attempt": "run_0002", "event": "readback", "field": "RUN_LIGHT", "value": "OFF", "expected": "OFF"}
+{"ts": "2026-12-29T20:13:19.195+08:00", "task": "L3-19", "attempt": "run_0002", "event": "readback", "field": "VFD_LED_FWD", "value": "OFF", "expected": "OFF"}
+{"ts": "2026-12-29T20:13:21.139+08:00", "task": "L3-19", "attempt": "run_0002", "event": "readback", "field": "VFD_LED_REV", "value": "OFF", "expected": "OFF"}
+{"ts": "2026-12-29T20:13:23.435+08:00", "task": "L3-19", "attempt": "run_0002", "event": "readback", "field": "SA3 当前档位", "value": "OFF", "expected": "OFF"}
+{"ts": "2026-12-29T20:13:25.307+08:00", "task": "L3-19", "attempt": "run_0002", "event": "readback", "field": "现场已核实完全静止、无保持启动信号或自动重启条件、夹爪已脱离且路径安全", "value": "Y", "expected": "Y"}
+{"ts": "2026-12-29T20:13:30.750+08:00", "task": "L3-19", "attempt": "run_0002", "event": "preflight", "arm": {"GetPose": "dobot_msgs_v3.srv.GetPose_Response(res=0, pose='{500.346985,-13.453001,214.000000,-80.000000,45.000000,-90.000000}')", "RobotMode": "dobot_msgs_v3.srv.RobotMode_Response(mode='5', res=0)", "GetErrorID": "dobot_msgs_v3.srv.GetErrorID_Response(res=0, error_id='')"}, "gripper": "已初始化  |  到位，未检测到物体  |  位置反馈 500/1000  |  寄存器 [1, 1, 500]\n已初始化  |  到位，未检测到物体  |  位置反馈 500/1000  |  寄存器 [1, 1, 500]\n已初始化  |  到位，未检测到物体  |  位置反馈 500/1000  |  寄存器 [1, 1, 500]\n"}
+{"ts": "2026-12-29T20:13:30.754+08:00", "task": "L3-19", "attempt": "run_0002", "event": "enter_driver", "control": "SA3", "source": "OFF", "target": "REV", "angle": 37.0, "approach": [477.615, -20.043, 323.503, -90.0, 45.0, -85.0]}
+{"ts": "2026-12-29T20:13:55.136+08:00", "task": "L3-19", "attempt": "run_0002", "event": "turn_retracted", "control": "SA3", "report_sha": "734f41f601dde16152de229a9e6f4c0f47a1befdb4468d870cf4f5e7c7eee606"}
+{"ts": "2026-12-29T20:13:58.547+08:00", "task": "L3-19", "attempt": "run_0002", "event": "home_confirmed", "control": "SA3"}
+{"ts": "2026-12-29T20:14:04.443+08:00", "task": "L3-19", "attempt": "run_0002", "event": "readback", "field": "SA3 到位后实际档位", "value": "REV", "expected": "REV"}
+{"ts": "2026-12-29T20:14:06.803+08:00", "task": "L3-19", "attempt": "run_0002", "event": "readback", "field": "RUN_LIGHT", "value": "OFF", "expected": "OFF"}
+{"ts": "2026-12-29T20:14:09.539+08:00", "task": "L3-19", "attempt": "run_0002", "event": "readback", "field": "已释放并回位，柜面无异常、仍静止", "value": "Y", "expected": "Y"}
+{"ts": "2026-12-29T20:14:09.543+08:00", "task": "L3-19", "attempt": "run_0002", "event": "selector_confirmed", "control": "SA3", "target": "REV"}
+{"ts": "2026-12-29T20:14:11.819+08:00", "task": "L3-19", "attempt": "run_0002", "event": "readback", "field": "CHECK_DIR", "value": "REV", "expected": "REV"}
+{"ts": "2026-12-29T20:14:21.739+08:00", "task": "L3-19", "attempt": "run_0002", "event": "readback", "field": "RUN_LIGHT", "value": "OFF", "expected": "OFF"}
+{"ts": "2026-12-29T20:14:25.675+08:00", "task": "L3-19", "attempt": "run_0002", "event": "readback", "field": "VFD_LED_FWD", "value": "OFF", "expected": "OFF"}
+{"ts": "2026-12-29T20:14:27.075+08:00", "task": "L3-19", "attempt": "run_0002", "event": "readback", "field": "无报警、无异常，方向、档位及其余状态均符合任务要求", "value": "Y", "expected": "Y"}
+{"ts": "2026-12-29T20:14:27.079+08:00", "task": "L3-19", "attempt": "run_0002", "event": "final", "result": "panel_goal_confirmed"}

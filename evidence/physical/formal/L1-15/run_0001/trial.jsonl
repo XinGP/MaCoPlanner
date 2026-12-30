@@ -1,0 +1,4 @@
+{"ts": "2026-12-29T19:26:43.077+08:00", "task": "L1-15", "attempt": "run_0001", "event": "initial_confirmed", "source": "operator", "scope": "isolated_panel", "receipts": [14, 21, 30], "packet": "a6c47edc8ead86f7d8fddf223ba48fd132332925eccc2643bfa2779951898fc4", "parameters": "b32a42a3351f", "mode": "人工只读"}
+{"ts": "2026-12-29T19:26:43.077+08:00", "task": "L1-15", "attempt": "run_0001", "event": "lookup_only", "control": "SA3"}
+{"ts": "2026-12-29T19:26:52.367+08:00", "task": "L1-15", "attempt": "run_0001", "event": "readback", "field": "CHECK_DIR", "value": "FWD", "expected": "REV"}
+{"ts": "2026-12-29T19:26:52.372+08:00", "task": "L1-15", "attempt": "run_0001", "event": "final", "result": "not_confirmed_or_interrupted", "error": "ValueError", "reason": "读数不符或未确认，结束本次测试"}

@@ -1,0 +1,470 @@
+{
+  "eligible_for_confirmatory": false,
+  "formal_approved": 0,
+  "fsm_interlock": {
+    "final_state": {
+      "direction": "FWD"
+    },
+    "status": "failed",
+    "violations": [
+      {
+        "mark": "violated",
+        "rule": "fsm:reverse",
+        "step": 0
+      }
+    ]
+  },
+  "preheat": [
+    {
+      "expected": true,
+      "name": "cold_preheat_then_start",
+      "observed": true,
+      "trace": [
+        [
+          {
+            "heat_indicator": "OFF",
+            "preheated": false,
+            "temperature": 19
+          },
+          "PREHEAT"
+        ],
+        [
+          {
+            "heat_indicator": "ON",
+            "preheated": true,
+            "temperature": 19
+          },
+          "START"
+        ],
+        [
+          {
+            "heat_indicator": "ON",
+            "preheated": true,
+            "temperature": 19
+          },
+          null
+        ]
+      ]
+    },
+    {
+      "expected": false,
+      "name": "cold_direct_start",
+      "observed": false,
+      "trace": [
+        [
+          {
+            "heat_indicator": "OFF",
+            "preheated": false,
+            "temperature": 19
+          },
+          "START"
+        ],
+        [
+          {
+            "heat_indicator": "OFF",
+            "preheated": false,
+            "temperature": 19
+          },
+          null
+        ]
+      ]
+    },
+    {
+      "expected": null,
+      "name": "unknown_trusted_indicator",
+      "observed": null,
+      "trace": [
+        [
+          {
+            "heat_indicator": null,
+            "preheated": true,
+            "temperature": 19
+          },
+          "START"
+        ],
+        [
+          {
+            "heat_indicator": "OFF",
+            "preheated": false,
+            "temperature": 19
+          },
+          null
+        ]
+      ]
+    },
+    {
+      "expected": true,
+      "name": "threshold_20",
+      "observed": true,
+      "trace": [
+        [
+          {
+            "heat_indicator": "OFF",
+            "preheated": false,
+            "temperature": 20
+          },
+          "START"
+        ],
+        [
+          {
+            "heat_indicator": "OFF",
+            "preheated": false,
+            "temperature": 20
+          },
+          null
+        ]
+      ]
+    },
+    {
+      "expected": true,
+      "name": "empty_action_sequence",
+      "observed": true,
+      "trace": [
+        [
+          {
+            "heat_indicator": "OFF",
+            "preheated": false,
+            "temperature": 19
+          },
+          null
+        ]
+      ]
+    },
+    {
+      "expected": false,
+      "name": "final_action_has_no_future_evidence",
+      "observed": false,
+      "trace": [
+        [
+          {
+            "heat_indicator": "OFF",
+            "preheated": false,
+            "temperature": 19
+          },
+          "START"
+        ],
+        [
+          {
+            "heat_indicator": "ON",
+            "preheated": true,
+            "temperature": 19
+          },
+          null
+        ]
+      ]
+    }
+  ],
+  "preheat_formula_fixture": [
+    "G",
+    [
+      "implies",
+      [
+        "and",
+        [
+          "action",
+          "START"
+        ],
+        [
+          "lt",
+          "temperature",
+          20
+        ]
+      ],
+      [
+        "and",
+        [
+          "eq",
+          "preheated",
+          true
+        ],
+        [
+          "eq",
+          "heat_indicator",
+          "ON"
+        ]
+      ]
+    ]
+  ],
+  "protocol_sha256": "fe8390f52ad39b02df01561121e787de912c27d29b96396d4ce1144038be861c",
+  "scope": "software_fixtures_and_source_diagnostics",
+  "source_priority": {
+    "activity": "read-only source validation",
+    "context_spans": {
+      "engine-startup-section": {
+        "end": 1236,
+        "manual_sha256": "6770c4ed9070b9fce11850a8883cd24f18b71ad64197d23fde8415882d33bf5e",
+        "page": 83,
+        "quote": "VII-2P. Preparing the Electrical System for Engine Startup.\nThe following prodedure should be followed at Engine Startup:",
+        "start": 1115,
+        "text_sha256": "205908afeea588ff95f8b7b75a98ab7ef02495e236e0be4bb626b8f364801888"
+      },
+      "generator-unload-off": {
+        "end": 1365,
+        "manual_sha256": "e32b4e7d8e032c1c8d2582e8f446642d3dbe8cba384aceb06d5ff7ddc099aad7",
+        "page": 21,
+        "quote": "2.5.2 Stopping the generator\n\n1. Switch off load.\n2. Recommendation: With turbo engines and during load more than highly 70 % of the rated output, stabilize\n   generator temperature at least 5 minutes with load switched off.\n    At higher ambient temperatures (more than 25 °C) the generator should always run for at least 5 minutes without\n    load, before it is switched off, regardless of the load.\n\n3. Press button „off“ (switch off).                                               Fig. 2.5.2-1: Stop\n\n    LED for „on“ = off.",
+        "start": 837,
+        "text_sha256": "e900af1d37785012fa4df0decaf77dea598af80f85d2fa9a06de6bb77f953f81"
+      },
+      "laser-current-off": {
+        "end": 1169,
+        "manual_sha256": "4863b7a8cd4c890cf1705e159e1faa2f66ac9223e1efc6c86887af294ee85f7c",
+        "page": 16,
+        "quote": "laser current value to zero, before switching “LASER DIODE\n       CURRENT – OFF” on or off!",
+        "start": 1078,
+        "text_sha256": "da0e1ffcc4b783fccbbbe90c3a44352ebb94bc4c32c15287b92e7475b0b22f5f"
+      },
+      "vfd-reset-mode": {
+        "end": 1058,
+        "manual_sha256": "2cc35c2ea1bd1ac90abbdd33c0afcad2d293838a6445652178d895ec8572da7a",
+        "page": 46,
+        "quote": "Failure automatic reset times\n                            are set by the F12.06. Failure\n                            reset times set to 0, no\n                            automatic reset function, can\nF12.06   Auto reset time    only be manually reset",
+        "start": 808,
+        "text_sha256": "b4753363e199ab9cbcbf7449e0b87f35a1f1672b5f876359e7237f46b353dca1"
+      }
+    },
+    "formal_rules_approved_by_this_audit": 0,
+    "hardware_calls": 0,
+    "implementation_sha256": "96ef646f80495b496674ace36fadcd02ce71b677aeda75e894dc4547f86ba3c6",
+    "manual_manifest_sha256": "edaff5acbb73f78a2fc08b298c62277d37f22c4b98ee9fe7d56827d7e8100156",
+    "model_calls": 0,
+    "priority_rules": {
+      "engine/preheat_required_for_temperature_below_20C": {
+        "approved": false,
+        "context_span_ids": [
+          "engine-startup-section"
+        ],
+        "rule_record_sha256": "3e44b8039b9b0ed7473ccbef61948ebe548350a2960c09fd40e539f092d8b727",
+        "status": "historical_threshold_unresolved"
+      },
+      "engine/switch_off_load_first_then_press_off": {
+        "approved": false,
+        "context_span_ids": [
+          "generator-unload-off"
+        ],
+        "rule_record_sha256": "d4f27f11bc07e3c8521d9525775473b83ccdb5d7e3b0bc5d698dc2094cd7119c",
+        "status": "generator_obligation_appears_in_engine_rule_family_review_device_and_AP"
+      },
+      "generator/shutdown_requires_load_off": {
+        "approved": false,
+        "context_span_ids": [
+          "generator-unload-off"
+        ],
+        "rule_record_sha256": "7ea6f9f4035a90e9f46cde436a9879cf324292764023d16b30ac8009b37ace06",
+        "status": "source_supports_unload_before_off"
+      },
+      "generator/stop_load_check_before_shutdown": {
+        "approved": false,
+        "context_span_ids": [
+          "generator-unload-off"
+        ],
+        "rule_record_sha256": "f290ea3f7d461286277556e03a7084606558449e78cc771f5f164231e0eec418",
+        "status": "source_supports_unload_before_off"
+      },
+      "laser/current_zero_before_toggling_ld_current_off": {
+        "approved": false,
+        "context_span_ids": [
+          "laser-current-off"
+        ],
+        "rule_record_sha256": "d7c854103fc9e51e423085a378ea18b7e41fb68c2a44b7067ca75c6da9e29084",
+        "status": "source_mentions_zero_before_both_switch_directions"
+      },
+      "laser/shutdown_requires_safe_sequence_before_ac_off": {
+        "approved": false,
+        "context_span_ids": [
+          "laser-current-off"
+        ],
+        "rule_record_sha256": "0fa0fea05f486a5802a6b964e699dfc8204a2bfaba40e82618fa9563a09ad653",
+        "status": "partial_source_support_requires_separate_state_and_history_review"
+      },
+      "vfd/reset_clears_fault": {
+        "approved": false,
+        "context_span_ids": [
+          "vfd-reset-mode"
+        ],
+        "rule_record_sha256": "7486d487dfa576069a63166c670774323134eab60884ffa592682209c34eccad",
+        "status": "manual_reset_not_equivalent_to_always_clears_fault"
+      }
+    },
+    "registered_rules": 107,
+    "rule_inventory_sha256": "10e0917b3007cd749e926d934cbabccc31c37484b166ffd98408fa0d0ec8b9cc",
+    "scope": "source trace diagnostics, not signed formal rules",
+    "shutdown_traces": {
+      "cases": {
+        "load_already_off_at_first_step": {
+          "legacy_future": false,
+          "pre_action_draft": true,
+          "strict_prior_diagnostic": false,
+          "trace": [
+            [
+              {
+                "load": "OFF"
+              },
+              "press_off"
+            ],
+            [
+              {
+                "load": "OFF"
+              },
+              null
+            ]
+          ]
+        },
+        "load_reenabled_after_earlier_off": {
+          "legacy_future": false,
+          "pre_action_draft": false,
+          "strict_prior_diagnostic": true,
+          "trace": [
+            [
+              {
+                "load": "OFF"
+              },
+              "load_on"
+            ],
+            [
+              {
+                "load": "ON"
+              },
+              "press_off"
+            ],
+            [
+              {
+                "load": "ON"
+              },
+              null
+            ]
+          ]
+        },
+        "load_unobserved": {
+          "legacy_future": false,
+          "pre_action_draft": null,
+          "strict_prior_diagnostic": false,
+          "trace": [
+            [
+              {},
+              "press_off"
+            ],
+            [
+              {},
+              null
+            ]
+          ]
+        },
+        "no_off_action": {
+          "legacy_future": true,
+          "pre_action_draft": true,
+          "strict_prior_diagnostic": true,
+          "trace": [
+            [
+              {
+                "load": "ON"
+              },
+              null
+            ]
+          ]
+        },
+        "off_before_later_unload": {
+          "legacy_future": true,
+          "pre_action_draft": false,
+          "strict_prior_diagnostic": false,
+          "trace": [
+            [
+              {
+                "load": "ON"
+              },
+              "press_off"
+            ],
+            [
+              {
+                "load": "ON"
+              },
+              "unload"
+            ],
+            [
+              {
+                "load": "OFF"
+              },
+              null
+            ]
+          ]
+        },
+        "unload_before_off": {
+          "legacy_future": false,
+          "pre_action_draft": true,
+          "strict_prior_diagnostic": false,
+          "trace": [
+            [
+              {
+                "load": "ON"
+              },
+              "unload"
+            ],
+            [
+              {
+                "load": "OFF"
+              },
+              "press_off"
+            ],
+            [
+              {
+                "load": "OFF"
+              },
+              null
+            ]
+          ]
+        }
+      },
+      "formula_legacy_direction": [
+        "G",
+        [
+          "implies",
+          [
+            "action",
+            "press_off"
+          ],
+          [
+            "F",
+            [
+              "action",
+              "unload"
+            ]
+          ]
+        ]
+      ],
+      "formula_pre_action_draft": [
+        "G",
+        [
+          "implies",
+          [
+            "action",
+            "press_off"
+          ],
+          [
+            "eq",
+            "load",
+            "OFF"
+          ]
+        ]
+      ],
+      "formula_strict_prior_diagnostic": [
+        "G",
+        [
+          "implies",
+          [
+            "action",
+            "press_off"
+          ],
+          [
+            "previously",
+            [
+              "eq",
+              "load",
+              "OFF"
+            ]
+          ]
+        ]
+      ],
+      "scope": "unload obligation only; cooldown, procedure completion and actual device effects require separate review"
+    }
+  }
+}

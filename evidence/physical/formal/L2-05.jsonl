@@ -1,0 +1,10 @@
+{"ts": "2026-12-29T18:53:09.416+08:00", "task": "L2-05", "event": "initial_confirmed", "scope": "operator confirmed observable conditions only", "packet": "a6c47edc8ead86f7d8fddf223ba48fd132332925eccc2643bfa2779951898fc4", "receipts": [4, 12], "mode": "BUTTON"}
+{"ts": "2026-12-29T18:53:09.420+08:00", "task": "L2-05", "event": "lookup_only", "control": "SB2"}
+{"ts": "2026-12-29T18:53:12.487+08:00", "task": "L2-05", "event": "preflight", "arm": {"GetPose": "dobot_msgs_v3.srv.GetPose_Response(res=0, pose='{500.346985,-13.453001,214.000000,-80.000000,45.000000,-90.000000}')", "RobotMode": "dobot_msgs_v3.srv.RobotMode_Response(mode='5', res=0)", "GetErrorID": "dobot_msgs_v3.srv.GetErrorID_Response(res=0, error_id='')"}, "gripper": "已初始化  |  到位，未检测到物体  |  位置反馈 500/1000  |  寄存器 [1, 1, 500]\n已初始化  |  到位，未检测到物体  |  位置反馈 500/1000  |  寄存器 [1, 1, 500]\n已初始化  |  到位，未检测到物体  |  位置反馈 500/1000  |  寄存器 [1, 1, 500]\n"}
+{"ts": "2026-12-29T18:53:12.491+08:00", "task": "L2-05", "event": "enter_driver", "control": "SB2"}
+{"ts": "2026-12-29T18:53:29.984+08:00", "task": "L2-05", "event": "driver_result", "motion": "completed", "effect": "success", "cycle": "3.801", "log_sha": "746ff73f811c723057ca7e329df7029114b592b36bc0776cdea0732917a80ae4"}
+{"ts": "2026-12-29T18:53:34.368+08:00", "task": "L2-05", "event": "readback", "field": "RUN_LIGHT", "value": "OFF"}
+{"ts": "2026-12-29T18:53:36.552+08:00", "task": "L2-05", "event": "readback", "field": "RUN_LIGHT", "value": "OFF"}
+{"ts": "2026-12-29T18:53:39.488+08:00", "task": "L2-05", "event": "readback", "field": "VFD_LED_FWD", "value": "OFF"}
+{"ts": "2026-12-29T18:53:41.720+08:00", "task": "L2-05", "event": "readback", "field": "无异常且其余选择器及指示符合要求", "value": "Y"}
+{"ts": "2026-12-29T18:53:41.724+08:00", "task": "L2-05", "event": "final", "result": "panel_goal_confirmed"}

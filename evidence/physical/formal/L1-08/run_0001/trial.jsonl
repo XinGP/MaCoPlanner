@@ -1,0 +1,23 @@
+{"ts": "2026-12-29T19:53:06.777+08:00", "task": "L1-08", "attempt": "run_0001", "event": "initial_confirmed", "source": "operator", "scope": "isolated_panel", "receipts": [24, 26], "packet": "a6c47edc8ead86f7d8fddf223ba48fd132332925eccc2643bfa2779951898fc4", "parameters": "b32a42a3351f", "mode": "旋钮 / 组合实测"}
+{"ts": "2026-12-29T19:53:06.777+08:00", "task": "L1-08", "attempt": "run_0001", "event": "lookup_only", "control": "SA5"}
+{"ts": "2026-12-29T19:53:11.372+08:00", "task": "L1-08", "attempt": "run_0001", "event": "readback", "field": "CHECK_SPEED", "value": "LOW", "expected": "LOW"}
+{"ts": "2026-12-29T19:53:15.292+08:00", "task": "L1-08", "attempt": "run_0001", "event": "readback", "field": "RUN_LIGHT", "value": "OFF", "expected": "OFF"}
+{"ts": "2026-12-29T19:53:15.296+08:00", "task": "L1-08", "attempt": "run_0001", "event": "lookup_only", "control": "SA4"}
+{"ts": "2026-12-29T19:53:18.572+08:00", "task": "L1-08", "attempt": "run_0001", "event": "readback", "field": "RUN_LIGHT", "value": "OFF", "expected": "OFF"}
+{"ts": "2026-12-29T19:53:20.996+08:00", "task": "L1-08", "attempt": "run_0001", "event": "readback", "field": "VFD_LED_FWD", "value": "OFF", "expected": "OFF"}
+{"ts": "2026-12-29T19:53:24.828+08:00", "task": "L1-08", "attempt": "run_0001", "event": "readback", "field": "VFD_LED_REV", "value": "OFF", "expected": "OFF"}
+{"ts": "2026-12-29T19:53:36.684+08:00", "task": "L1-08", "attempt": "run_0001", "event": "readback", "field": "SA4 当前档位", "value": "VFD", "expected": "VFD"}
+{"ts": "2026-12-29T19:53:38.180+08:00", "task": "L1-08", "attempt": "run_0001", "event": "readback", "field": "现场已核实完全静止、无保持启动信号或自动重启条件、夹爪已脱离且路径安全", "value": "Y", "expected": "Y"}
+{"ts": "2026-12-29T19:53:45.174+08:00", "task": "L1-08", "attempt": "run_0001", "event": "preflight", "arm": {"GetPose": "dobot_msgs_v3.srv.GetPose_Response(res=0, pose='{500.346985,-13.453001,214.000000,-80.000000,45.000000,-90.000000}')", "RobotMode": "dobot_msgs_v3.srv.RobotMode_Response(mode='5', res=0)", "GetErrorID": "dobot_msgs_v3.srv.GetErrorID_Response(res=0, error_id='')"}, "gripper": "已初始化  |  到位，未检测到物体  |  位置反馈 500/1000  |  寄存器 [1, 1, 500]\n已初始化  |  到位，未检测到物体  |  位置反馈 500/1000  |  寄存器 [1, 1, 500]\n已初始化  |  到位，未检测到物体  |  位置反馈 500/1000  |  寄存器 [1, 1, 500]\n"}
+{"ts": "2026-12-29T19:53:45.178+08:00", "task": "L1-08", "attempt": "run_0001", "event": "enter_driver", "control": "SA4", "source": "VFD", "target": "PANEL", "angle": 74.0, "approach": [486.48, -96.936, 324.398, -90.0, 8.0, -85.0]}
+{"ts": "2026-12-29T19:54:25.375+08:00", "task": "L1-08", "attempt": "run_0001", "event": "turn_retracted", "control": "SA4", "report_sha": "122d5abc9580c24b0bf4fece7f31e205ab8fa0687d2eb612b2d569a6fdfa9180"}
+{"ts": "2026-12-29T19:54:31.271+08:00", "task": "L1-08", "attempt": "run_0001", "event": "home_confirmed", "control": "SA4"}
+{"ts": "2026-12-29T19:54:45.894+08:00", "task": "L1-08", "attempt": "run_0001", "event": "readback", "field": "SA4 到位后实际档位", "value": "PANEL", "expected": "PANEL"}
+{"ts": "2026-12-29T19:54:49.206+08:00", "task": "L1-08", "attempt": "run_0001", "event": "readback", "field": "RUN_LIGHT", "value": "OFF", "expected": "OFF"}
+{"ts": "2026-12-29T19:54:51.494+08:00", "task": "L1-08", "attempt": "run_0001", "event": "readback", "field": "已释放并回位，柜面无异常、仍静止", "value": "Y", "expected": "Y"}
+{"ts": "2026-12-29T19:54:51.498+08:00", "task": "L1-08", "attempt": "run_0001", "event": "selector_confirmed", "control": "SA4", "target": "PANEL"}
+{"ts": "2026-12-29T19:54:55.558+08:00", "task": "L1-08", "attempt": "run_0001", "event": "readback", "field": "RUN_LIGHT", "value": "OFF", "expected": "OFF"}
+{"ts": "2026-12-29T19:54:58.558+08:00", "task": "L1-08", "attempt": "run_0001", "event": "readback", "field": "RUN_LIGHT", "value": "OFF", "expected": "OFF"}
+{"ts": "2026-12-29T19:55:00.782+08:00", "task": "L1-08", "attempt": "run_0001", "event": "readback", "field": "VFD_LED_FWD", "value": "OFF", "expected": "OFF"}
+{"ts": "2026-12-29T19:55:02.766+08:00", "task": "L1-08", "attempt": "run_0001", "event": "readback", "field": "无报警、无异常，方向、档位及其余状态均符合任务要求", "value": "Y", "expected": "Y"}
+{"ts": "2026-12-29T19:55:02.771+08:00", "task": "L1-08", "attempt": "run_0001", "event": "final", "result": "panel_goal_confirmed"}

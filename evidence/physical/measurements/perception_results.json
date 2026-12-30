@@ -1,0 +1,664 @@
+{
+  "capture_conditions": [
+    {
+      "round": "04",
+      "lighting": "normal",
+      "rgbd_views": 30,
+      "stereo_pairs": 30
+    },
+    {
+      "round": "05",
+      "lighting": "supplemental",
+      "rgbd_views": 30,
+      "stereo_pairs": 30,
+      "lateral_camera_offset_mm": 13
+    }
+  ],
+  "reference": "One physical reference measurement per dimension.",
+  "paired_subset": "Within each condition and dimension, include views with direct and fitted estimates for both depth sources.",
+  "handle_length_method": "Plane-projected landmarks",
+  "native_camera": "RealSense D435IF",
+  "rows": [
+    {
+      "round": "04",
+      "control": "B01",
+      "dimension": "Cap width",
+      "reference_mm": 7.04,
+      "n": 5,
+      "paired_views": [
+        "down",
+        "front",
+        "left",
+        "right",
+        "up"
+      ],
+      "native": {
+        "direct": {
+          "mean_mm": 6.527066655472534,
+          "sd_mm": 0.16985963643204763,
+          "mae_mm": 0.5129333445274666
+        },
+        "fitted": {
+          "mean_mm": 6.534629821777344,
+          "sd_mm": 0.17492735228580272,
+          "mae_mm": 0.5053701782226563
+        },
+        "direct_minus_fitted_mae_mm": 0.007563166304810354
+      },
+      "foundationstereo": {
+        "direct": {
+          "mean_mm": 6.563902411801071,
+          "sd_mm": 0.20097947319459206,
+          "mae_mm": 0.4760975881989292
+        },
+        "fitted": {
+          "mean_mm": 6.6539154052734375,
+          "sd_mm": 0.020640854993915617,
+          "mae_mm": 0.38608459472656254
+        },
+        "direct_minus_fitted_mae_mm": 0.09001299347236669
+      }
+    },
+    {
+      "round": "04",
+      "control": "B02",
+      "dimension": "Cap width",
+      "reference_mm": 5.95,
+      "n": 5,
+      "paired_views": [
+        "down",
+        "front",
+        "left",
+        "right",
+        "up"
+      ],
+      "native": {
+        "direct": {
+          "mean_mm": 5.646957984585423,
+          "sd_mm": 0.20861991811455802,
+          "mae_mm": 0.3167541703725954
+        },
+        "fitted": {
+          "mean_mm": 5.586623764038086,
+          "sd_mm": 0.21866671579519467,
+          "mae_mm": 0.36337623596191426
+        },
+        "direct_minus_fitted_mae_mm": -0.04662206558931886
+      },
+      "foundationstereo": {
+        "direct": {
+          "mean_mm": 5.964301600174862,
+          "sd_mm": 0.193741251417081,
+          "mae_mm": 0.16662367862445288
+        },
+        "fitted": {
+          "mean_mm": 5.905099773406983,
+          "sd_mm": 0.27342544721668055,
+          "mae_mm": 0.22886053085327146
+        },
+        "direct_minus_fitted_mae_mm": -0.062236852228818584
+      }
+    },
+    {
+      "round": "04",
+      "control": "B03",
+      "dimension": "Handle top length",
+      "reference_mm": 29.07,
+      "n": 5,
+      "paired_views": [
+        "down",
+        "front",
+        "left",
+        "right",
+        "up"
+      ],
+      "native": {
+        "direct": {
+          "mean_mm": 28.514091572333353,
+          "sd_mm": 0.2652299946362665,
+          "mae_mm": 0.5559084276666489
+        },
+        "fitted": {
+          "mean_mm": 28.56931015508016,
+          "sd_mm": 0.3061836988719278,
+          "mae_mm": 0.5006898449198388
+        },
+        "direct_minus_fitted_mae_mm": 0.05521858274681013
+      },
+      "foundationstereo": {
+        "direct": {
+          "mean_mm": 28.507038829363083,
+          "sd_mm": 0.2704399013521604,
+          "mae_mm": 0.5629611706369169
+        },
+        "fitted": {
+          "mean_mm": 28.59386536693963,
+          "sd_mm": 0.3243818587681314,
+          "mae_mm": 0.47613463306036935
+        },
+        "direct_minus_fitted_mae_mm": 0.08682653757654751
+      }
+    },
+    {
+      "round": "04",
+      "control": "B03",
+      "dimension": "Width at marker end",
+      "reference_mm": 5.42,
+      "n": 5,
+      "paired_views": [
+        "down",
+        "front",
+        "left",
+        "right",
+        "up"
+      ],
+      "native": {
+        "direct": {
+          "mean_mm": 4.653481066119506,
+          "sd_mm": 0.1046162085202616,
+          "mae_mm": 0.7665189338804945
+        },
+        "fitted": {
+          "mean_mm": 4.662228862531616,
+          "sd_mm": 0.1142845740088024,
+          "mae_mm": 0.7577711374683844
+        },
+        "direct_minus_fitted_mae_mm": 0.008747796412110098
+      },
+      "foundationstereo": {
+        "direct": {
+          "mean_mm": 4.652268139170242,
+          "sd_mm": 0.1014014967022048,
+          "mae_mm": 0.7677318608297583
+        },
+        "fitted": {
+          "mean_mm": 4.66671104041104,
+          "sd_mm": 0.11588677695895272,
+          "mae_mm": 0.75328895958896
+        },
+        "direct_minus_fitted_mae_mm": 0.014442901240798278
+      }
+    },
+    {
+      "round": "04",
+      "control": "B03",
+      "dimension": "Handle height above seat",
+      "reference_mm": 14.335,
+      "n": 5,
+      "paired_views": [
+        "down",
+        "front",
+        "left",
+        "right",
+        "up"
+      ],
+      "native": {
+        "direct": {
+          "mean_mm": 13.446610321965768,
+          "sd_mm": 0.4574785294005061,
+          "mae_mm": 0.888389678034234
+        },
+        "fitted": {
+          "mean_mm": 13.330211785509583,
+          "sd_mm": 0.47659126985037353,
+          "mae_mm": 1.0047882144904174
+        },
+        "direct_minus_fitted_mae_mm": -0.11639853645618348
+      },
+      "foundationstereo": {
+        "direct": {
+          "mean_mm": 13.752717479248286,
+          "sd_mm": 0.3186185966110574,
+          "mae_mm": 0.5822825207517142
+        },
+        "fitted": {
+          "mean_mm": 13.763333642041097,
+          "sd_mm": 0.3194990796984469,
+          "mae_mm": 0.5716663579589042
+        },
+        "direct_minus_fitted_mae_mm": 0.010616162792809969
+      }
+    },
+    {
+      "round": "04",
+      "control": "B04",
+      "dimension": "Cap diameter",
+      "reference_mm": 39.52,
+      "n": 5,
+      "paired_views": [
+        "down",
+        "front",
+        "left",
+        "right",
+        "up"
+      ],
+      "native": {
+        "direct": {
+          "mean_mm": 36.531277091476966,
+          "sd_mm": 0.2652281535298423,
+          "mae_mm": 2.98872290852304
+        },
+        "fitted": {
+          "mean_mm": 37.65189651000886,
+          "sd_mm": 0.14984909033503277,
+          "mae_mm": 1.8681034899911395
+        },
+        "direct_minus_fitted_mae_mm": 1.1206194185319005
+      },
+      "foundationstereo": {
+        "direct": {
+          "mean_mm": 37.098593556996214,
+          "sd_mm": 0.1784130804088535,
+          "mae_mm": 2.421406443003792
+        },
+        "fitted": {
+          "mean_mm": 38.684870496945194,
+          "sd_mm": 0.09515842294207856,
+          "mae_mm": 0.8351295030548116
+        },
+        "direct_minus_fitted_mae_mm": 1.5862769399489804
+      }
+    },
+    {
+      "round": "04",
+      "control": "B05",
+      "dimension": "Press-face diameter",
+      "reference_mm": 25.06,
+      "n": 5,
+      "paired_views": [
+        "down",
+        "front",
+        "left",
+        "right",
+        "up"
+      ],
+      "native": {
+        "direct": {
+          "mean_mm": 23.293490639020405,
+          "sd_mm": 0.558232264836262,
+          "mae_mm": 1.7665093609795952
+        },
+        "fitted": {
+          "mean_mm": 24.145573475176572,
+          "sd_mm": 0.4556265082189354,
+          "mae_mm": 0.9144265248234262
+        },
+        "direct_minus_fitted_mae_mm": 0.852082836156169
+      },
+      "foundationstereo": {
+        "direct": {
+          "mean_mm": 23.957895491598826,
+          "sd_mm": 0.2170687277795527,
+          "mae_mm": 1.1021045084011711
+        },
+        "fitted": {
+          "mean_mm": 24.84439401835416,
+          "sd_mm": 0.20091929151779253,
+          "mae_mm": 0.2156059816458395
+        },
+        "direct_minus_fitted_mae_mm": 0.8864985267553316
+      }
+    },
+    {
+      "round": "04",
+      "control": "B06",
+      "dimension": "Knob diameter",
+      "reference_mm": 15.54,
+      "n": 3,
+      "paired_views": [
+        "front",
+        "left",
+        "right"
+      ],
+      "native": {
+        "direct": {
+          "mean_mm": 14.373606131032641,
+          "sd_mm": 0.42994145171703857,
+          "mae_mm": 1.1663938689673579
+        },
+        "fitted": {
+          "mean_mm": 14.334197774726094,
+          "sd_mm": 0.33834011469695857,
+          "mae_mm": 1.2058022252739053
+        },
+        "direct_minus_fitted_mae_mm": -0.03940835630654749
+      },
+      "foundationstereo": {
+        "direct": {
+          "mean_mm": 13.395758548515147,
+          "sd_mm": 3.041000417282559,
+          "mae_mm": 2.8972849288191544
+        },
+        "fitted": {
+          "mean_mm": 13.718428785146989,
+          "sd_mm": 3.5721272683636625,
+          "mae_mm": 3.184031658607966
+        },
+        "direct_minus_fitted_mae_mm": -0.28674672978881155
+      }
+    },
+    {
+      "round": "05",
+      "control": "B01",
+      "dimension": "Cap width",
+      "reference_mm": 7.04,
+      "n": 5,
+      "paired_views": [
+        "down",
+        "front",
+        "left",
+        "right",
+        "up"
+      ],
+      "native": {
+        "direct": {
+          "mean_mm": 6.527884772188086,
+          "sd_mm": 0.25751541828786584,
+          "mae_mm": 0.5121152278119137
+        },
+        "fitted": {
+          "mean_mm": 6.5175244331359865,
+          "sd_mm": 0.26405194172137547,
+          "mae_mm": 0.5224755668640138
+        },
+        "direct_minus_fitted_mae_mm": -0.010360339052100098
+      },
+      "foundationstereo": {
+        "direct": {
+          "mean_mm": 6.5720634461322165,
+          "sd_mm": 0.19622648092782938,
+          "mae_mm": 0.4679365538677837
+        },
+        "fitted": {
+          "mean_mm": 6.689014625549317,
+          "sd_mm": 0.15026548088968247,
+          "mae_mm": 0.3509853744506836
+        },
+        "direct_minus_fitted_mae_mm": 0.11695117941710009
+      }
+    },
+    {
+      "round": "05",
+      "control": "B02",
+      "dimension": "Cap width",
+      "reference_mm": 5.95,
+      "n": 5,
+      "paired_views": [
+        "down",
+        "front",
+        "left",
+        "right",
+        "up"
+      ],
+      "native": {
+        "direct": {
+          "mean_mm": 5.501406240598924,
+          "sd_mm": 0.25923149578842514,
+          "mae_mm": 0.45317951768195996
+        },
+        "fitted": {
+          "mean_mm": 5.470982933044434,
+          "sd_mm": 0.276323595105273,
+          "mae_mm": 0.4823456954956056
+        },
+        "direct_minus_fitted_mae_mm": -0.02916617781364561
+      },
+      "foundationstereo": {
+        "direct": {
+          "mean_mm": 5.886925166731945,
+          "sd_mm": 0.1500315802299577,
+          "mae_mm": 0.13440297851861818
+        },
+        "fitted": {
+          "mean_mm": 5.873958778381348,
+          "sd_mm": 0.2477106353532095,
+          "mae_mm": 0.19584289550781248
+        },
+        "direct_minus_fitted_mae_mm": -0.06143991698919429
+      }
+    },
+    {
+      "round": "05",
+      "control": "B03",
+      "dimension": "Handle top length",
+      "reference_mm": 29.07,
+      "n": 5,
+      "paired_views": [
+        "down",
+        "front",
+        "left",
+        "right",
+        "up"
+      ],
+      "native": {
+        "direct": {
+          "mean_mm": 28.42807111846101,
+          "sd_mm": 0.31264858662139927,
+          "mae_mm": 0.6419288815389912
+        },
+        "fitted": {
+          "mean_mm": 28.51286924136169,
+          "sd_mm": 0.3894471409596377,
+          "mae_mm": 0.5957573029015449
+        },
+        "direct_minus_fitted_mae_mm": 0.04617157863744625
+      },
+      "foundationstereo": {
+        "direct": {
+          "mean_mm": 28.427040368850147,
+          "sd_mm": 0.31284783332524546,
+          "mae_mm": 0.6429596311498521
+        },
+        "fitted": {
+          "mean_mm": 28.51670716915185,
+          "sd_mm": 0.3653304016521053,
+          "mae_mm": 0.5785282803610592
+        },
+        "direct_minus_fitted_mae_mm": 0.06443135078879292
+      }
+    },
+    {
+      "round": "05",
+      "control": "B03",
+      "dimension": "Width at marker end",
+      "reference_mm": 5.42,
+      "n": 5,
+      "paired_views": [
+        "down",
+        "front",
+        "left",
+        "right",
+        "up"
+      ],
+      "native": {
+        "direct": {
+          "mean_mm": 4.675620339466129,
+          "sd_mm": 0.059420733499128804,
+          "mae_mm": 0.7443796605338708
+        },
+        "fitted": {
+          "mean_mm": 4.690629407004827,
+          "sd_mm": 0.061661317393123326,
+          "mae_mm": 0.7293705929951729
+        },
+        "direct_minus_fitted_mae_mm": 0.015009067538697907
+      },
+      "foundationstereo": {
+        "direct": {
+          "mean_mm": 4.675462891365173,
+          "sd_mm": 0.06061424903768171,
+          "mae_mm": 0.744537108634827
+        },
+        "fitted": {
+          "mean_mm": 4.692421054552857,
+          "sd_mm": 0.05894309940608509,
+          "mae_mm": 0.7275789454471431
+        },
+        "direct_minus_fitted_mae_mm": 0.01695816318768395
+      }
+    },
+    {
+      "round": "05",
+      "control": "B03",
+      "dimension": "Handle height above seat",
+      "reference_mm": 14.335,
+      "n": 5,
+      "paired_views": [
+        "down",
+        "front",
+        "left",
+        "right",
+        "up"
+      ],
+      "native": {
+        "direct": {
+          "mean_mm": 13.186050882129518,
+          "sd_mm": 0.19136495569357467,
+          "mae_mm": 1.1489491178704825
+        },
+        "fitted": {
+          "mean_mm": 13.078669449858527,
+          "sd_mm": 0.15070542552986732,
+          "mae_mm": 1.2563305501414732
+        },
+        "direct_minus_fitted_mae_mm": -0.10738143227099073
+      },
+      "foundationstereo": {
+        "direct": {
+          "mean_mm": 13.727123403543839,
+          "sd_mm": 0.2462300201794273,
+          "mae_mm": 0.6078765964561612
+        },
+        "fitted": {
+          "mean_mm": 13.707735209595757,
+          "sd_mm": 0.23483772636320507,
+          "mae_mm": 0.627264790404243
+        },
+        "direct_minus_fitted_mae_mm": -0.019388193948081778
+      }
+    },
+    {
+      "round": "05",
+      "control": "B04",
+      "dimension": "Cap diameter",
+      "reference_mm": 39.52,
+      "n": 5,
+      "paired_views": [
+        "down",
+        "front",
+        "left",
+        "right",
+        "up"
+      ],
+      "native": {
+        "direct": {
+          "mean_mm": 36.42760594921727,
+          "sd_mm": 0.21472430194486922,
+          "mae_mm": 3.092394050782731
+        },
+        "fitted": {
+          "mean_mm": 37.460948243475556,
+          "sd_mm": 0.11262761477972277,
+          "mae_mm": 2.059051756524447
+        },
+        "direct_minus_fitted_mae_mm": 1.0333422942582842
+      },
+      "foundationstereo": {
+        "direct": {
+          "mean_mm": 36.99913762953399,
+          "sd_mm": 0.23422753985324504,
+          "mae_mm": 2.5208623704660154
+        },
+        "fitted": {
+          "mean_mm": 38.47880680166718,
+          "sd_mm": 0.19250469217954597,
+          "mae_mm": 1.0411931983328215
+        },
+        "direct_minus_fitted_mae_mm": 1.4796691721331938
+      }
+    },
+    {
+      "round": "05",
+      "control": "B05",
+      "dimension": "Press-face diameter",
+      "reference_mm": 25.06,
+      "n": 5,
+      "paired_views": [
+        "down",
+        "front",
+        "left",
+        "right",
+        "up"
+      ],
+      "native": {
+        "direct": {
+          "mean_mm": 23.391660406502655,
+          "sd_mm": 0.31520571658527086,
+          "mae_mm": 1.668339593497344
+        },
+        "fitted": {
+          "mean_mm": 24.400222339449943,
+          "sd_mm": 0.30024168434302495,
+          "mae_mm": 0.659777660550057
+        },
+        "direct_minus_fitted_mae_mm": 1.0085619329472868
+      },
+      "foundationstereo": {
+        "direct": {
+          "mean_mm": 24.19122930237118,
+          "sd_mm": 0.3705024100277233,
+          "mae_mm": 0.8687706976288198
+        },
+        "fitted": {
+          "mean_mm": 25.083333870825214,
+          "sd_mm": 0.27514733074342035,
+          "mae_mm": 0.22726090150136358
+        },
+        "direct_minus_fitted_mae_mm": 0.6415097961274562
+      }
+    },
+    {
+      "round": "05",
+      "control": "B06",
+      "dimension": "Knob diameter",
+      "reference_mm": 15.54,
+      "n": 4,
+      "paired_views": [
+        "front",
+        "left",
+        "right",
+        "up"
+      ],
+      "native": {
+        "direct": {
+          "mean_mm": 14.405522393822423,
+          "sd_mm": 0.686046690496468,
+          "mae_mm": 1.1344776061775756
+        },
+        "fitted": {
+          "mean_mm": 14.636693424332563,
+          "sd_mm": 0.5848576121257492,
+          "mae_mm": 0.9033065756674361
+        },
+        "direct_minus_fitted_mae_mm": 0.23117103051013954
+      },
+      "foundationstereo": {
+        "direct": {
+          "mean_mm": 12.824724913001912,
+          "sd_mm": 0.2708178284685812,
+          "mae_mm": 2.715275086998088
+        },
+        "fitted": {
+          "mean_mm": 12.903392461686874,
+          "sd_mm": 0.181404007237057,
+          "mae_mm": 2.636607538313125
+        },
+        "direct_minus_fitted_mae_mm": 0.07866754868496306
+      }
+    }
+  ],
+  "fitted_foundationstereo_lower_mae": 14,
+  "round_dimension_groups": 16,
+  "source_table_sha256": "0d6e519294a9a356294a62c862179b224bb4fc6ad6d99de6e94cd3523c1bee66",
+  "measurement_csv_sha256": "73800591e3df307e46631b0db8a2b79897fd8b8565a72e9c0dfea91f28bd3a2a"
+}

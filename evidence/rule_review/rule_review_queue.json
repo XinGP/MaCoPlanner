@@ -1,0 +1,3653 @@
+{
+  "formal_approved": 0,
+  "historical_inventory_mapping": {
+    "candidate": 107,
+    "earliest": 81,
+    "item_level_81_and_nine_correction_chronology": null,
+    "three_domain": 88
+  },
+  "inventory_sha256": "10e0917b3007cd749e926d934cbabccc31c37484b166ffd98408fa0d0ec8b9cc",
+  "protocol_sha256": "fe8390f52ad39b02df01561121e787de912c27d29b96396d4ce1144038be861c",
+  "rules": [
+    {
+      "catalogue_row_sha256": "f006acf23c0945041fd1232477c1803136115be9b1bec1d4cd8db42aef30e2d3",
+      "device": "engine",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "engine/murphy_contact_required_to_run",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "b3ebbf18fc4b3d73fe67666b2b1427d9aa13387a267c5fce744c3a767b2bd958",
+      "device": "engine",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "engine/murphy_reset_closes_contact",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "22638e30f7d100449f5c87ef2627709d087a5834b894fcb301ead309eca73297",
+      "device": "engine",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "engine/murphy_coil_implies_stop",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "84c4535c351bae6368864527f32e20ad7597477f180c2f6ce1d51a654c925b2e",
+      "device": "engine",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "engine/system_ok_equivalence",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "58d09a688223a123cc73fa9f193e65319f6e8cdb4f8386d4abc1c652c4500b84",
+      "device": "engine",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "engine/solenoid_pilot_equivalence",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "a9de8dcf23e4a050cf55b6cebc410965499a57e17b40ef31d5030fe420c5342d",
+      "device": "engine",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "engine/main_breaker_required_for_operation",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "e452e158ef9cfd9426476772c067abee1d540782ffc2051282de1221d145b0f5",
+      "device": "engine",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "engine/tach_calibration_guard",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "d00aa0cac7aaf031e634834d3615a93a1dd978d91110b2fc6b262e41e54097dc",
+      "device": "engine",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "engine/local_pendant_scope_local_only",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "ef63923ea61f639a9208852af0898ce1fe645fa7c8e4d6b7718db97ad8a7264d",
+      "device": "engine",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "engine/local_pendant_scope_remote_only",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "79e20edee0576b1e75b9d75267e125ab8e4c1cf9be7c289d046178ed5623e525",
+      "device": "engine",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "engine/drive_direction_mutual_exclusion",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "10e86093f0634354b54c7648c631b23bcad201afdbbfa46fcd4c6c4929f37713",
+      "device": "engine",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "engine/clamp_off_routes_to_tank",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "7fb797c8be8745d86fbce1ce5cdf460131d7882df7d6c3c2cf6728c16e5e697d",
+      "device": "engine",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "engine/clamp_open_requires_drive_off",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "3aeab7f126ade9fd74b63263d93310fc3a3ef8620c8a18e0abeaa07542554200",
+      "device": "engine",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "engine/avoid_overheating_when_fully_open",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "1eb71d40b251574b78b59b15942386e7af846c2f0f0b3077fc002a9ba5baf2ef",
+      "device": "engine",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "engine/clamp_close_solenoid_drops_at_ready",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "1b0055e4074d83ff5fc78c923ec96f3a0883c0c76f37de78c09903edd78e2e7c",
+      "device": "engine",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "engine/pressure_maintain_cycle",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "c6c08b130b54df4348e4138d42c44215f30c043d5862e3e32f4d48637c55fff6",
+      "device": "engine",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "engine/start_requires_coil_deenergized",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "9e427625bd8ce353852a53998881e9111265829b6b9439f9553edd5bd27302ed",
+      "device": "engine",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "engine/generator_start_requires_battery_isolated",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "3e44b8039b9b0ed7473ccbef61948ebe548350a2960c09fd40e539f092d8b727",
+      "device": "engine",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "engine/preheat_required_for_temperature_below_20C",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "73573bb2be4ef3e4dd83258c6dd5601cadb619ac2177c3ccdccba39b29ea0bf8",
+      "device": "engine",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "engine/start_sequence_limits",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "ca302084314bbfaee1b11fab9765a1da0e4cd2455b71646b4bda2d659d4f7c50",
+      "device": "engine",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "engine/generator_run_without_load_for_5min_if_hot_or_high_load",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "d4f27f11bc07e3c8521d9525775473b83ccdb5d7e3b0bc5d698dc2094cd7119c",
+      "device": "engine",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "engine/switch_off_load_first_then_press_off",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "61552d829e5923f7c66b75cd7f23504736b4303249c068d67fe6f02721dbb062",
+      "device": "engine",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "engine/never_switch_off_battery_before_stop",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "51335318d85e5be01dd69a5d56cdf3a292b66fa1825d6501bd3db83ebbe959f1",
+      "device": "engine",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "engine/switch_on_only_if_voltage_ok",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "5423d12912d7e2dd1256d67bb1f5fdc485138b80ce98fadf1d92ea855c638dda",
+      "device": "engine",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "engine/standby_led_indicates_generator_ready",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "985a4a854e1430d4080b86ba6dc4f4e556b89e6a727d78d33724176fcbbc7daa",
+      "device": "engine",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "engine/stop_generator_within_5min_after_high_load_or_temperature",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "3d5b8d5ab2a0bcfcadfffe8f30908de1640ee5729f46cc7d8106a2272f682455",
+      "device": "engine",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "engine/close_sea_water_inlet_valve_before_starting",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "8ed544848fb90d45107ae2f0d646bb7f863f5a1956c960df075a15b5fd2e4783",
+      "device": "generator",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "generator/engine_start_requires_on_button",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "2173e1f21d1dd4cb6d7f28bc9d96d1d6f51803a6412402e660e1583eb7c1aba6",
+      "device": "generator",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "generator/pre_glow_required_for_low_temperature",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "64625f921130bf5a79cc75c05e3eba1422cdb2335a30345558f2fab4a541ac2a",
+      "device": "generator",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "generator/start_button_limit",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "a6778599247903fac2150c954aa42b29efce69d887819300d36629466602ee36",
+      "device": "generator",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "generator/fuel_check_if_start_failed",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "76e3997edb6dbb5318cf6b3285fdecb70fbf6d7d189ea158b24814e989024062",
+      "device": "generator",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "generator/sea_water_inlet_check_start_problem",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "65432ac7e96553742aff89d672c15b0ec9421af943bfa9e1ff37a9af4079b11b",
+      "device": "generator",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "generator/engine_run_with_no_load_for_5_minutes",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "91dc24c719f2a1954041fa9c1f5e483b1bb1c8b4955262253768c714e9867f4c",
+      "device": "generator",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "generator/battery_disconnect_before_work",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "7ea6f9f4035a90e9f46cde436a9879cf324292764023d16b30ac8009b37ace06",
+      "device": "generator",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "generator/shutdown_requires_load_off",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "18a2241c4497553ed2c3155818f78cb6174150f5d20da58f68ff65f4aebf1c05",
+      "device": "generator",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "generator/temperature_check_before_shutdown",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "1e58ab5c55278028a8b9e9c37fb98a699cdcb4af101a9a121edbe6bedf964ef3",
+      "device": "generator",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "generator/switch_off_button_for_shutdown",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "4a9fe252256d17cd797d416f64774d58b6c29ce3746d9bf1bdddf85cdfede8a8",
+      "device": "generator",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "generator/emergency_shutdown_requires_reset",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "0994e898f2d4aa3cfd5d9f5f54138298959b126d146bb2f3e7b5bc9556971d52",
+      "device": "generator",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "generator/automatic_start_prevention",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "b0ac3e66bcf23c022afb2ea76eaf8f20068f37fdffac5dbe08591671734637bb",
+      "device": "generator",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "generator/cover_required_for_operation",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "e4d57b6cb713f603a7a3138c597eb963f8d3a308e9617c75b8e5d368b6154338",
+      "device": "generator",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "generator/temperature_check_on_startup",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "0951e3dfdec66472bfc98921e727e6b91c18ba0059c9daeb6f75c98a4759fb16",
+      "device": "generator",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "generator/water_leak_check_required_before_start",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "493b35c7bedd07eab3e329690b13da4e5ea75f57e3e1a1cf222df00d25980910",
+      "device": "generator",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "generator/safe_parallel_load_connection",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "f290ea3f7d461286277556e03a7084606558449e78cc771f5f164231e0eec418",
+      "device": "generator",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "generator/stop_load_check_before_shutdown",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "e9b768a51a9f9cad817804dedcaf8dbce354eaf7b0f95742a5cbdd5d61e910f0",
+      "device": "generator",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "generator/oil_pressure_check_before_start",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "539d1ca93fdad73c5d3bfb300bd7e8563047e7b789e00edc4c50f7f1d07dca2c",
+      "device": "generator",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "generator/engine_not_overloaded",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "8fb6f05274ed50e21043dd7afeec1dd59496de1963b399afd646f8b1a9b5559d",
+      "device": "generator",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "generator/check_battery_voltage_before_work",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "07ae5219af61bd5f02cf794989397ebc56cd48b6ee710252fe5f86b7a787bf14",
+      "device": "generator",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "generator/check_exhaust_fumes_before_start",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "87957135e38528a7aae294fd39fdfa585f3cca3e5a88fd77c02165ef20980ca2",
+      "device": "vfd",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "vfd/wet_hands_operation_forbidden",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "b86ccede745e6c5d63543986783e17f665bd81ea1bf098c78b23d6648b717a6c",
+      "device": "vfd",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "vfd/wiring_requires_supply_disconnected",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "737c8c445f948fc90fe0726c80fa11992820e5bf72d07beb488ee5796c74943d",
+      "device": "vfd",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "vfd/inspection_requires_supply_disconnected",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "893f0cdb92a767cb868f5300847c60dc311537dcd0fd1125ea4263686cb2a55d",
+      "device": "vfd",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "vfd/no_cover_open_or_wiring_while_vfd_powered",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "c5a7593948399ab577a28caef90cb1e638fe102936062b402b7521e95c3526c8",
+      "device": "vfd",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "vfd/no_cover_open_while_vfd_powered",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "0f28ce3a7c9b9b71eb9fd7826cf7dc3c8acaa2c9da75658d3d9167d5cd33b62f",
+      "device": "vfd",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "vfd/wiring_after_power_off_wait_10min",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "bff827f4335ba132f287a76b0c0ae4e9bf2c7a31ce9401fc361521746ecd6321",
+      "device": "vfd",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "vfd/inspection_after_power_off_wait_10min",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "30d9ab670cc0e91e00c94aa813541888d7856a79b090b1545d883d55885527c4",
+      "device": "vfd",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "vfd/main_breaker_required_for_cabinet_energized",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "7923f779523f70ce97c7ddf2f809e4ab1d00bba65bd492825241dcb55302e199",
+      "device": "vfd",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "vfd/power_selector_implies_cabinet_energized",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "c4d84cc7af9e859e31544ceb3a522050a26b5f383f51d6b37ef736a90468084e",
+      "device": "vfd",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "vfd/estop_active_inhibits_run_commands",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "8b775a4ec0199c602e841c815610471a0a128785401f36f653d2f0225fad20bc",
+      "device": "vfd",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "vfd/estop_event_leads_to_stop",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "78ca789449d18bf27f223b234e358195366cd6167e4eb1e3914ebf3e0a2e7b50",
+      "device": "vfd",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "vfd/fault_light_implies_stop",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "915dcf9d276969e65d62248b6c103d119f8be0bf23a76fee4562e26b245c7b0c",
+      "device": "vfd",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "vfd/ready_light_required_for_start",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "48bcdf36835d786d6953300c77c1301d8eea8e96fe1c8cc362236a4b588952a1",
+      "device": "vfd",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "vfd/run_light_equivalence",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "749fc8925baf356e8cb68fcbdfade7a46336691d950c310e153fa4a9b7922fa4",
+      "device": "vfd",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "vfd/power_light_equivalence",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "f3aeea22a07cf8d22f9011c4f466e5c25ee90e55b74c8319503af379d1080713",
+      "device": "vfd",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "vfd/warning_light_equivalence",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "4f9b026b54d81053499eb117a18d3980848ec719eb515f39ebe28b3c4bdf6dfb",
+      "device": "vfd",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "vfd/direction_mutual_exclusion",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "aff5cf7549120749ae91abb2b5745ba4864ed07ebc6527d9f48e5b16d65f19b6",
+      "device": "vfd",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "vfd/direction_change_requires_stop",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "836942f8cea704c7d3cc23dda47a4175ac5888a90524639caeaf8ddc4d1d7b48",
+      "device": "vfd",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "vfd/speed_selector_change_requires_stop",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "1732e286b3e71057bebb491c46170dbfda0aa7fb7176663e4cd19ff31a2d0b5b",
+      "device": "vfd",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "vfd/panel_start_only_in_panel_source_mode",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "ec34b02a22e0d3bcb5b2449e4d428e6d94ffd0c3c6f98d62bef73b54c55d4d28",
+      "device": "vfd",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "vfd/panel_stop_only_in_panel_source_mode",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "6c29731ed3e544472e321397da0c6a50dae376acceb8a326bb38b85bf127c053",
+      "device": "vfd",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "vfd/keypad_run_only_in_keypad_source_mode",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "8f66fe295354e99ca61a2599b39d2a7a3f472b0d20ab5afe229931fed6fe2b23",
+      "device": "vfd",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "vfd/keypad_stop_reset_only_in_keypad_source_mode",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "6b2baf3dfb816377e49c9f86563f4d3c17e1a1ff2fbbcecc2dd1a163f8e66d86",
+      "device": "vfd",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "vfd/stop_button_stops_run",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "4040771a190ff40d67971a8452a873775af8b738b7ac8947c8afdda602d264ab",
+      "device": "vfd",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "vfd/stop_key_stops_run",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "7486d487dfa576069a63166c670774323134eab60884ffa592682209c34eccad",
+      "device": "vfd",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "vfd/reset_clears_fault",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "62df552415fd7732bd5bbe9b9ae049ac92406fc34f60993f71d345171be8ad83",
+      "device": "vfd",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "vfd/alarm_button_acknowledges_alarm_only",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "da59e414b5f2eeaa54fef07c3cf76d43552be7baf65db286a98abcf4badd9468",
+      "device": "vfd",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "vfd/vfd_fwd_indicator_follows_direction",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "6205fc4834809f24a3b6531906c7882383e1a51f975d74668bdf57eefb86d6bb",
+      "device": "vfd",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "vfd/vfd_rev_indicator_follows_direction",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "dc9010063084bb70ffaa25bad9bb1c345ab262d41afc2d8e3152b2abebf9530d",
+      "device": "vfd",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "vfd/vfd_fwd_rev_indicators_mutual_exclusion",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "0ab4811a3a5c85c47f3539dfa1280a795c715ca920bf7c62978907bdcab8b3a3",
+      "device": "vfd",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "vfd/vfd_alm_indicator_fault_mode",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "6ebd4d3570a8e823cf88bf411a0be98e6323aaf52bacab8588a4fcf33d5aaa4d",
+      "device": "vfd",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "vfd/vfd_alm_indicator_tuning_mode",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "8b13afb90eb22ec913edc3634d863bb51a7493864ceb44b24656ff6806a040ea",
+      "device": "vfd",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "vfd/vfd_alm_indicator_torque_mode",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "f5039fdce4bba48310e533797385241e014114a9359942e49212c0d76f338274",
+      "device": "vfd",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "vfd/unit_indicator_hz_for_frequency",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "80cca3570821843f6b552b8bbef1404d8486c7d292d5cf2e2eeb1bb6da3e3215",
+      "device": "vfd",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "vfd/unit_indicator_a_for_current",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "6c82f7f525492001312bb62b2d95703cd1ee1d25c2f2249ea3bcaae5ca597e6c",
+      "device": "vfd",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "vfd/unit_indicator_v_for_voltage",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "3088b6233aa230766482ba92633ad45d8e7fd333f58f74bc12a949d17d4f39d9",
+      "device": "vfd",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "vfd/prg_key_enters_parameter_edit_mode",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "911d2673b75808b196dd76e8839db851fd3e8f78b9df98c98e53bd7490d3ec2c",
+      "device": "vfd",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "vfd/enter_key_confirms_parameter",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "de8340b5bd8682af4126eb742e49608fd01aa17b36af8506604098ecb925b13b",
+      "device": "vfd",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "vfd/inc_dec_keys_require_parameter_mode",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "cad9767f57a0def8b8fcd837380557303429408b03b3b3fd95293b47861f45d3",
+      "device": "vfd",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "vfd/shift_key_selects_edit_position",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "d1e3da72eb4f3a9761dc2af5afe9f30138ab4caf0e90492bc48205ed327b8ea2",
+      "device": "vfd",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "vfd/func_key_switches_function_code",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "3555e89e9cd69bfa625004292aa26ab263de97f4984c2c5c4c86f8b042845433",
+      "device": "laser",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "laser/controller_power_on_prereq_switches_off",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "6a4a746ee05a2686a3b306a0390babadf99366eeef8adc3e6af2349dea985b54",
+      "device": "laser",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "laser/temp_control_required_before_laser_current",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "7adb11bbae431bfa4360e2d81af4a627195204567f3ad874c4382124fae0448d",
+      "device": "laser",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "laser/hv_pzt_connect_only_when_ac_off",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "d7c854103fc9e51e423085a378ea18b7e41fb68c2a44b7067ca75c6da9e29084",
+      "device": "laser",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "laser/current_zero_before_toggling_ld_current_off",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "0fa0fea05f486a5802a6b964e699dfc8204a2bfaba40e82618fa9563a09ad653",
+      "device": "laser",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "laser/shutdown_requires_safe_sequence_before_ac_off",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "ad371c5def7f35fce2a8a5a2d96b307a5a2c8b77ac456ecf8ec16ed77639b8c6",
+      "device": "laser",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "laser/stabilization_requires_pzt_mod_disabled",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "39a16b238c8660ec04601dd8d4340330f1332e48d0e1fd08deeb940eac638214",
+      "device": "laser",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "laser/stabilization_requires_lockin_offset_zero",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "b372ea8b297b2cc440d80bd5e9244ea36511d288a4cbecedd85404c324d7a01e",
+      "device": "laser",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "laser/integrator_sig_off_always_on",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "9cd06ee319f355dd67c9c1c40e9ce8638729b6493c8802d6fa9c133da33ea988",
+      "device": "laser",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "laser/integrator_start_order_pzt_then_current",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "50a2f8e9de1536d1a4834c72fc8293d65e72a8f114375b855257402f6ae07d49",
+      "device": "laser",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "laser/integrator_pzt_mod_in_must_be_off_before_work",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "1a9cb74c632f07d1e0a448cbe9c4d46bb133b95c5816d58a60c845c3455d216f",
+      "device": "laser",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "laser/pzt_voltage_within_output_range",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "86d27b6451274865ca15e0b6fe535a7ee7fd26cb745a3431a37c5981acb6260b",
+      "device": "laser",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "laser/laser_diode_current_within_output_range",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "9cc7612affffbd49418a0a8b59ff35977f040a4c168c2911c2d7c55d877bceeb",
+      "device": "laser",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "laser/temperature_setpoints_within_specified_ranges",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "5ee367e1affc7f52320dfeb51ff280d2b77c3d95628770c78b1369314fc7aeef",
+      "device": "laser",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "laser/goggles_required_when_laser_radiation_present",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "b1963c4bd1277df2331fd559d94f72796f1b369cba469e0b2f64b4fa2234970b",
+      "device": "laser",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "laser/control_access_when_laser_operating",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "b06f1f4bbc303b22edd8ad7f252993023e665818678702bde7e45810c6794850",
+      "device": "laser",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "laser/beam_path_no_obstacles_reflections",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "589aefc808dbbe5062b148926254e09f9a92d49d9db4184f5d7a02ddbead9352",
+      "device": "laser",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "laser/extra_care_when_aligning_with_cover_removed",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "96c33b927a2687959c2be56762f055c90e5742bb6f0c1ffd2d839a55454aad1b",
+      "device": "laser",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "laser/esd_precautions_for_diode_connection",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    },
+    {
+      "catalogue_row_sha256": "5f8d13f04b20188251fa6324a81f31ca30463ec0fb7dc1762a668de6b0615c3e",
+      "device": "laser",
+      "review_fields": {
+        "action_semantics": null,
+        "ap_schema": null,
+        "fsm_guard": null,
+        "independent_signoff": null,
+        "ir_item_id": null,
+        "ltlf": null,
+        "manual_span": null
+      },
+      "rule_id": "laser/high_voltage_caution_when_controller_open",
+      "trace_slots": [
+        {
+          "category": "legal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "illegal",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        },
+        {
+          "category": "boundary",
+          "expected": null,
+          "observed": null,
+          "trace_log_ref": null
+        }
+      ]
+    }
+  ],
+  "scope": "unapproved_candidate_review",
+  "unfilled_trace_slots": 321
+}

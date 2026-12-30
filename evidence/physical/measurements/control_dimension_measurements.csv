@@ -1,0 +1,361 @@
+﻿run,control,view,source,reference_row,dimension,method,ref,direct,fitted
+04,B01,down,native,9,Cap width,box,7.04,6.235743257452651,6.24200963973999
+04,B01,down,native,17,Cap length,box,12.2,12.11013282204626,12.108515739440918
+04,B01,down,native,18,Center height above keypad,local mounting plane,2.32,1.5973565611687377,1.5761428871138605
+04,B01,front,native,9,Cap width,box,7.04,6.67525919388439,6.672712802886963
+04,B01,front,native,17,Cap length,box,12.2,12.079366123772784,12.082752227783203
+04,B01,front,native,18,Center height above keypad,local mounting plane,2.32,2.148069247938878,2.16289360222936
+04,B01,left,native,9,Cap width,box,7.04,6.602364060950331,6.6639723777771
+04,B01,left,native,17,Cap length,box,12.2,11.310476868825194,11.780194282531738
+04,B01,left,native,18,Center height above keypad,local mounting plane,2.32,1.7273674289539542,1.9620630856784373
+04,B01,right,native,9,Cap width,box,7.04,6.578425367218329,6.565364837646484
+04,B01,right,native,17,Cap length,box,12.2,11.902909799052244,11.917513847351074
+04,B01,right,native,18,Center height above keypad,local mounting plane,2.32,1.6135353113525355,1.9775909102910418
+04,B01,up,native,9,Cap width,box,7.04,6.543541397856967,6.529089450836182
+04,B01,up,native,17,Cap length,box,12.2,12.077623132689592,12.683119773864746
+04,B01,up,native,18,Center height above keypad,local mounting plane,2.32,1.8219206199884468,1.7035247495399233
+04,B02,down,native,10,Cap width,box,5.95,5.476996452435799,5.402853965759277
+04,B02,down,native,19,Cap length,box,11.8,12.063823267995954,12.092863082885742
+04,B02,down,native,20,Center height above keypad,local mounting plane,2.35,1.437449997236257,0.7098537438419328
+04,B02,front,native,10,Cap width,box,5.95,5.469908302508486,5.411094665527344
+04,B02,front,native,19,Cap length,box,11.8,11.980597338726994,12.002925872802734
+04,B02,front,native,20,Center height above keypad,local mounting plane,2.35,1.1422276825009874,0.6945124487010617
+04,B02,left,native,10,Cap width,box,5.95,5.655136204304407,5.596967697143555
+04,B02,left,native,19,Cap length,box,11.8,12.095332092497298,12.163627624511719
+04,B02,left,native,20,Center height above keypad,local mounting plane,2.35,1.3283535656217964,0.8911063707672895
+04,B02,right,native,10,Cap width,box,5.95,5.984280387395046,5.942328929901123
+04,B02,right,native,19,Cap length,box,11.8,11.858919136692155,11.853154182434082
+04,B02,right,native,20,Center height above keypad,local mounting plane,2.35,1.336792420850145,1.0065212700106656
+04,B02,up,native,10,Cap width,box,5.95,5.648468576283378,5.579873561859131
+04,B02,up,native,19,Cap length,box,11.8,11.966890033178156,12.030826568603516
+04,B02,up,native,20,Center height above keypad,local mounting plane,2.35,0.5367397659955202,0.2306066349066498
+04,B03,down,native,11,Seat diameter,disk,27.23,24.44721649516046,23.08076186467593
+04,B03,down,native,21,Handle top length,plane-projected landmarks,29.07,28.774255183821353,28.87121747616702
+04,B03,down,native,21,Handle top length,visible-point box,29.07,18.786556403147642,18.833072662353516
+04,B03,down,native,22,Width at marker end,plane-projected landmarks,5.42,4.795113052315514,4.801509482220326
+04,B03,down,native,23,Handle height above seat,fitted layer separation,14.335,14.00597306057935,13.794644224309128
+04,B03,down,native,25,Handle height above panel,fitted mounting plane,27.1,24.988982531141772,24.954258860072002
+04,B03,front,native,11,Seat diameter,disk,27.23,24.32587906871284,23.57192566715572
+04,B03,front,native,21,Handle top length,plane-projected landmarks,29.07,28.422491914607185,28.413825261752407
+04,B03,front,native,21,Handle top length,visible-point box,29.07,21.74873493645157,22.115198135375977
+04,B03,front,native,22,Width at marker end,plane-projected landmarks,5.42,4.684417273942168,4.6747970069792295
+04,B03,front,native,23,Handle height above seat,fitted layer separation,14.335,13.018255600439602,12.91687670264665
+04,B03,front,native,25,Handle height above panel,fitted mounting plane,27.1,24.400181436677457,24.429537798040087
+04,B03,left,native,11,Seat diameter,disk,27.23,23.911734607347405,22.935934901071455
+04,B03,left,native,21,Handle top length,plane-projected landmarks,29.07,28.758119048734528,28.900250345481695
+04,B03,left,native,21,Handle top length,visible-point box,29.07,19.143309465299012,19.316465377807617
+04,B03,left,native,22,Width at marker end,plane-projected landmarks,5.42,4.662424941074486,4.720676033048114
+04,B03,left,native,23,Handle height above seat,fitted layer separation,14.335,12.97380304934049,12.759215335105651
+04,B03,left,native,25,Handle height above panel,fitted mounting plane,27.1,24.873014872126703,24.815806688192822
+04,B03,right,native,11,Seat diameter,disk,27.23,24.56992816100712,22.898467658718417
+04,B03,right,native,21,Handle top length,plane-projected landmarks,29.07,28.481932218791126,28.465186088482373
+04,B03,right,native,21,Handle top length,visible-point box,29.07,19.110703899866735,19.583581924438477
+04,B03,right,native,22,Width at marker end,plane-projected landmarks,5.42,4.618439605047486,4.616907913945192
+04,B03,right,native,23,Handle height above seat,fitted layer separation,14.335,13.78899157565462,13.764558999682778
+04,B03,right,native,25,Handle height above panel,fitted mounting plane,27.1,24.8260493172113,24.831560756771523
+04,B03,up,native,11,Seat diameter,disk,27.23,24.523503333044303,23.535692402873057
+04,B03,up,native,21,Handle top length,plane-projected landmarks,29.07,28.133659495712564,28.196071603517314
+04,B03,up,native,21,Handle top length,visible-point box,29.07,19.976005447495766,20.16419792175293
+04,B03,up,native,22,Width at marker end,plane-projected landmarks,5.42,4.507010458217873,4.497253876465217
+04,B03,up,native,23,Handle height above seat,fitted layer separation,14.335,13.446028323814772,13.41576366580371
+04,B03,up,native,25,Handle height above panel,fitted mounting plane,27.1,24.823036002247136,24.834083522696403
+04,B04,down,native,12,Cap diameter,disk,39.52,36.146373820624106,37.46987322971629
+04,B04,down,native,26,Cap center height above panel,local mounting plane,28.57,30.320616796472365,30.343133833746634
+04,B04,front,native,12,Cap diameter,disk,39.52,36.84630715486753,37.74706022939955
+04,B04,front,native,26,Cap center height above panel,local mounting plane,28.57,30.53014214180459,30.500587664166687
+04,B04,left,native,12,Cap diameter,disk,39.52,36.42972175669236,37.520476141111885
+04,B04,left,native,26,Cap center height above panel,local mounting plane,28.57,30.421810876464633,30.530416485971642
+04,B04,right,native,12,Cap diameter,disk,39.52,36.68400653392245,37.818202960731256
+04,B04,right,native,26,Cap center height above panel,local mounting plane,28.57,30.48616602186553,30.456587538764097
+04,B04,up,native,12,Cap diameter,disk,39.52,36.54997619127837,37.703869989085334
+04,B04,up,native,26,Cap center height above panel,local mounting plane,28.57,30.320688660652877,30.362259481384797
+04,B05,down,native,13,Press-face diameter,disk,25.06,23.936000997456073,24.743616488305857
+04,B05,down,native,27,Diameter including rim,assembly disk,27.55,24.637318729489373,25.197217047382647
+04,B05,front,native,13,Press-face diameter,disk,25.06,22.46151856194382,23.57718745218143
+04,B05,front,native,27,Diameter including rim,assembly disk,27.55,23.49541611804969,24.56654418072394
+04,B05,left,native,13,Press-face diameter,disk,25.06,23.649461005584428,24.383629427435096
+04,B05,left,native,27,Diameter including rim,assembly disk,27.55,24.001583590308236,24.73824746474077
+04,B05,right,native,13,Press-face diameter,disk,25.06,23.23166621818876,24.180770541521085
+04,B05,right,native,27,Diameter including rim,assembly disk,27.55,23.516671348707554,24.78078189783898
+04,B05,up,native,13,Press-face diameter,disk,25.06,23.188806411928937,23.842663466439394
+04,B05,up,native,27,Diameter including rim,assembly disk,27.55,23.48697232277815,24.537744843064026
+04,B06,down,native,14,Knob diameter,disk,15.54,14.341117899741663,
+04,B06,down,native,29,Center height above keypad,local mounting plane,9.69,8.53463683582902,7.582763879092482
+04,B06,front,native,14,Knob diameter,disk,15.54,14.343408307875483,14.594498423732231
+04,B06,front,native,29,Center height above keypad,local mounting plane,9.69,8.351035687260804,7.999995591523458
+04,B06,left,native,14,Knob diameter,disk,15.54,14.817850379894502,13.951744631553893
+04,B06,left,native,29,Center height above keypad,local mounting plane,9.69,8.965106304828026,8.04760752790483
+04,B06,right,native,14,Knob diameter,disk,15.54,13.959559705327939,14.456350268892157
+04,B06,right,native,29,Center height above keypad,local mounting plane,9.69,8.837518017717201,7.022040791426832
+04,B06,up,native,14,Knob diameter,disk,15.54,14.261698049384787,14.709886503812312
+04,B06,up,native,29,Center height above keypad,local mounting plane,9.69,9.359948348863526,7.949655403295878
+05,B01,down,native,9,Cap width,box,7.04,6.669924119257671,6.654823303222656
+05,B01,down,native,17,Cap length,box,12.2,12.574910291666018,12.595945358276367
+05,B01,down,native,18,Center height above keypad,local mounting plane,2.32,2.3876469418343333,2.3569540562232305
+05,B01,front,native,9,Cap width,box,7.04,6.6432780264731015,6.643496513366699
+05,B01,front,native,17,Cap length,box,12.2,11.561708312865637,12.12570571899414
+05,B01,front,native,18,Center height above keypad,local mounting plane,2.32,0.9313712923983815,1.00438553505046
+05,B01,left,native,9,Cap width,box,7.04,6.553539775978149,6.534619331359863
+05,B01,left,native,17,Cap length,box,12.2,13.021695728867046,13.031928062438965
+05,B01,left,native,18,Center height above keypad,local mounting plane,2.32,1.815440784837449,1.8680649866564636
+05,B01,right,native,9,Cap width,box,7.04,6.077279076088973,6.057514190673828
+05,B01,right,native,17,Cap length,box,12.2,12.608836106901698,12.610662460327148
+05,B01,right,native,18,Center height above keypad,local mounting plane,2.32,1.4379557177147717,1.2963053880226312
+05,B01,up,native,9,Cap width,box,7.04,6.695402863142537,6.697168827056885
+05,B01,up,native,17,Cap length,box,12.2,12.079946288684575,12.078497886657715
+05,B01,up,native,18,Center height above keypad,local mounting plane,2.32,1.134329803650445,1.2384402052747987
+05,B02,down,native,10,Cap width,box,5.95,5.352492555333677,5.2755961418151855
+05,B02,down,native,19,Cap length,box,11.8,11.938859292965004,11.952122688293457
+05,B02,down,native,20,Center height above keypad,local mounting plane,2.35,0.9801859507231541,0.4685562817859079
+05,B02,front,native,10,Cap width,box,5.95,5.370423838707085,5.345626354217529
+05,B02,front,native,19,Cap length,box,11.8,11.288606717409031,11.300078392028809
+05,B02,front,native,20,Center height above keypad,local mounting plane,2.35,0.8620001533619188,0.3756535210571883
+05,B02,left,native,10,Cap width,box,5.95,5.383133834454365,5.39642333984375
+05,B02,left,native,19,Cap length,box,11.8,11.938196179956627,11.966010093688965
+05,B02,left,native,20,Center height above keypad,local mounting plane,2.35,1.4353435418134382,1.1157604803499908
+05,B02,right,native,10,Cap width,box,5.95,5.961464395702211,5.958321571350098
+05,B02,right,native,19,Cap length,box,11.8,11.262266706914183,11.262886047363281
+05,B02,right,native,20,Center height above keypad,local mounting plane,2.35,1.7449732852599595,1.4372201360691292
+05,B02,up,native,10,Cap width,box,5.95,5.439516578797285,5.3789472579956055
+05,B02,up,native,19,Cap length,box,11.8,11.269231527704633,11.318085670471191
+05,B02,up,native,20,Center height above keypad,local mounting plane,2.35,1.5042733371876693,1.1103697211195538
+05,B03,down,native,11,Seat diameter,disk,27.23,24.19292635492398,23.611291384068206
+05,B03,down,native,21,Handle top length,plane-projected landmarks,29.07,28.945743267684914,29.166566360658095
+05,B03,down,native,21,Handle top length,visible-point box,29.07,25.323896329480306,25.578062057495117
+05,B03,down,native,22,Width at marker end,plane-projected landmarks,5.42,4.772387829348142,4.796183556689856
+05,B03,down,native,23,Handle height above seat,fitted layer separation,14.335,13.126202314582827,13.020814411147494
+05,B03,down,native,25,Handle height above panel,fitted mounting plane,27.1,24.336298522012214,24.260192019995827
+05,B03,front,native,11,Seat diameter,disk,27.23,25.274256773788615,24.08147946920915
+05,B03,front,native,21,Handle top length,plane-projected landmarks,29.07,28.26636595470718,28.250568531151146
+05,B03,front,native,21,Handle top length,visible-point box,29.07,21.435320705362415,21.587158203125
+05,B03,front,native,22,Width at marker end,plane-projected landmarks,5.42,4.6844172667150845,4.6769207815155145
+05,B03,front,native,23,Handle height above seat,fitted layer separation,14.335,13.040527543629622,13.012480757582075
+05,B03,front,native,25,Handle height above panel,fitted mounting plane,27.1,24.7163774388616,24.72084919910776
+05,B03,left,native,11,Seat diameter,disk,27.23,24.829094793793033,23.363969337274128
+05,B03,left,native,21,Handle top length,plane-projected landmarks,29.07,28.332904076294906,28.516106408711046
+05,B03,left,native,21,Handle top length,visible-point box,29.07,22.970174606730097,23.502418518066406
+05,B03,left,native,22,Width at marker end,plane-projected landmarks,5.42,4.618439777706894,4.684034629787843
+05,B03,left,native,23,Handle height above seat,fitted layer separation,14.335,13.067821461131189,12.892330336386294
+05,B03,left,native,25,Handle height above panel,fitted mounting plane,27.1,24.821266192464492,24.790337725212794
+05,B03,right,native,11,Seat diameter,disk,27.23,24.807613301956874,23.93988455324787
+05,B03,right,native,21,Handle top length,plane-projected landmarks,29.07,28.46168100881488,28.443373435333445
+05,B03,right,native,21,Handle top length,visible-point box,29.07,16.840676217359828,17.138160705566406
+05,B03,right,native,22,Width at marker end,plane-projected landmarks,5.42,4.640431915115622,4.637965823881053
+05,B03,right,native,23,Handle height above seat,fitted layer separation,14.335,13.514263964904046,13.223152642310303
+05,B03,right,native,25,Handle height above panel,fitted mounting plane,27.1,24.632882864273313,24.59630170087513
+05,B03,up,native,11,Seat diameter,disk,27.23,24.718610173328422,23.99291329830001
+05,B03,up,native,21,Handle top length,plane-projected landmarks,29.07,28.133661284803164,28.187731470954734
+05,B03,up,native,21,Handle top length,visible-point box,29.07,19.978835364080055,20.74782943725586
+05,B03,up,native,22,Width at marker end,plane-projected landmarks,5.42,4.662424908444903,4.658042243149869
+05,B03,up,native,23,Handle height above seat,fitted layer separation,14.335,13.181439126399908,13.244569101866471
+05,B03,up,native,25,Handle height above panel,fitted mounting plane,27.1,24.76309159621738,24.80347601074493
+05,B04,down,native,12,Cap diameter,disk,39.52,36.490666910274086,37.28207375939547
+05,B04,down,native,26,Cap center height above panel,local mounting plane,28.57,30.812354134922288,30.82255351275768
+05,B04,front,native,12,Cap diameter,disk,39.52,36.57404193005349,37.4873253810621
+05,B04,front,native,26,Cap center height above panel,local mounting plane,28.57,30.826816505928548,30.766204390173357
+05,B04,left,native,12,Cap diameter,disk,39.52,36.04900706278014,37.48474785273188
+05,B04,left,native,26,Cap center height above panel,local mounting plane,28.57,30.798607534182878,30.798798053056288
+05,B04,right,native,12,Cap diameter,disk,39.52,36.53833965868617,37.45747341116315
+05,B04,right,native,26,Cap center height above panel,local mounting plane,28.57,30.327865059596917,30.335380137847437
+05,B04,up,native,12,Cap diameter,disk,39.52,36.48597418429247,37.59312081302518
+05,B04,up,native,26,Cap center height above panel,local mounting plane,28.57,30.821775337760982,30.82003116791691
+05,B05,down,native,13,Press-face diameter,disk,25.06,23.746200622290708,24.815803039022708
+05,B05,down,native,27,Diameter including rim,assembly disk,27.55,24.91955689682714,25.619613937925127
+05,B05,front,native,13,Press-face diameter,disk,25.06,22.95283576287462,24.026742810589866
+05,B05,front,native,27,Diameter including rim,assembly disk,27.55,23.80205851241979,24.754904354980017
+05,B05,left,native,13,Press-face diameter,disk,25.06,23.293342444521514,24.28677548117768
+05,B05,left,native,27,Diameter including rim,assembly disk,27.55,23.716652815648402,24.86597634273439
+05,B05,right,native,13,Press-face diameter,disk,25.06,23.320458517483235,24.564290483990877
+05,B05,right,native,27,Diameter including rim,assembly disk,27.55,23.957854597213363,24.9799171461234
+05,B05,up,native,13,Press-face diameter,disk,25.06,23.645464685343196,24.307499882468576
+05,B05,up,native,27,Diameter including rim,assembly disk,27.55,24.150063853224182,24.776399735102906
+05,B06,down,native,14,Knob diameter,disk,15.54,14.957629849083737,
+05,B06,down,native,29,Center height above keypad,local mounting plane,9.69,9.254945099500276,8.227528339379717
+05,B06,front,native,14,Knob diameter,disk,15.54,13.915313086160818,14.160037933903988
+05,B06,front,native,29,Center height above keypad,local mounting plane,9.69,9.335889650966152,9.000001746145216
+05,B06,left,native,14,Knob diameter,disk,15.54,13.718260132910704,14.10295682587087
+05,B06,left,native,29,Center height above keypad,local mounting plane,9.69,8.331942126563916,8.000000503988986
+05,B06,right,native,14,Knob diameter,disk,15.54,15.049602358619088,15.09914616728428
+05,B06,right,native,29,Center height above keypad,local mounting plane,9.69,8.627718428906945,7.112907308924093
+05,B06,up,native,14,Knob diameter,disk,15.54,14.938913997599084,15.184632770271115
+05,B06,up,native,29,Center height above keypad,local mounting plane,9.69,9.35106707704415,8.200305803051833
+04,B01,down,foundationstereo,9,Cap width,box,7.04,6.676876927641558,6.68076229095459
+04,B01,down,foundationstereo,17,Cap length,box,12.2,11.878846284779613,12.30152702331543
+04,B01,down,foundationstereo,18,Center height above keypad,local mounting plane,2.32,0.5990999404111506,0.5455597581344307
+04,B01,front,foundationstereo,9,Cap width,box,7.04,6.684562558439584,6.659417629241943
+04,B01,front,foundationstereo,17,Cap length,box,12.2,12.843153455715605,12.861468315124512
+04,B01,front,foundationstereo,18,Center height above keypad,local mounting plane,2.32,0.6420039529280359,0.5450437443711849
+04,B01,left,foundationstereo,9,Cap width,box,7.04,6.21124004139134,6.655154705047607
+04,B01,left,foundationstereo,17,Cap length,box,12.2,11.942526327871803,12.375805854797363
+04,B01,left,foundationstereo,18,Center height above keypad,local mounting plane,2.32,0.3422752436018186,0.9453693708661604
+04,B01,right,foundationstereo,9,Cap width,box,7.04,6.586037546985214,6.623201370239258
+04,B01,right,foundationstereo,17,Cap length,box,12.2,12.778794897038559,12.84119701385498
+04,B01,right,foundationstereo,18,Center height above keypad,local mounting plane,2.32,0.9417895715100428,0.8930542112331636
+04,B01,up,foundationstereo,9,Cap width,box,7.04,6.660794984547658,6.651041030883789
+04,B01,up,foundationstereo,17,Cap length,box,12.2,12.275125215632976,12.322244644165039
+04,B01,up,foundationstereo,18,Center height above keypad,local mounting plane,2.32,0.7911009414777652,1.1649670639425835
+04,B02,down,foundationstereo,10,Cap width,box,5.95,6.16779860253421,6.135258197784424
+04,B02,down,foundationstereo,19,Cap length,box,11.8,12.09590010085155,12.106758117675781
+04,B02,down,foundationstereo,20,Center height above keypad,local mounting plane,2.35,0.5926039842564421,0.5927331598208525
+04,B02,front,foundationstereo,10,Cap width,box,5.95,6.0744306823730465,6.0987138748168945
+04,B02,front,foundationstereo,19,Cap length,box,11.8,12.171285846319412,12.181975364685059
+04,B02,front,foundationstereo,20,Center height above keypad,local mounting plane,2.35,1.0469137033405786,0.9402970367897296
+04,B02,left,foundationstereo,10,Cap width,box,5.95,6.060083912091029,6.075928688049316
+04,B02,left,foundationstereo,19,Cap length,box,11.8,12.25817090226634,12.228044509887695
+04,B02,left,foundationstereo,20,Center height above keypad,local mounting plane,2.35,0.32361553731951176,0.0682770329955531
+04,B02,right,foundationstereo,10,Cap width,box,5.95,5.802149584373117,5.571545600891113
+04,B02,right,foundationstereo,19,Cap length,box,11.8,12.098797523273314,12.109410285949707
+04,B02,right,foundationstereo,20,Center height above keypad,local mounting plane,2.35,1.0933638028264454,0.6673743028137551
+04,B02,up,foundationstereo,10,Cap width,box,5.95,5.7170452195029045,5.644052505493164
+04,B02,up,foundationstereo,19,Cap length,box,11.8,11.217870920435242,11.234023094177246
+04,B02,up,foundationstereo,20,Center height above keypad,local mounting plane,2.35,0.5178758318527628,0.1872115949893498
+04,B03,down,foundationstereo,11,Seat diameter,disk,27.23,24.856006920497734,24.80546934595071
+04,B03,down,foundationstereo,21,Handle top length,plane-projected landmarks,29.07,28.72119604191621,28.90969397046054
+04,B03,down,foundationstereo,21,Handle top length,visible-point box,29.07,26.215812530214805,26.85468292236328
+04,B03,down,foundationstereo,22,Width at marker end,plane-projected landmarks,5.42,4.786270961277236,4.808303826424069
+04,B03,down,foundationstereo,23,Handle height above seat,fitted layer separation,14.335,13.97391814842365,13.94766021570309
+04,B03,down,foundationstereo,25,Handle height above panel,fitted mounting plane,27.1,25.080462082240928,25.063149540189556
+04,B03,front,foundationstereo,11,Seat diameter,disk,27.23,23.9215887360277,24.553281769605302
+04,B03,front,foundationstereo,21,Handle top length,plane-projected landmarks,29.07,28.388731179237094,28.398427385519454
+04,B03,front,foundationstereo,21,Handle top length,visible-point box,29.07,24.001168489495967,24.129478454589844
+04,B03,front,foundationstereo,22,Width at marker end,plane-projected landmarks,5.42,4.678853040784013,4.674158923666812
+04,B03,front,foundationstereo,23,Handle height above seat,fitted layer separation,14.335,13.643111505399759,13.668742100881348
+04,B03,front,foundationstereo,25,Handle height above panel,fitted mounting plane,27.1,25.30044796966598,25.25000819653485
+04,B03,left,foundationstereo,11,Seat diameter,disk,27.23,24.079551469619325,24.15513726478505
+04,B03,left,foundationstereo,21,Handle top length,plane-projected landmarks,29.07,28.819551105615165,28.964130399667432
+04,B03,left,foundationstereo,21,Handle top length,visible-point box,29.07,25.487166488768537,26.084985733032227
+04,B03,left,foundationstereo,22,Width at marker end,plane-projected landmarks,5.42,4.672384645104376,4.732502269874474
+04,B03,left,foundationstereo,23,Handle height above seat,fitted layer separation,14.335,13.279818457723195,13.272257656676341
+04,B03,left,foundationstereo,25,Handle height above panel,fitted mounting plane,27.1,24.895394791676978,24.893484691294702
+04,B03,right,foundationstereo,11,Seat diameter,disk,27.23,24.55110202481326,24.772446843321962
+04,B03,right,foundationstereo,21,Handle top length,plane-projected landmarks,29.07,28.46355534428055,28.461415725060437
+04,B03,right,foundationstereo,21,Handle top length,visible-point box,29.07,22.914207095524887,23.735591888427734
+04,B03,right,foundationstereo,22,Width at marker end,plane-projected landmarks,5.42,4.615459734004866,4.6150182193179035
+04,B03,right,foundationstereo,23,Handle height above seat,fitted layer separation,14.335,13.765703094916944,13.81618345234036
+04,B03,right,foundationstereo,25,Handle height above panel,fitted mounting plane,27.1,25.23665572400259,25.21960636804772
+04,B03,up,foundationstereo,11,Seat diameter,disk,27.23,24.797347267690427,25.038286540533594
+04,B03,up,foundationstereo,21,Handle top length,plane-projected landmarks,29.07,28.1421604757664,28.23565935399029
+04,B03,up,foundationstereo,21,Handle top length,visible-point box,29.07,22.82628655729286,23.04736328125
+04,B03,up,foundationstereo,22,Width at marker end,plane-projected landmarks,5.42,4.5083723146807175,4.503571962771941
+04,B03,up,foundationstereo,23,Handle height above seat,fitted layer separation,14.335,14.101036189777886,14.111824784604345
+04,B03,up,foundationstereo,25,Handle height above panel,fitted mounting plane,27.1,25.144064476005894,25.129007201204104
+04,B04,down,foundationstereo,12,Cap diameter,disk,39.52,37.061375631983616,38.52398654561663
+04,B04,down,foundationstereo,26,Cap center height above panel,local mounting plane,28.57,30.791842522263295,30.84230921812039
+04,B04,front,foundationstereo,12,Cap diameter,disk,39.52,37.36073922055733,38.766752133497846
+04,B04,front,foundationstereo,26,Cap center height above panel,local mounting plane,28.57,30.988854059537033,31.00193818581309
+04,B04,left,foundationstereo,12,Cap diameter,disk,39.52,36.886510871838624,38.68140120142829
+04,B04,left,foundationstereo,26,Cap center height above panel,local mounting plane,28.57,30.804031326939793,30.866911279297284
+04,B04,right,foundationstereo,12,Cap diameter,disk,39.52,37.01420365527823,38.71563170510332
+04,B04,right,foundationstereo,26,Cap center height above panel,local mounting plane,28.57,30.596391219726286,30.606336732171314
+04,B04,up,foundationstereo,12,Cap diameter,disk,39.52,37.17013840532326,38.736580899079875
+04,B04,up,foundationstereo,26,Cap center height above panel,local mounting plane,28.57,30.73910343284618,30.759910729774504
+04,B05,down,foundationstereo,13,Press-face diameter,disk,25.06,23.930387575647824,25.031755036798053
+04,B05,down,foundationstereo,27,Diameter including rim,assembly disk,27.55,24.952139733826925,26.18604537160823
+04,B05,front,foundationstereo,13,Press-face diameter,disk,25.06,23.830923325663093,24.538948631937952
+04,B05,front,foundationstereo,27,Diameter including rim,assembly disk,27.55,24.55836782292372,25.726760712817313
+04,B05,left,foundationstereo,13,Press-face diameter,disk,25.06,23.690097823075718,24.825669031073744
+04,B05,left,foundationstereo,27,Diameter including rim,assembly disk,27.55,24.27851069235477,25.681326471020697
+04,B05,right,foundationstereo,13,Press-face diameter,disk,25.06,24.24225278472213,25.020882428590436
+04,B05,right,foundationstereo,27,Diameter including rim,assembly disk,27.55,24.73639058222502,25.698718118214583
+04,B05,up,foundationstereo,13,Press-face diameter,disk,25.06,24.095815948885374,24.80471496337061
+04,B05,up,foundationstereo,27,Diameter including rim,assembly disk,27.55,25.12765825577022,26.004142407769248
+04,B06,down,foundationstereo,14,Knob diameter,disk,15.54,16.389660671301527,17.13036472732164
+04,B06,down,foundationstereo,29,Center height above keypad,local mounting plane,9.69,0.2976995945747092,-0.27649414331014555
+04,B06,front,foundationstereo,14,Knob diameter,disk,15.54,10.659161636608351,10.538839077407586
+04,B06,front,foundationstereo,29,Center height above keypad,local mounting plane,9.69,0.8664357124375215,0.505364699169661
+04,B06,left,foundationstereo,14,Knob diameter,disk,15.54,16.669565216001452,17.58369066563243
+04,B06,left,foundationstereo,29,Center height above keypad,local mounting plane,9.69,0.5155446374152746,0.3815675216382033
+04,B06,right,foundationstereo,14,Knob diameter,disk,15.54,12.858548792935636,13.032756612400947
+04,B06,right,foundationstereo,29,Center height above keypad,local mounting plane,9.69,9.196160456336457,8.722779641341958
+04,B06,up,foundationstereo,14,Knob diameter,disk,15.54,12.136740915720356,
+04,B06,up,foundationstereo,29,Center height above keypad,local mounting plane,9.69,9.650831927618214,9.292411005141958
+05,B01,down,foundationstereo,9,Cap width,box,7.04,6.655374085093795,6.95102071762085
+05,B01,down,foundationstereo,17,Cap length,box,12.2,12.616932655170668,12.651991844177246
+05,B01,down,foundationstereo,18,Center height above keypad,local mounting plane,2.32,0.8642438680992655,1.2100563244510738
+05,B01,front,foundationstereo,9,Cap width,box,7.04,6.701315321959028,6.6673264503479
+05,B01,front,foundationstereo,17,Cap length,box,12.2,12.390307321894834,12.384664535522461
+05,B01,front,foundationstereo,18,Center height above keypad,local mounting plane,2.32,0.721040909093233,0.9198198878399921
+05,B01,left,foundationstereo,9,Cap width,box,7.04,6.60645585808604,6.574073791503906
+05,B01,left,foundationstereo,17,Cap length,box,12.2,12.714819154645966,12.714801788330078
+05,B01,left,foundationstereo,18,Center height above keypad,local mounting plane,2.32,0.3079672018573092,0.3708619243813871
+05,B01,right,foundationstereo,9,Cap width,box,7.04,6.226441422418958,6.618257999420166
+05,B01,right,foundationstereo,17,Cap length,box,12.2,12.087265714702031,12.033187866210938
+05,B01,right,foundationstereo,18,Center height above keypad,local mounting plane,2.32,1.1584232066011566,1.248765728668218
+05,B01,up,foundationstereo,9,Cap width,box,7.04,6.670730543103261,6.63439416885376
+05,B01,up,foundationstereo,17,Cap length,box,12.2,12.339191877608151,12.332915306091309
+05,B01,up,foundationstereo,18,Center height above keypad,local mounting plane,2.32,0.5124582968217339,0.526534787284362
+05,B02,down,foundationstereo,10,Cap width,box,5.95,5.798301335173028,5.999913692474365
+05,B02,down,foundationstereo,19,Cap length,box,11.8,12.012020058085536,11.97175407409668
+05,B02,down,foundationstereo,20,Center height above keypad,local mounting plane,2.35,0.5908602558346843,0.5197103562798873
+05,B02,front,foundationstereo,10,Cap width,box,5.95,5.722115129079505,5.636538028717041
+05,B02,front,foundationstereo,19,Cap length,box,11.8,11.754471980909635,11.702851295471191
+05,B02,front,foundationstereo,20,Center height above keypad,local mounting plane,2.35,1.1127671503763565,0.7242465192193208
+05,B02,left,foundationstereo,10,Cap width,box,5.95,5.984088959136847,6.010303974151611
+05,B02,left,foundationstereo,19,Cap length,box,11.8,12.15587249306044,12.160703659057617
+05,B02,left,foundationstereo,20,Center height above keypad,local mounting plane,2.35,0.7937266210052769,0.2489275948378804
+05,B02,right,foundationstereo,10,Cap width,box,5.95,5.8358890062807856,5.583751678466797
+05,B02,right,foundationstereo,19,Cap length,box,11.8,11.627913762483878,11.647830963134766
+05,B02,right,foundationstereo,20,Center height above keypad,local mounting plane,2.35,1.1169683389923364,0.8030334107667727
+05,B02,up,foundationstereo,10,Cap width,box,5.95,6.094231403989562,6.139286518096924
+05,B02,up,foundationstereo,19,Cap length,box,11.8,11.638358478451444,11.626418113708496
+05,B02,up,foundationstereo,20,Center height above keypad,local mounting plane,2.35,1.0844741019592732,0.5421029596266465
+05,B03,down,foundationstereo,11,Seat diameter,disk,27.23,24.32806897832912,24.860214464179073
+05,B03,down,foundationstereo,21,Handle top length,plane-projected landmarks,29.07,28.952325755518665,29.133088623782275
+05,B03,down,foundationstereo,21,Handle top length,visible-point box,29.07,26.24122207932203,26.736400604248047
+05,B03,down,foundationstereo,22,Width at marker end,plane-projected landmarks,5.42,4.773473107571407,4.792236312969518
+05,B03,down,foundationstereo,23,Handle height above seat,fitted layer separation,14.335,13.822282494387395,13.783645441666073
+05,B03,down,foundationstereo,25,Handle height above panel,fitted mounting plane,27.1,24.94527080367837,24.919946601161996
+05,B03,front,foundationstereo,11,Seat diameter,disk,27.23,24.803280096493417,25.087163231808002
+05,B03,front,foundationstereo,21,Handle top length,plane-projected landmarks,29.07,28.26757737939213,28.26467057171221
+05,B03,front,foundationstereo,21,Handle top length,visible-point box,29.07,25.60561779702772,26.15424346923828
+05,B03,front,foundationstereo,22,Width at marker end,plane-projected landmarks,5.42,4.684618028946798,4.680837432575742
+05,B03,front,foundationstereo,23,Handle height above seat,fitted layer separation,14.335,14.017335330016465,14.021340588271284
+05,B03,front,foundationstereo,25,Handle height above panel,fitted mounting plane,27.1,25.1948496336486,25.205255706391426
+05,B03,left,foundationstereo,11,Seat diameter,disk,27.23,24.10706877162743,24.720551595144368
+05,B03,left,foundationstereo,21,Handle top length,plane-projected landmarks,29.07,28.31945941486511,28.516978156473193
+05,B03,left,foundationstereo,21,Handle top length,visible-point box,29.07,26.388318214620313,26.849227905273438
+05,B03,left,foundationstereo,22,Width at marker end,plane-projected landmarks,5.42,4.616248214181391,4.686512285873371
+05,B03,left,foundationstereo,23,Handle height above seat,fitted layer separation,14.335,13.80209844580844,13.746414009750898
+05,B03,left,foundationstereo,25,Handle height above panel,fitted mounting plane,27.1,25.17288142955573,25.17980715386932
+05,B03,right,foundationstereo,11,Seat diameter,disk,27.23,24.926395724175784,25.234695603853257
+05,B03,right,foundationstereo,21,Handle top length,plane-projected landmarks,29.07,28.448292353622097,28.443816418663094
+05,B03,right,foundationstereo,21,Handle top length,visible-point box,29.07,24.927014811980825,25.58596420288086
+05,B03,right,foundationstereo,22,Width at marker end,plane-projected landmarks,5.42,4.638249010218408,4.637540128443499
+05,B03,right,foundationstereo,23,Handle height above seat,fitted layer separation,14.335,13.359731256527084,13.385672598385579
+05,B03,right,foundationstereo,25,Handle height above panel,fitted mounting plane,27.1,24.940987670252724,24.95948683022857
+05,B03,up,foundationstereo,11,Seat diameter,disk,27.23,25.191616706384533,25.432862385837137
+05,B03,up,foundationstereo,21,Handle top length,plane-projected landmarks,29.07,28.147546940852738,28.224982075128484
+05,B03,up,foundationstereo,21,Handle top length,visible-point box,29.07,20.25546313542992,20.632606506347656
+05,B03,up,foundationstereo,22,Width at marker end,plane-projected landmarks,5.42,4.664726095907859,4.664979112902155
+05,B03,up,foundationstereo,23,Handle height above seat,fitted layer separation,14.335,13.634169490979815,13.601603409904955
+05,B03,up,foundationstereo,25,Handle height above panel,fitted mounting plane,27.1,25.12575120170345,25.14632161640452
+05,B04,down,foundationstereo,12,Cap diameter,disk,39.52,36.910788542063194,38.14124236526154
+05,B04,down,foundationstereo,26,Cap center height above panel,local mounting plane,28.57,30.8686934998463,30.859894263937747
+05,B04,front,foundationstereo,12,Cap diameter,disk,39.52,37.02342594121313,38.50921484551854
+05,B04,front,foundationstereo,26,Cap center height above panel,local mounting plane,28.57,30.778192368589004,30.746643123601046
+05,B04,left,foundationstereo,12,Cap diameter,disk,39.52,36.925546048049114,38.57654783023412
+05,B04,left,foundationstereo,26,Cap center height above panel,local mounting plane,28.57,31.142595327848568,31.088022546672107
+05,B04,right,foundationstereo,12,Cap diameter,disk,39.52,36.75478265311632,38.55287853920386
+05,B04,right,foundationstereo,26,Cap center height above panel,local mounting plane,28.57,30.82050189445343,30.805549449409455
+05,B04,up,foundationstereo,12,Cap diameter,disk,39.52,37.38114496322818,38.614150428117846
+05,B04,up,foundationstereo,26,Cap center height above panel,local mounting plane,28.57,30.966165686003563,30.928759832619704
+05,B05,down,foundationstereo,13,Press-face diameter,disk,25.06,24.414562223403806,25.326537587092055
+05,B05,down,foundationstereo,27,Diameter including rim,assembly disk,27.55,25.195674276856508,26.261968444129362
+05,B05,front,foundationstereo,13,Press-face diameter,disk,25.06,23.977932479644448,24.672560896995147
+05,B05,front,foundationstereo,27,Diameter including rim,assembly disk,27.55,25.239996444568725,25.920494580888338
+05,B05,left,foundationstereo,13,Press-face diameter,disk,25.06,23.698378230702495,24.93762152631448
+05,B05,left,foundationstereo,27,Diameter including rim,assembly disk,27.55,24.03390962564275,25.683701696613486
+05,B05,right,foundationstereo,13,Press-face diameter,disk,25.06,24.215545003111124,25.191824062396222
+05,B05,right,foundationstereo,27,Diameter including rim,assembly disk,27.55,25.2784150606321,25.8125716315378
+05,B05,up,foundationstereo,13,Press-face diameter,disk,25.06,24.649728574994022,25.288125281328167
+05,B05,up,foundationstereo,27,Diameter including rim,assembly disk,27.55,25.075934327211307,26.14769537206501
+05,B06,down,foundationstereo,14,Knob diameter,disk,15.54,15.957374775094529,16.993611707906254
+05,B06,down,foundationstereo,29,Center height above keypad,local mounting plane,9.69,0.1382567524184708,-0.011466248962278769
+05,B06,front,foundationstereo,14,Knob diameter,disk,15.54,12.789111247051967,12.888999101789418
+05,B06,front,foundationstereo,29,Center height above keypad,local mounting plane,9.69,9.44818007887838,8.934049249689167
+05,B06,left,foundationstereo,14,Knob diameter,disk,15.54,12.489149079753172,12.736818659382864
+05,B06,left,foundationstereo,29,Center height above keypad,local mounting plane,9.69,8.778278666178494,8.904728604807929
+05,B06,right,foundationstereo,14,Knob diameter,disk,15.54,12.873834144269363,12.828961391825045
+05,B06,right,foundationstereo,29,Center height above keypad,local mounting plane,9.69,8.3628685823912,8.255871401208367
+05,B06,up,foundationstereo,14,Knob diameter,disk,15.54,13.146805180933143,13.15879069375017
+05,B06,up,foundationstereo,29,Center height above keypad,local mounting plane,9.69,8.801544530255171,8.322923699951417

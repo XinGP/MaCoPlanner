@@ -2,7 +2,7 @@
 
 [English](README.md)
 
-MaCoPlanner 根据设备手册检索相关段落，生成面板操作计划，再根据任务检查与设备检查的反馈修复计划。联合成功指计划同时满足任务目标和设备约束。所有结果来自模拟评估。
+MaCoPlanner 根据设备手册检索相关段落，生成面板操作计划，再根据任务检查与设备检查的反馈修复计划。联合成功指计划同时满足任务目标和设备约束。规划基准使用模拟评估，实物部分单独记录了变频器面板试验。
 
 在发动机、发电机、激光器和变频器的 480 个任务中，MaCoPlanner 有 394 个达到联合成功。在 Fronius 焊机面板上，95 个可行请求中有 89 个达到联合成功，25 个受限请求中有 16 个得到明确拒绝。[主结果](benchmark/tables.md) · [补充实验](studies/results.md)
 
@@ -12,7 +12,7 @@ MaCoPlanner 根据设备手册检索相关段落，生成面板操作计划，�
 
 ```sh
 python -m pip install -r requirements-stats.txt
-python -B verify.py --sources --stats
+python -B verify.py --sources --methods --stats
 ```
 
 程序从 PDF 提取 423 个段落，结合原始面板图，重建四设备 480 个任务和 Fronius 120 个任务的全部 1,796 次 MaCoPlanner 规划请求，逐次比对 SHA-256 和实际用于评分的回答，再复算归档的模拟结果。依赖安装后可全程离线运行。第 0 轮是首次提案；下面的命令可导出一次真实的首轮修复输入。
@@ -37,7 +37,17 @@ python -B generate_task.py --task heldout/slot-L1-01
 python -B generate_task.py --task engine/L1-02 --e5 ./e5-base-v2
 ```
 
-新生成的轨迹可能随模型回答而变化。归档回放用于核对已发表的比较结果，其中 ISR-LLM 仅保存最终提案。
+安装上述依赖后，可以用历史回答驱动对照方法，每一步都核对程序生成的请求与原请求的 SHA-256。下面两个例子分别触发 LLM³ 回溯和 ISR-LLM 多轮修订。去掉 `--recorded` 并提供模型账户即可重新生成，结果会随模型回答而变化。
+
+```sh
+python -B generate_task.py --method LLM3 --task engine/L1-01 --recorded
+python -B generate_task.py --method ISR-LLM --task engine/L1-15 --recorded
+python -B review_methods.py --list
+```
+
+四设备主实验有 MaCoPlanner 和九种对照方法，每种覆盖 480 题。Fronius 迁移主比较有五种方法，每种覆盖 120 题。ISR-LLM 包含目标翻译、候选生成和修订记录，按论文采用的轮次截断，以最终候选计分。[方法清单、消融实验及逐轮导出说明](methods/README.md)
+
+完整验证命令还会检查各对照方法的请求和提案、600 条规划子查询分解、400 道独立检索评估题、反馈实验的逐轮记录，并从实物日志复算 20 个任务的完成情况和感知尺寸表。[实验证据及原始大文件索引](evidence/README.md)
 
 ## 复现实验
 
