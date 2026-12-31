@@ -23,4 +23,20 @@ The exporter writes the complete model request, including the image when the met
 
 Install the statistical dependencies and `tiktoken==0.12.0` for controller execution, and make Poppler's `pdftotext` available. The o200k_base tokenizer data are bundled. Add `--recorded` to drive a comparison controller with its original answers and check the request sequence without credentials. For fresh generation, set `OPENAI_API_KEY` for an account with access to the archived model and tier. Retrieval comparisons start with the saved query rankings and compiled evidence. MaCoPlanner also supports rerunning query generation and E5 retrieval with the pinned weights.
 
+## Live API runs
+
+Set `OPENAI_API_KEY` for the endpoint you intend to use. From the checkout, the following Bash loop runs all ten methods on one shared task. Each invocation makes fresh model calls using your account. The output files contain the new scores and per-call API receipts.
+
+```bash
+set -e
+mkdir -p live-results
+for method in MaCoPlanner LLM3 ISR-LLM Raw-Manual Prompt-Safety Dense 'Manual context' 'Unified IR' 'Typed IR' 'Fixed IR'; do
+  python -B generate_task.py --live --method "$method" --task engine/L1-01 > "live-results/${method// /-}.json"
+done
+```
+
+For the five Fronius methods, use a task such as `heldout/slot-L1-01` with MaCoPlanner, LLM3, ISR-LLM, Raw-Manual or Prompt-Safety. Single-pass methods issue one request. LLM³ can backtrack, and ISR-LLM issues separate translation, generation and refinement requests. Retrieval-based methods use the archived retrieval inputs by default and derive subsequent feedback from the new answer. Scores can differ from the published results.
+
+Use `--model MODEL_ID` to select another model and `--base-url BASE_URL` for a compatible Chat Completions deployment. The client appends `/chat/completions` to the base URL. Options override `OPENAI_MODEL` and `OPENAI_BASE_URL`. To run the archived model with a provider-selected service tier, pass `--service-tier omit`. Changing the model ID omits the archived service tier and reasoning effort unless supplied explicitly. The model must support the method's JSON schema, input size and image requirements.
+
 Files in `records/` are partitioned by cohort, method and device. An archive stores shared prompt fields once. Each task records its ordered calls, answer text and request fingerprint. A local termination can have a status without an outgoing request. The 9,604 method–task records contain 31,100 request references across the comparison and sensitivity cohorts. Shared controls and repeated inputs contribute multiple references. MaCoPlanner’s 1,796 planning requests are archived separately under [manuals](../manuals/). The [supplementary replay](../studies/) covers operation ordering, deterministic repair, diagnostic disclosure and welding-panel transfer.

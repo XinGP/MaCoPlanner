@@ -21,15 +21,19 @@ python -B verify.py --sources --methods --stats
 python -B review_sources.py --task engine/L1-02 --round 1 --output request.json
 ```
 
-### 重新调用模型生成计划
+### 在线调用模型
 
-在有权使用原实验模型（`gpt-6-luna`，Flex）的账户中设置环境变量 `OPENAI_API_KEY`。下面两个例子使用归档的子查询和 E5 排序，从 PDF 组装提示词、附上面板图，逐轮评估新回答并按需修复，最多修复九次。在线调用使用审稿人自己的账户。
+四设备主实验的 10 种方法和 Fronius 迁移的 5 种方法共用 `generate_task.py --live`。程序将当前方法的提示词发给 Chat Completions 服务，用返回的新提案评分，并按各方法的停止条件决定是否继续调用。运行前安装 Poppler（`pdftotext`）和以下 Python 依赖，在本地环境设置 `OPENAI_API_KEY`。
 
 ```sh
-python -m pip install tiktoken==0.12.0
-python -B generate_task.py --task engine/L1-02
-python -B generate_task.py --task heldout/slot-L1-01
+python -m pip install -r requirements-stats.txt tiktoken==0.12.0
+python -B generate_task.py --live --method MaCoPlanner --task engine/L1-02
+python -B generate_task.py --live --method LLM3 --task engine/L1-01
+python -B generate_task.py --live --method ISR-LLM --task heldout/slot-L1-01
+python -B generate_task.py --live --method "Typed IR" --task engine/L2-01
 ```
+
+默认使用原实验的模型及参数（`gpt-6-luna`、Flex）。可以用 `--model` 或 `OPENAI_MODEL` 指定账户有权访问的模型，用 `--base-url` 或 `OPENAI_BASE_URL` 指定兼容接口的基础地址（例如 `https://api.openai.com/v1`）。模型需要支持请求中的结构化 JSON 输出，带面板图的方法还需要图像输入。切换模型时默认采用服务端的服务等级和推理设置，可用 `--service-tier`、`--reasoning-effort` 显式指定。运行结果的 `api_calls` 列出每次调用的请求模型、服务端返回的模型、响应 ID 和用量（以服务端提供的字段为准）。[在线运行全部方法的命令](methods/README.md#live-api-runs)
 
 如需连子查询分解和 E5 检索也重新运行，请按[固定版本 E5 的准备说明](manuals/README.md)准备权重，然后运行：
 

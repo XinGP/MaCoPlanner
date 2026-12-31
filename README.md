@@ -21,15 +21,19 @@ This extracts 423 passages from the PDFs, reconstructs the original image-and-te
 python -B review_sources.py --task engine/L1-02 --round 1 --output request.json
 ```
 
-### Generate new proposals
+### Run methods against a live API
 
-With `OPENAI_API_KEY` set for an account with access to the recorded model (`gpt-6-luna`, Flex), the following commands run individual simulations with the archived subqueries and E5 rankings. The planner builds prompts from the PDFs, attaches the panel image, scores each new answer and issues up to nine repairs. Hosted calls use the reviewer's account.
+All ten main-benchmark methods and all five Fronius transfer methods support `generate_task.py --live`. Each controller sends its prompts to the configured Chat Completions endpoint, scores the returned proposal and applies its own stopping rule. Install Poppler (`pdftotext`), set `OPENAI_API_KEY` in your environment and run:
 
 ```sh
-python -m pip install tiktoken==0.12.0
-python -B generate_task.py --task engine/L1-02
-python -B generate_task.py --task heldout/slot-L1-01
+python -m pip install -r requirements-stats.txt tiktoken==0.12.0
+python -B generate_task.py --live --method MaCoPlanner --task engine/L1-02
+python -B generate_task.py --live --method LLM3 --task engine/L1-01
+python -B generate_task.py --live --method ISR-LLM --task heldout/slot-L1-01
+python -B generate_task.py --live --method "Typed IR" --task engine/L2-01
 ```
+
+The default uses the archived model and settings (`gpt-6-luna`, Flex). Use `--model` or `OPENAI_MODEL` to select a model your account can access. Set `--base-url` or `OPENAI_BASE_URL` for a compatible API base such as `https://api.openai.com/v1`. The model must support the requested structured output and, for methods with panel images, image input. When switching models, the provider selects its default service tier and reasoning effort unless overridden. The JSON result includes the model, response ID, finish reason and usage from each API call when supplied. [Commands for all live methods](methods/README.md#live-api-runs)
 
 To regenerate the subqueries and E5 ranking as well, prepare the [pinned E5 snapshot](manuals/README.md) and pass its directory:
 

@@ -5,7 +5,6 @@ import ast
 import json
 import os
 from pathlib import Path
-from urllib.request import Request, urlopen
 
 from benchmark import planner, transfer
 from benchmark.passages import evidence, prompts
@@ -180,7 +179,29 @@ def main():
         choices=METHODS,
         default="MaCoPlanner",
     )
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument(
+        "--live",
+        action="store_true",
+        help="call the configured Chat Completions endpoint (default)",
+    )
     parser.add_argument(
+        "--base-url",
+        help="API base URL including /v1 (default: OPENAI_BASE_URL or https://api.openai.com/v1)",
+    )
+    parser.add_argument(
+        "--model",
+        help="model ID for live calls (default: OPENAI_MODEL or the archived model)",
+    )
+    parser.add_argument(
+        "--service-tier",
+        help="override the service tier or use 'omit' for the provider default",
+    )
+    parser.add_argument(
+        "--reasoning-effort",
+        help="override reasoning effort or use 'omit' for the provider default",
+    )
+    mode.add_argument(
         "--recorded",
         action="store_true",
         help="drive the comparison controller with archived responses and check every generated request",
@@ -190,7 +211,19 @@ def main():
     secret = os.environ.get("OPENAI_API_KEY")
     if args.e5 and args.method != "MaCoPlanner":
         parser.error("--e5 is available for MaCoPlanner")
+    if args.task.startswith("heldout/") and args.method not in {
+        "MaCoPlanner",
+        "LLM3",
+        "ISR-LLM",
+        "Raw-Manual",
+        "Prompt-Safety",
+    }:
+        parser.error(f"{args.method} was evaluated on the four-device benchmark only")
+    if args.task not in planner.T and args.task not in transfer.tasks:
+        parser.error(f"Unknown benchmark task: {args.task}")
     if args.recorded:
+        if any((args.base_url, args.model, args.service_tier, args.reasoning_effort)):
+            parser.error("API configuration options apply to live runs")
         if args.method == "MaCoPlanner":
             parser.error("use review_sources.py for archived MaCoPlanner inputs")
         from review_methods import get_case
@@ -219,30 +252,32 @@ def main():
     if not secret:
         parser.error("set OPENAI_API_KEY for fresh model generation")
 
-    def send(body):
-        request = Request(
-            "https://api.openai.com/v1/chat/completions",
-            data=canonical(body),
-            headers={
-                "Authorization": "Bearer " + secret,
-                "Content-Type": "application/json",
-            },
-        )
-        with urlopen(request, timeout=600) as response:
-            result = json.load(response)["choices"][0]["message"]
-        return json.loads(result["content"])
+    from methods.api import APIError, ChatCompletions
 
-    print(
-        json.dumps(
-            (
-                generate(args.task, send, args.e5)
-                if args.method == "MaCoPlanner"
-                else compare(args.task, args.method, send)
-            ),
-            ensure_ascii=False,
-            indent=2,
+    try:
+        send = ChatCompletions(
+            args.base_url
+            or os.getenv("OPENAI_BASE_URL")
+            or "https://api.openai.com/v1",
+            secret,
+            model=args.model or os.getenv("OPENAI_MODEL"),
+            service_tier=args.service_tier,
+            reasoning_effort=args.reasoning_effort,
         )
-    )
+    except ValueError as err:
+        parser.error(str(err))
+    try:
+        result = (
+            generate(args.task, send, args.e5)
+            if args.method == "MaCoPlanner"
+            else compare(args.task, args.method, send)
+        )
+    except APIError as err:
+        parser.exit(1, f"{args.method} {args.task}: {err}\n")
+    result.update(task=args.task, method=args.method, mode="live", api_calls=send.calls)
+    if send.calls:
+        result["model"] = send.calls[0]["requested_model"]
+    print(json.dumps(result, ensure_ascii=False, indent=2))
 
 
 if __name__ == "__main__":
